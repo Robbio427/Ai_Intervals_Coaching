@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""
+AI Intervals Coach - Simple Launcher
+Quick access to your fitness analysis system from any terminal.
+
+Usage:
+    ./ai-coach                 # Full analysis
+    ./ai-coach quick           # Quick fitness check
+    ./ai-coach report          # Open training plan
+    ./ai-coach --help          # Show help
+"""
+
+import sys
+import os
+from pathlib import Path
+import subprocess
+
+# Get the directory where this script is located
+SCRIPT_DIR = Path(__file__).parent.absolute()
+
+def main():
+    # Change to the project directory
+    os.chdir(SCRIPT_DIR)
+    
+    # Parse command line arguments
+    if len(sys.argv) > 1:
+        command = sys.argv[1].lower()
+    else:
+        command = "full"
+    
+    if command in ["help", "--help", "-h"]:
+        print(__doc__)
+        print("Available commands:")
+        print("  full, f     - Full analysis with detailed report")
+        print("  quick, q    - Quick fitness check (CTL, TSB, readiness)")
+        print("  report, r   - Open course-specific training plan")
+        print("  strategy, s - Open race strategy")
+        print("  test, t     - Test API connection")
+        return
+    
+    print("🚴 AI Intervals Coach")
+    print("=" * 50)
+    
+    if command in ["quick", "q"]:
+        print("Running quick fitness check...")
+        quick_check()
+    elif command in ["report", "r"]:
+        print("Opening training plan...")
+        subprocess.run(["open", "output/course_specific_training_plan.md"])
+    elif command in ["strategy", "s"]:
+        print("Opening race strategy...")
+        subprocess.run(["open", "output/corrected_race_strategy_275W_FTP.md"])
+    elif command in ["test", "t"]:
+        print("Testing API connection...")
+        subprocess.run([sys.executable, "test_connection.py"])
+    elif command in ["full", "f"] or len(sys.argv) == 1:
+        print("Running full analysis...")
+        subprocess.run([sys.executable, "examples/gravel_race_analysis.py"])
+    else:
+        print(f"Unknown command: {command}")
+        print("Use './ai-coach --help' for available commands")
+
+def quick_check():
+    """Quick fitness check without full analysis."""
+    try:
+        # Add src to path
+        sys.path.insert(0, str(SCRIPT_DIR / "src"))
+        
+        from ai_intervals_coach import AthleteAnalyzer
+        from dotenv import load_dotenv
+        
+        # Load environment variables
+        load_dotenv()
+        
+        # Quick analysis
+        analyzer = AthleteAnalyzer()
+        analyzer.load_data(days_back=14)
+        assessment = analyzer.analyze_fitness_level()
+        
+        # Display results
+        print(f"📊 Quick Fitness Check (Last 14 days)")
+        print("-" * 40)
+        print(f"CTL (Fitness): {assessment.current_ctl or 'N/A'}")
+        print(f"TSB (Form): {assessment.current_tsb or 'N/A'}")
+        print(f"Readiness Level: {assessment.readiness_level.value}")
+        print(f"Form Status: {assessment.form_status}")
+        
+        # Power data if available
+        if hasattr(analyzer, 'activities') and analyzer.activities:
+            recent_power_activities = [a for a in analyzer.activities[:5] if a.average_power]
+            if recent_power_activities:
+                avg_power = sum(a.average_power for a in recent_power_activities) / len(recent_power_activities)
+                print(f"Recent Avg Power: {avg_power:.0f}W")
+        
+        print(f"\n✅ Based on CTL {assessment.current_ctl or 'N/A'}: {assessment.readiness_level.value}")
+        print(f"🎯 Training Focus: {assessment.form_status}")
+        
+    except Exception as e:
+        print(f"❌ Error during quick check: {e}")
+        print("Try running: python3 examples/gravel_race_analysis.py")
+
+if __name__ == "__main__":
+    main()

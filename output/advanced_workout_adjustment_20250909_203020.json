@@ -1,0 +1,158 @@
+{
+  "date": "2025-09-09T20:30:20.460475",
+  "fatigue_score": 6.0,
+  "original_workout": {
+    "name": "Neuromuscular Power + Easy - 60min",
+    "duration": 49,
+    "tss": 40,
+    "intervals": [
+      {
+        "power": 116,
+        "duration": 5,
+        "description": "Step 1 - Easy/Recovery"
+      },
+      {
+        "power": 144,
+        "duration": 10,
+        "description": "Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 632,
+        "duration": 0,
+        "description": "Rep 1 Step 1 - High Intensity"
+      },
+      {
+        "power": 82,
+        "duration": 5,
+        "description": "Rep 1 Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 632,
+        "duration": 0,
+        "description": "Rep 2 Step 1 - High Intensity"
+      },
+      {
+        "power": 82,
+        "duration": 5,
+        "description": "Rep 2 Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 632,
+        "duration": 0,
+        "description": "Rep 3 Step 1 - High Intensity"
+      },
+      {
+        "power": 82,
+        "duration": 5,
+        "description": "Rep 3 Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 632,
+        "duration": 0,
+        "description": "Rep 4 Step 1 - High Intensity"
+      },
+      {
+        "power": 82,
+        "duration": 5,
+        "description": "Rep 4 Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 137,
+        "duration": 13,
+        "description": "Step 4 - Easy/Recovery"
+      }
+    ]
+  },
+  "adjusted_workout": {
+    "name": "Neuromuscular Power + Easy - 60min (Adjusted)",
+    "duration": 52,
+    "tss": 23,
+    "intervals": [
+      {
+        "power": 116,
+        "duration": 5,
+        "description": "Step 1 - Easy/Recovery"
+      },
+      {
+        "power": 144,
+        "duration": 10,
+        "description": "Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 330,
+        "duration": 1,
+        "description": "Rep 1 Step 1 - High Intensity"
+      },
+      {
+        "power": 82,
+        "duration": 5,
+        "description": "Rep 1 Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 330,
+        "duration": 1,
+        "description": "Rep 2 Step 1 - High Intensity"
+      },
+      {
+        "power": 82,
+        "duration": 5,
+        "description": "Rep 2 Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 330,
+        "duration": 1,
+        "description": "Rep 3 Step 1 - High Intensity"
+      },
+      {
+        "power": 82,
+        "duration": 5,
+        "description": "Rep 3 Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 330,
+        "duration": 1,
+        "description": "Rep 4 Step 1 - High Intensity"
+      },
+      {
+        "power": 82,
+        "duration": 5,
+        "description": "Rep 4 Step 2 - Easy/Recovery"
+      },
+      {
+        "power": 137,
+        "duration": 13,
+        "description": "Step 4 - Easy/Recovery"
+      }
+    ]
+  },
+  "adjustments": [
+    {
+      "original_power": 632,
+      "adjusted_power": 330,
+      "original_duration": 0,
+      "adjusted_duration": 1,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 632,
+      "adjusted_power": 330,
+      "original_duration": 0,
+      "adjusted_duration": 1,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 632,
+      "adjusted_power": 330,
+      "original_duration": 0,
+      "adjusted_duration": 1,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 632,
+      "adjusted_power": 330,
+      "original_duration": 0,
+      "adjusted_duration": 1,
+      "reason": "Normal fatigue - maintain as planned"
+    }
+  ]
+}

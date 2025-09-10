@@ -1,0 +1,165 @@
+{
+  "date": "2025-09-09T20:23:02.468889",
+  "fatigue_score": 6.0,
+  "original_workout": {
+    "name": "Sweet Spot intervals",
+    "duration": 100,
+    "tss": 117,
+    "intervals": [
+      {
+        "power": 200,
+        "duration": 10,
+        "description": "Warm-up"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 1"
+      },
+      {
+        "power": 200,
+        "duration": 5,
+        "description": "Recovery"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 2"
+      },
+      {
+        "power": 200,
+        "duration": 5,
+        "description": "Recovery"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 3"
+      },
+      {
+        "power": 200,
+        "duration": 5,
+        "description": "Recovery"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 4"
+      },
+      {
+        "power": 200,
+        "duration": 5,
+        "description": "Recovery"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 5"
+      },
+      {
+        "power": 200,
+        "duration": 10,
+        "description": "Cool-down"
+      }
+    ]
+  },
+  "adjusted_workout": {
+    "name": "Sweet Spot intervals (Adjusted)",
+    "duration": 100,
+    "tss": 117,
+    "intervals": [
+      {
+        "power": 200,
+        "duration": 10,
+        "description": "Warm-up"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 1"
+      },
+      {
+        "power": 200,
+        "duration": 5,
+        "description": "Recovery"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 2"
+      },
+      {
+        "power": 200,
+        "duration": 5,
+        "description": "Recovery"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 3"
+      },
+      {
+        "power": 200,
+        "duration": 5,
+        "description": "Recovery"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 4"
+      },
+      {
+        "power": 200,
+        "duration": 5,
+        "description": "Recovery"
+      },
+      {
+        "power": 250,
+        "duration": 12,
+        "description": "Interval 5"
+      },
+      {
+        "power": 200,
+        "duration": 10,
+        "description": "Cool-down"
+      }
+    ]
+  },
+  "adjustments": [
+    {
+      "original_power": 250,
+      "adjusted_power": 250,
+      "original_duration": 12,
+      "adjusted_duration": 12,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 250,
+      "adjusted_power": 250,
+      "original_duration": 12,
+      "adjusted_duration": 12,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 250,
+      "adjusted_power": 250,
+      "original_duration": 12,
+      "adjusted_duration": 12,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 250,
+      "adjusted_power": 250,
+      "original_duration": 12,
+      "adjusted_duration": 12,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 250,
+      "adjusted_power": 250,
+      "original_duration": 12,
+      "adjusted_duration": 12,
+      "reason": "Normal fatigue - maintain as planned"
+    }
+  ]
+}

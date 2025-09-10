@@ -1,0 +1,8 @@
+python intervals_claude.py
+python3 intervals_claude.py
+
+ls -la
+
+export $(cat .env | xargs)
+python intervals_claude.py
+

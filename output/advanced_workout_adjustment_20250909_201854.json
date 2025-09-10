@@ -1,0 +1,138 @@
+{
+  "date": "2025-09-09T20:18:54.795921",
+  "fatigue_score": 6.0,
+  "original_workout": {
+    "name": "4 x 8min Threshold Intervals",
+    "duration": 71,
+    "tss": 74,
+    "intervals": [
+      {
+        "power": 150,
+        "duration": 15,
+        "description": "Warm-up - Zone 2"
+      },
+      {
+        "power": 275,
+        "duration": 8,
+        "description": "Threshold Interval 1 - Zone 4"
+      },
+      {
+        "power": 180,
+        "duration": 3,
+        "description": "Recovery - Zone 2"
+      },
+      {
+        "power": 275,
+        "duration": 8,
+        "description": "Threshold Interval 2 - Zone 4"
+      },
+      {
+        "power": 180,
+        "duration": 3,
+        "description": "Recovery - Zone 2"
+      },
+      {
+        "power": 275,
+        "duration": 8,
+        "description": "Threshold Interval 3 - Zone 4"
+      },
+      {
+        "power": 180,
+        "duration": 3,
+        "description": "Recovery - Zone 2"
+      },
+      {
+        "power": 275,
+        "duration": 8,
+        "description": "Threshold Interval 4 - Zone 4"
+      },
+      {
+        "power": 150,
+        "duration": 15,
+        "description": "Cool-down - Zone 2"
+      }
+    ]
+  },
+  "adjusted_workout": {
+    "name": "4 x 8min Threshold Intervals (Adjusted)",
+    "duration": 71,
+    "tss": 74,
+    "intervals": [
+      {
+        "power": 150,
+        "duration": 15,
+        "description": "Warm-up - Zone 2"
+      },
+      {
+        "power": 275,
+        "duration": 8,
+        "description": "Threshold Interval 1 - Zone 4"
+      },
+      {
+        "power": 180,
+        "duration": 3,
+        "description": "Recovery - Zone 2"
+      },
+      {
+        "power": 275,
+        "duration": 8,
+        "description": "Threshold Interval 2 - Zone 4"
+      },
+      {
+        "power": 180,
+        "duration": 3,
+        "description": "Recovery - Zone 2"
+      },
+      {
+        "power": 275,
+        "duration": 8,
+        "description": "Threshold Interval 3 - Zone 4"
+      },
+      {
+        "power": 180,
+        "duration": 3,
+        "description": "Recovery - Zone 2"
+      },
+      {
+        "power": 275,
+        "duration": 8,
+        "description": "Threshold Interval 4 - Zone 4"
+      },
+      {
+        "power": 150,
+        "duration": 15,
+        "description": "Cool-down - Zone 2"
+      }
+    ]
+  },
+  "adjustments": [
+    {
+      "original_power": 275,
+      "adjusted_power": 275,
+      "original_duration": 8,
+      "adjusted_duration": 8,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 275,
+      "adjusted_power": 275,
+      "original_duration": 8,
+      "adjusted_duration": 8,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 275,
+      "adjusted_power": 275,
+      "original_duration": 8,
+      "adjusted_duration": 8,
+      "reason": "Normal fatigue - maintain as planned"
+    },
+    {
+      "original_power": 275,
+      "adjusted_power": 275,
+      "original_duration": 8,
+      "adjusted_duration": 8,
+      "reason": "Normal fatigue - maintain as planned"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "raw_data": {
+    "5": 250,
+    "10": 250,
+    "15": 250,
+    "20": 250,
+    "30": 250,
+    "45": 250,
+    "60": 250,
+    "90": 250,
+    "120": 250,
+    "180": 250,
+    "240": 250,
+    "300": 250,
+    "360": 250,
+    "420": 250,
+    "480": 250,
+    "540": 250,
+    "600": 250,
+    "900": 250,
+    "1200": 250,
+    "1800": 250,
+    "2400": 250,
+    "3600": 250,
+    "7200": 228,
+    "10800": 206
+  },
+  "key_powers": {
+    "5_sec": 250,
+    "15_sec": 250,
+    "30_sec": 250,
+    "1_min": 250,
+    "5_min": 250,
+    "10_min": 250,
+    "20_min": 250,
+    "30_min": 250,
+    "1_hour": 250,
+    "2_hour": 228,
+    "3_hour": 206
+  },
+  "power_profile": {
+    "estimated_ftp": 237.5,
+    "ftp_w_kg": 3.062145435791645,
+    "actual_ftp": 275,
+    "actual_ftp_w_kg": 3.5456420835482207,
+    "5_sec_w_kg": 3.223310985043837,
+    "15_sec_w_kg": 3.223310985043837,
+    "30_sec_w_kg": 3.223310985043837,
+    "1_min_w_kg": 3.223310985043837,
+    "5_min_w_kg": 3.223310985043837,
+    "10_min_w_kg": 3.223310985043837,
+    "20_min_w_kg": 3.223310985043837,
+    "30_min_w_kg": 3.223310985043837,
+    "1_hour_w_kg": 3.223310985043837,
+    "2_hour_w_kg": 2.9396596183599795,
+    "3_hour_w_kg": 2.6560082516761216,
+    "strengths": [
+      "Endurance Power",
+      "Sustained Climbing",
+      "Time Trial Power"
+    ],
+    "weaknesses": []
+  },
+  "training_zones": {
+    "Zone 1 (Recovery)": [
+      0,
+      151.25
+    ],
+    "Zone 2 (Endurance)": [
+      151.25,
+      206.25
+    ],
+    "Zone 3 (Tempo)": [
+      206.25,
+      247.5
+    ],
+    "Zone 4 (Threshold)": [
+      247.5,
+      288.75
+    ],
+    "Zone 5 (VO2 Max)": [
+      288.75,
+      330.0
+    ],
+    "Zone 6 (Anaerobic)": [
+      330.0,
+      412.5
+    ],
+    "Zone 7 (Neuromuscular)": [
+      412.5,
+      Infinity
+    ]
+  },
+  "race_insights": [
+    "\ud83c\udfd4\ufe0f Good climber (3.2 W/kg for 20min) - pace climbs sustainably",
+    "\ud83c\udfc3 Excellent endurance (0.91 ratio) - can sustain high power for long periods",
+    "\ud83c\udfaf RACE POWER TARGETS:",
+    "  Conservative start: 206W (2.7 W/kg)",
+    "  Race pace: 226W (2.9 W/kg)",
+    "  Climbing power: 261W (3.4 W/kg)",
+    "  Attack power: 302W (3.9 W/kg)"
+  ]
+}
