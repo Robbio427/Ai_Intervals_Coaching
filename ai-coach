@@ -31,11 +31,13 @@ def main():
     if command in ["help", "--help", "-h"]:
         print(__doc__)
         print("Available commands:")
-        print("  full, f     - Full analysis with detailed report")
-        print("  quick, q    - Quick fitness check (CTL, TSB, readiness)")
-        print("  report, r   - Open course-specific training plan")
-        print("  strategy, s - Open race strategy")
-        print("  test, t     - Test API connection")
+        print("  full, f      - Full analysis with detailed report")
+        print("  enhanced, e  - Enhanced comprehensive analysis (wellness, power, gear)")
+        print("  adjust, a    - Smart workout adjustment based on fatigue")
+        print("  quick, q     - Quick fitness check (CTL, TSB, readiness)")
+        print("  report, r    - Open course-specific training plan")
+        print("  strategy, s  - Open race strategy")
+        print("  test, t      - Test API connection")
         return
     
     print("🚴 AI Intervals Coach")
@@ -44,6 +46,12 @@ def main():
     if command in ["quick", "q"]:
         print("Running quick fitness check...")
         quick_check()
+    elif command in ["enhanced", "e"]:
+        print("Running enhanced comprehensive analysis...")
+        subprocess.run([sys.executable, "enhanced_workout_coach.py"])
+    elif command in ["adjust", "a"]:
+        print("Running workout adjustment...")
+        subprocess.run([sys.executable, "advanced_workout_adjuster.py"])
     elif command in ["report", "r"]:
         print("Opening training plan...")
         subprocess.run(["open", "output/course_specific_training_plan.md"])

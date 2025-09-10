@@ -9,6 +9,24 @@ intervals:
   rate_limit:
     requests_per_minute: 60
     burst_limit: 10
+  
+  # Enhanced API features
+  wellness:
+    enabled: true
+    default_days_back: 30
+  
+  power_analysis:
+    enabled: true
+    key_durations: [60, 300, 1200, 3600]  # 1min, 5min, 20min, 1hr
+    include_rankings: true
+  
+  gear_tracking:
+    enabled: true
+    maintenance_alerts: true
+  
+  training_plan:
+    enabled: true
+    adherence_tracking: true
 
 ai:
   default_model: "gpt-4"

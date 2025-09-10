@@ -224,3 +224,91 @@ class IntervalsClient:
                 enhanced_activities.append(activity)
         
         return enhanced_activities
+    
+    def get_wellness_records(self, days_back: int = 90, format: str = 'json') -> List[Dict]:
+        """Fetch wellness records for date range."""
+        end_date = datetime.now()
+        start_date = end_date - timedelta(days=days_back)
+        
+        ext = '.csv' if format.lower() == 'csv' else ''
+        params = {
+            'oldest': start_date.strftime('%Y-%m-%d'),
+            'newest': end_date.strftime('%Y-%m-%d')
+        }
+        
+        return self._make_request(f'athlete/0/wellness{ext}', params)
+    
+    def update_wellness(self, date: str, wellness_data: Dict) -> Dict:
+        """Update wellness record for a specific date."""
+        url = f"{self.config.intervals.base_url}/athlete/0/wellness/{date}"
+        response = self.session.put(url, json=wellness_data)
+        response.raise_for_status()
+        return response.json()
+    
+    def get_power_curves(self, type: str = 'Ride', days_back: int = 365, format: str = 'json') -> Dict:
+        """Get athlete power curves for specified time period."""
+        ext = '.csv' if format.lower() == 'csv' else ''
+        end_date = datetime.now()
+        curves = [f'{days_back}d']  # e.g. '365d' for past year
+        
+        params = {
+            'type': type,
+            'curves': curves,
+            'includeRanks': True
+        }
+        
+        return self._make_request(f'athlete/0/power-curves{ext}', params)
+    
+    def get_activity_power_curve(self, activity_id: str, format: str = 'json') -> Dict:
+        """Get power curve for specific activity."""
+        ext = '.csv' if format.lower() == 'csv' else ''
+        return self._make_request(f'activity/{activity_id}/power-curve{ext}')
+    
+    def get_activity_streams(self, activity_id: str, stream_types: List[str] = None, format: str = 'json') -> List[Dict]:
+        """Get activity stream data (power, hr, cadence, etc.)."""
+        ext = '.csv' if format.lower() == 'csv' else ''
+        params = {}
+        if stream_types:
+            params['types'] = stream_types
+        
+        return self._make_request(f'activity/{activity_id}/streams{ext}', params)
+    
+    def get_activity_intervals(self, activity_id: str) -> Dict:
+        """Get intervals for a specific activity."""
+        return self._make_request(f'activity/{activity_id}/intervals')
+    
+    def get_training_plan(self) -> Dict:
+        """Get athlete's current training plan."""
+        return self._make_request('athlete/0/training-plan')
+    
+    def get_workout_folders(self) -> List[Dict]:
+        """Get athlete's workout library folders and plans."""
+        return self._make_request('athlete/0/folders')
+    
+    def get_mmp_model(self, type: str = 'Ride') -> Dict:
+        """Get power model used for %MMP workout steps."""
+        params = {'type': type}
+        return self._make_request('athlete/0/mmp-model', params)
+    
+    def search_activities(self, query: str, limit: int = 20, full_data: bool = False) -> List[Dict]:
+        """Search activities by name or tag."""
+        endpoint = 'activities/search-full' if full_data else 'activities/search'
+        params = {'q': query, 'limit': limit}
+        return self._make_request(f'athlete/0/{endpoint}', params)
+    
+    def get_gear(self, format: str = 'json') -> List[Dict]:
+        """Get athlete's gear information."""
+        ext = '.csv' if format.lower() == 'csv' else ''
+        return self._make_request(f'athlete/0/gear{ext}')
+    
+    def get_activity_power_curves_range(self, oldest: str, newest: str, 
+                                      activity_type: str = 'Ride', 
+                                      format: str = 'json') -> Dict:
+        """Get power curves for activities in date range."""
+        ext = '.csv' if format.lower() == 'csv' else ''
+        params = {
+            'oldest': oldest,
+            'newest': newest,
+            'type': activity_type
+        }
+        return self._make_request(f'athlete/0/activity-power-curves{ext}', params)
