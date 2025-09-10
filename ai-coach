@@ -34,6 +34,7 @@ def main():
         print("  full, f      - Full analysis with detailed report")
         print("  enhanced, e  - Enhanced comprehensive analysis (wellness, power, gear)")
         print("  adjust, a    - Smart workout adjustment based on fatigue")
+        print("  comments, c  - Comment-aware workout adjustment (reads your notes!)")
         print("  quick, q     - Quick fitness check (CTL, TSB, readiness)")
         print("  report, r    - Open course-specific training plan")
         print("  strategy, s  - Open race strategy")
@@ -52,6 +53,9 @@ def main():
     elif command in ["adjust", "a"]:
         print("Running workout adjustment...")
         subprocess.run([sys.executable, "advanced_workout_adjuster.py"])
+    elif command in ["comments", "c"]:
+        print("Running comment-aware workout adjustment...")
+        subprocess.run([sys.executable, "comment_aware_coach.py"])
     elif command in ["report", "r"]:
         print("Opening training plan...")
         subprocess.run(["open", "output/course_specific_training_plan.md"])
