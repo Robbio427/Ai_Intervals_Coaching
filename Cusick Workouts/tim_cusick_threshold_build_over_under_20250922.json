@@ -1,0 +1,65 @@
+{
+  "name": "Tim Cusick Over-Under",
+  "description": "Threshold power fluctuation training",
+  "duration": 90,
+  "ftp": 275,
+  "intervals": [
+    {
+      "duration": 15,
+      "power": 206,
+      "description": "Warm-up"
+    },
+    {
+      "duration": 3,
+      "power": 261,
+      "description": "Under (261W)"
+    },
+    {
+      "duration": 2,
+      "power": 288,
+      "description": "Over (288W)"
+    },
+    {
+      "duration": 3,
+      "power": 261,
+      "description": "Under (261W)"
+    },
+    {
+      "duration": 2,
+      "power": 288,
+      "description": "Over (288W)"
+    },
+    {
+      "duration": 5,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 3,
+      "power": 261,
+      "description": "Under (261W)"
+    },
+    {
+      "duration": 2,
+      "power": 288,
+      "description": "Over (288W)"
+    },
+    {
+      "duration": 3,
+      "power": 261,
+      "description": "Under (261W)"
+    },
+    {
+      "duration": 2,
+      "power": 288,
+      "description": "Over (288W)"
+    },
+    {
+      "duration": 20,
+      "power": 151,
+      "description": "Cool-down"
+    }
+  ],
+  "tim_cusick_focus": "Threshold power fluctuation - race simulation",
+  "phase": "BUILD_1"
+}

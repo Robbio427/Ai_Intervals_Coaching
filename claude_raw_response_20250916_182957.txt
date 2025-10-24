@@ -1,0 +1,147 @@
+RAW CLAUDE RESPONSE FOR DEBUGGING:
+==================================================
+# 🔄 TRAINING PLAN ADJUSTMENTS
+
+**WORKOUT 1 - 2025-09-16 - Endurance with 3m @200w:**
+- Modification: KEEP AS-IS
+- New TSS Target: 41 (from 41)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Endurance with light tempo
+- Progressive Element: Maintains aerobic development with minimal fatigue cost
+- Comment Influence: "Felt good, no soreness. Ready to go harder" confirms this workout is appropriate
+- Recovery vs. Progress Balance: Provides active recovery while maintaining light aerobic stimulus
+- Rationale: This workout is perfectly positioned as an active recovery session following your high-load block. Your positive feedback indicates readiness, but strategic recovery is still important before increasing load.
+
+**WORKOUT 2 - 2025-09-17 - Recovery [CLAUDE ADJUSTED]:**
+- Modification: REPLACE
+- New TSS Target: 20 (from 15)
+- Intensity Changes: Added skill-focused elements
+- Volume Changes: Maintained duration, added structure
+- Workout Type: Recovery with skill development
+- Progressive Element: Technical skill development during recovery
+- Comment Influence: "Ready to go harder" suggests capacity for slightly more structured recovery
+- Recovery vs. Progress Balance: Maintains recovery focus while adding skill development
+- Rationale: Your positive feedback indicates capacity for a slightly more structured recovery ride that includes technical elements without compromising recovery.
+
+**WORKOUT 3 - 2025-09-18 - Endurance with 3m @200w [CLAUDE ADJUSTED]:**
+- Modification: REPLACE
+- New TSS Target: 58 (from 46)
+- Intensity Changes: Increased tempo intervals to 215W, added progressive structure
+- Volume Changes: Added 15 minutes total duration
+- Workout Type: Endurance with progressive tempo
+- Progressive Element: Gradually increasing intensity throughout workout
+- Comment Influence: "Ready to go harder" directly informs the increased intensity and duration
+- Recovery vs. Progress Balance: Moderate increase in load while maintaining primarily aerobic focus
+- Rationale: Your positive subjective feedback and recovered state (TSB +11.8) support a more substantial endurance session with progressive intensity to restart training stimulus.
+
+**WORKOUT 4 - 2025-09-20 - Endurance w/ 2x 10m @220w:**
+- Modification: REPLACE
+- New TSS Target: 105 (from 99)
+- Intensity Changes: Added sweet spot intervals, slightly increased tempo intensity
+- Volume Changes: Maintained overall duration with restructured intervals
+- Workout Type: Sweet Spot/Threshold
+- Progressive Element: Introduces higher intensity work to stimulate threshold development
+- Comment Influence: "Ready to go harder" supports introducing more challenging intervals
+- Recovery vs. Progress Balance: Significant training stimulus while maintaining reasonable TSS
+- Rationale: By Saturday, you'll be fully recovered and ready for a more substantial workout. This session introduces sweet spot work to stimulate threshold adaptation while maintaining reasonable overall load.
+
+**WORKOUT 5 - 2025-09-21 - Recovery [CLAUDE ADJUSTED]:**
+- Modification: REPLACE
+- New TSS Target: 35 (from 29)
+- Intensity Changes: Added short Zone 3 efforts
+- Volume Changes: Increased duration slightly
+- Workout Type: Active Recovery with aerobic stimulation
+- Progressive Element: Short Zone 3 efforts maintain aerobic stimulus during recovery
+- Comment Influence: "Ready to go harder" supports slightly more structured recovery
+- Recovery vs. Progress Balance: Primarily recovery-focused but with enough stimulus to prevent detraining
+- Rationale: Following Saturday's more substantial session, this provides active recovery while maintaining some training stimulus through short Zone 3 efforts.
+
+**WORKOUT 6 - 2025-09-23 - Race-Pace Climbing Intervals:**
+- Modification: REPLACE
+- New TSS Target: 90 (from 84)
+- Intensity Changes: Increased interval intensity, added progressive structure
+- Volume Changes: Maintained overall duration
+- Workout Type: VO2max/Threshold
+- Progressive Element: Progressive intensity across intervals challenges adaptation
+- Comment Influence: "Ready to go harder" supports more challenging interval structure
+- Recovery vs. Progress Balance: High-intensity stimulus with adequate recovery between intervals
+- Rationale: By Tuesday, you'll be ready for a more substantial high-intensity session. The progressive structure provides increasing challenge while the recovery intervals ensure quality throughout.
+
+# 🎯 WEEKLY TRAINING LOAD ADJUSTMENTS
+- Target Weekly TSS: 349 (adjusted from approximately 314 in current plan)
+- Training Stress Balance Goal: +5 to +8 by week end (maintaining positive but not excessive freshness)
+- Key Priority Sessions: Saturday's sweet spot session and Tuesday's climbing intervals
+- Recovery Requirements: Ensure 7-8 hours of quality sleep, particularly before and after key sessions
+
+# 📈 PROGRESSIVE OVERLOAD STRATEGY
+- Fitness Development Focus: Threshold power and aerobic capacity
+- Progressive Elements Maintained: Technical skill development during recovery, progressive intensity in workouts
+- Volume/Intensity Balance: Moderate increase in both volume and intensity with strategic placement
+- Technique/Skills Opportunities: Pedaling efficiency during recovery rides, climbing position during intervals
+- Next Week Preparation: This week builds foundation for increased threshold work next week
+
+# 📅 PERIODIZATION RECOMMENDATIONS
+- Immediate Phase (Next 3-5 days): Recovery transitioning to Build
+- Training Focus: Aerobic capacity with introduction of threshold stimulus
+- Adaptation Timeline: Ready for more substantial threshold block beginning next week
+
+# 💬 COMMENT-DRIVEN INSIGHTS
+- Subjective Fatigue Signals: No fatigue signals mentioned, indicating good recovery
+- Recovery Indicators: "Felt good, no soreness" indicates excellent recovery from previous high-load block
+- Motivation/Mental State: "Ready to go harder" shows high motivation and readiness for increased challenge
+- Physical Symptoms: No soreness reported, suggesting good muscular recovery
+
+# ⚠️ CRITICAL MODIFICATIONS
+The most important adjustment is the progressive structure of Thursday's endurance session. This is the pivotal workout that transitions you from recovery to building phase while responding directly to your readiness for more challenge.
+
+# 🔧 SPECIFIC WORKOUT PRESCRIPTIONS
+
+**WORKOUT 2 - 2025-09-17 - Technical Recovery:**
+- 10m 100-140w
+- 5m single-leg drills (30 seconds each leg alternating) at 120-140w
+- 10m 120-150w with high cadence focus (95-105rpm)
+- 5m pedaling smoothness drills (focus on perfect circles) at 130-150w
+- 10m 100-140w
+
+**WORKOUT 3 - 2025-09-18 - Progressive Endurance:**
+- 5m 100-130w
+- 15m 160-180w
+- 3m 215w
+- 15m 170-190w
+- 3m 225w
+- 15m 180-200w
+- 3m 235w
+- 10m 160-180w
+- 5m 100-140w
+
+**WORKOUT 4 - 2025-09-20 - Sweet Spot Development:**
+- 10m 100-150w
+- 20m 180-200w
+3x
+- 8m 235-245w (85-89% FTP)
+- 5m 160-180w
+- 20m 190-210w
+- 10m 220-230w
+- 10m 100-140w
+
+**WORKOUT 5 - 2025-09-21 - Active Recovery Plus:**
+- 15m 100-140w
+3x
+- 3m 190-200w
+- 12m 120-150w
+- 10m 100-130w
+
+**WORKOUT 6 - 2025-09-23 - Progressive Climbing Intervals:**
+- 10m 100-150w
+- 15m 170-200w
+- 6m 265w
+- 4m 100-150w
+- 6m 275w
+- 4m 100-150w
+- 6m 285w
+- 4m 100-150w
+- 6m 295w
+- 4m 100-150w
+- 6m 305w
+- 10m 100-150w

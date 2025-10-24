@@ -1,0 +1,54 @@
+{
+  "name": "Tim Cusick Tempo Progression",
+  "description": "Progressive tempo builds",
+  "duration": 90,
+  "ftp": 275,
+  "intervals": [
+    {
+      "duration": 10,
+      "power": 206,
+      "description": "Warm-up"
+    },
+    {
+      "duration": 15,
+      "power_range": [
+        206,
+        247
+      ],
+      "description": "Build 1"
+    },
+    {
+      "duration": 5,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 15,
+      "power_range": [
+        206,
+        247
+      ],
+      "description": "Build 2"
+    },
+    {
+      "duration": 5,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 15,
+      "power_range": [
+        206,
+        247
+      ],
+      "description": "Build 3"
+    },
+    {
+      "duration": 10,
+      "power": 151,
+      "description": "Cool-down"
+    }
+  ],
+  "tim_cusick_focus": "Intensive aerobic development - bridging LT1 to LT2 gap",
+  "phase": "BASE_2"
+}

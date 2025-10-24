@@ -1,0 +1,117 @@
+RAW CLAUDE RESPONSE FOR DEBUGGING:
+==================================================
+# 🔄 TRAINING PLAN ADJUSTMENTS
+
+**WORKOUT 1 - 2025-09-15 - Recovery:**
+- Modification: KEEP AS-IS
+- New TSS Target: 11 (from 11)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Recovery
+- Progressive Element: Facilitates parasympathetic nervous system activation and glycogen replenishment
+- Comment Influence: "Legs felt tired last hour" indicates peripheral fatigue requiring proper recovery
+- Recovery vs. Progress Balance: This recovery session is essential for adaptation from previous high-load training
+- Rationale: The planned recovery session is appropriate given the significant fatigue observed in the last workout. The low intensity (100-160w) will promote blood flow without adding stress, supporting the supercompensation process.
+
+**WORKOUT 2 - 2025-09-16 - Recovery:**
+- Modification: KEEP AS-IS
+- New TSS Target: 10 (from 10)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Recovery
+- Progressive Element: Continues parasympathetic activation while maintaining neuromuscular patterns
+- Comment Influence: Fatigue noted in previous workout requires continued recovery
+- Recovery vs. Progress Balance: Second recovery day maintains movement patterns without compromising adaptation
+- Rationale: The second recovery day is essential given the negative TSB (-1.2) and high ATL (74.1). The very low intensity (100-130w) is appropriate for facilitating recovery while maintaining muscle activation patterns.
+
+**WORKOUT 3 - 2025-09-17 - Climbing Power Development:**
+- Modification: REDUCE INTENSITY
+- New TSS Target: 45 (from 55)
+- Intensity Changes: Reduce climbing intervals from 165-185w to 155-175w; reduce surges from 200-220w to 180-200w
+- Volume Changes: None
+- Workout Type: Endurance with controlled power development
+- Progressive Element: Maintains climbing-specific neuromuscular patterns at reduced load
+- Comment Influence: "Legs felt tired last hour" suggests need for reduced intensity in first workout back
+- Recovery vs. Progress Balance: Preserves training stimulus while allowing continued recovery
+- Rationale: After two recovery days, some training stimulus is appropriate but at reduced intensity (15% reduction) to prevent overreaching while maintaining climbing-specific adaptations. The workout structure remains intact to preserve skill development.
+
+**WORKOUT 4 - 2025-09-18 - Z2/3:**
+- Modification: REPLACE
+- New TSS Target: 35 (from 22)
+- Intensity Changes: Focus on strictly controlled Z2 with technical elements
+- Volume Changes: Increase from 75 minutes to 90 minutes
+- Workout Type: Aerobic Endurance with Technical Focus
+- Progressive Element: Introduces technical skill development during lower intensity
+- Comment Influence: Fatigue in previous hard session suggests need for aerobic focus
+- Recovery vs. Progress Balance: Increases volume at lower intensity to build aerobic capacity without fatigue
+- Rationale: Rather than including Z3 efforts which could impede recovery, this session focuses on pure Z2 with technical elements to maintain progression without metabolic stress.
+
+**WORKOUT 5 - 2025-09-20 - Race Sim:**
+- Modification: REDUCE INTENSITY
+- New TSS Target: 140 (from 171)
+- Intensity Changes: Reduce all power targets by 10-15%
+- Volume Changes: Reduce total duration by 30 minutes
+- Workout Type: Modified Race Simulation
+- Progressive Element: Maintains race-specific intensity distribution at reduced absolute load
+- Comment Influence: Previous fatigue suggests need for moderated race simulation
+- Recovery vs. Progress Balance: Preserves race-specific stimulus while allowing for continued recovery
+- Rationale: The race simulation remains important for event preparation, but intensity reduction prevents excessive fatigue accumulation while still providing race-specific adaptations.
+
+**WORKOUT 6 - 2025-09-21 - Recovery:**
+- Modification: KEEP AS-IS
+- New TSS Target: 11 (from 11)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Recovery
+- Progressive Element: Facilitates recovery and adaptation from race simulation
+- Comment Influence: Previous fatigue patterns indicate need for proper recovery after hard efforts
+- Recovery vs. Progress Balance: Essential recovery day to consolidate adaptations
+- Rationale: Maintaining this recovery day is critical after the modified race simulation to prevent accumulated fatigue and support adaptation.
+
+# 🎯 WEEKLY TRAINING LOAD ADJUSTMENTS
+- Target Weekly TSS: 252 (adjusted from 280)
+- Training Stress Balance Goal: Return to positive TSB (+3 to +5) by week end
+- Key Priority Sessions: Modified Race Simulation (Workout 5)
+- Recovery Requirements: Strict adherence to power caps on recovery days; 8+ hours sleep; protein intake of 1.8-2.0g/kg daily
+
+# 📈 PROGRESSIVE OVERLOAD STRATEGY
+- Fitness Development Focus: Aerobic efficiency and technical climbing skills
+- Progressive Elements Maintained: Technical focus during lower intensity work; climbing-specific neuromuscular patterns
+- Volume/Intensity Balance: Slight volume increase in Z2 work while reducing intensity in key workouts
+- Technique/Skills Opportunities: Focus on pedaling efficiency during Z2 work; climbing technique during reduced-intensity climbing session
+- Next Week Preparation: This recovery-focused week sets up increased training capacity for next week's progression
+
+# 📅 PERIODIZATION RECOMMENDATIONS
+- Immediate Phase (Next 3-5 days): Recovery with skill maintenance
+- Training Focus: Aerobic efficiency and technical development
+- Adaptation Timeline: Athlete should be ready for moderate intensity progression in 7 days, full intensity in 10-14 days
+
+# 💬 COMMENT-DRIVEN INSIGHTS
+- Subjective Fatigue Signals: "Legs felt tired last hour" indicates peripheral fatigue developing during longer efforts
+- Recovery Indicators: Despite fatigue, athlete completed workout, suggesting resilience
+- Motivation/Mental State: No explicit motivation concerns noted, but fatigue could impact psychological readiness
+- Physical Symptoms: Leg fatigue specifically mentioned, suggesting muscular rather than systemic fatigue
+
+# ⚠️ CRITICAL MODIFICATIONS
+The most critical modification is the intensity reduction in the Climbing Power Development workout (Workout 3). This is the first workout after recovery days and must be approached conservatively to prevent regression into non-functional overreaching. The second critical modification is the replacement of the Z2/3 workout with a technically-focused Z2 session to eliminate unnecessary metabolic stress while maintaining progression through skill development.
+
+# 🔧 SPECIFIC WORKOUT PRESCRIPTIONS
+
+**WORKOUT 4 REPLACEMENT - Technical Aerobic Development:**
+- 15m 100-140w
+- 60m 150-170w with focus on:
+  * 20m pedaling efficiency (80-90 rpm)
+  * 20m climbing position practice (60-70 rpm)
+  * 20m cadence variation (alternating 1m at 95-105 rpm and 1m at 65-75 rpm)
+- 15m 100-140w
+
+**WORKOUT 5 MODIFICATION - Modified Race Simulation:**
+- 10m 100-150w
+- 10m 150-170w
+- 15m 170-190w
+- 25m 200-220w
+- 75m 160-190w
+- 15m 220-235w
+- 15m 100-140w
+
+All power targets reference the athlete's FTP of 275W. The modifications maintain training stimulus while allowing for continued recovery from accumulated fatigue, with special attention to the subjective feedback about leg fatigue in the final hour of the previous hard session.

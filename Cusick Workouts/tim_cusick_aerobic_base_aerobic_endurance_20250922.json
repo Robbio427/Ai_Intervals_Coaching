@@ -1,0 +1,25 @@
+{
+  "name": "Tim Cusick Aerobic Endurance",
+  "description": "High Volume Low Intensity - Building aerobic capacity",
+  "duration": 120,
+  "ftp": 275,
+  "intervals": [
+    {
+      "duration": 10,
+      "power": 151,
+      "description": "Warm-up"
+    },
+    {
+      "duration": 100,
+      "power": 206,
+      "description": "Aerobic Base (206W)"
+    },
+    {
+      "duration": 10,
+      "power": 151,
+      "description": "Cool-down"
+    }
+  ],
+  "tim_cusick_focus": "Extensive aerobic development - maximizing mitochondrial adaptation",
+  "phase": "BASE_1"
+}

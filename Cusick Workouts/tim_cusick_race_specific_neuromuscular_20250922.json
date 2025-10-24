@@ -1,0 +1,35 @@
+{
+  "name": "Tim Cusick Neuromuscular Power",
+  "description": "Peak neuromuscular activation",
+  "duration": 60,
+  "ftp": 275,
+  "intervals": [
+    {
+      "duration": 20,
+      "power": 206,
+      "description": "Warm-up"
+    },
+    {
+      "duration": 10,
+      "power": 412,
+      "description": "Sprint 1 (412W)"
+    },
+    {
+      "duration": 5,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 10,
+      "power": 412,
+      "description": "Sprint 2 (412W)"
+    },
+    {
+      "duration": 15,
+      "power": 151,
+      "description": "Cool-down"
+    }
+  ],
+  "tim_cusick_focus": "Peak neuromuscular power development",
+  "phase": "PEAK"
+}

@@ -1,0 +1,79 @@
+RAW CLAUDE RESPONSE FOR DEBUGGING:
+==================================================
+# 🔄 TRAINING PLAN ADJUSTMENTS
+
+**WORKOUT 1 - 2025-09-14 - Recovery:**
+- Modification: KEEP AS-IS
+- New TSS Target: 11 (from 11)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Recovery
+- Rationale: This recovery session is appropriately prescribed given the current fatigue state. The 30-minute duration and very low intensity (100-160W) will promote blood flow without adding stress, supporting initial recovery from the high-TSS ride.
+
+**WORKOUT 2 - 2025-09-16 - Recovery:**
+- Modification: REDUCE VOLUME
+- New TSS Target: 15 (from 22)
+- Intensity Changes: Reduce upper limit to 140W (from 160W)
+- Volume Changes: Reduce to 45m (from 60m)
+- Workout Type: Recovery
+- Rationale: While recovery is the correct approach, the 60-minute duration may be excessive given the accumulated fatigue. A shorter session with slightly lower intensity ceiling will better balance recovery needs while still promoting circulation.
+
+**WORKOUT 3 - 2025-09-17 - Climbing Power Development:**
+- Modification: REPLACE
+- New TSS Target: 60 (from 93)
+- Intensity Changes: Shift from threshold intervals to tempo work
+- Volume Changes: Maintain similar duration but lower intensity
+- Workout Type: Moderate Endurance with Light Tempo
+- Rationale: The planned threshold workout (8min @ 275W) is too intense given the current fatigue state and negative TSB. A tempo-focused session will maintain training continuity while allowing further recovery.
+
+**WORKOUT 4 - 2025-09-20 - Race Sim:**
+- Modification: REDUCE INTENSITY
+- New TSS Target: 200 (from 280)
+- Intensity Changes: Reduce all power targets by 10-15%
+- Volume Changes: Maintain similar structure but with lower intensity
+- Workout Type: Modified Race Simulation
+- Rationale: By 9/20, the athlete should have recovered enough for a substantial workout, but the originally planned session is extremely demanding (280 TSS). Reducing intensity while maintaining the workout structure allows for race-specific training with less risk of overreaching.
+
+# 🎯 WEEKLY TRAINING LOAD ADJUSTMENTS
+
+- Target Weekly TSS: 290-310 (adjusted from approximately 406 in current plan)
+- Training Stress Balance Goal: Return to positive TSB (+3 to +5) by end of week
+- Key Priority Sessions: Modified Race Simulation (9/20) is the priority high-intensity session
+- Recovery Requirements: Ensure 8+ hours sleep nightly, focus on protein intake of 1.6-2.0g/kg bodyweight daily, consider 20-minute afternoon naps on training days
+
+# 📅 PERIODIZATION RECOMMENDATIONS
+
+- Immediate Phase (Next 3-5 days): Recovery/Restoration
+- Training Focus: Primarily aerobic endurance with gradual reintroduction of tempo work
+- Adaptation Timeline: Athlete should be ready for moderate intensity work by 9/17 and higher intensity by 9/20, assuming recovery markers improve (morning HRV, resting HR, subjective wellness)
+
+# ⚠️ CRITICAL MODIFICATIONS
+
+The originally planned training schedule would likely push the athlete into non-functional overreaching. The Race Sim workout (280 TSS) is particularly concerning as it represents an extremely high load that would be challenging even in a fully recovered state. The modifications reduce weekly TSS by approximately 25% while maintaining training continuity and preserving the key race-specific session in a modified form.
+
+# 🔧 SPECIFIC WORKOUT PRESCRIPTIONS
+
+**REPLACEMENT for WORKOUT 3 (9/17) - Endurance with Tempo Surges:**
+- 15m 100-140w
+- 45m 165-185w with 6x 2m progressive surges to 200-220w
+- 15m 100-140w
+
+This workout maintains aerobic conditioning while introducing controlled tempo efforts that won't deplete glycogen stores or create excessive fatigue. The progressive surges provide some intensity but are short enough to avoid significant fatigue accumulation.
+
+**MODIFICATION for WORKOUT 4 (9/20) - Modified Race Simulation:**
+- 10m 100-150w
+- 10m 160-180w
+- 15m 190-210w
+- 25m 225-245w
+- 90m 180-210w
+- 20m 245-260w
+- 15m 100-140w
+
+This modified version preserves the race-specific nature of the workout while reducing intensity to match the athlete's recovery state. The structure still simulates race demands but with power targets reduced by approximately 10-15% to prevent excessive fatigue.
+
+# 📊 ADDITIONAL MONITORING RECOMMENDATIONS
+
+- Track morning resting heart rate and HRV (if available) daily
+- Record subjective wellness scores (sleep quality, muscle soreness, motivation, overall fatigue) on a 1-5 scale each morning
+- Perform a 5-minute submaximal test (riding at exactly 150W) before each workout and record average heart rate during minutes 3-5
+- If morning HR is elevated >5 bpm above baseline OR HRV is reduced >10% from baseline for two consecutive days, consider further reducing training load

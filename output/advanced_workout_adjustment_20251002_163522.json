@@ -1,0 +1,49 @@
+{
+  "date": "2025-10-02T16:35:22.519697",
+  "fatigue_score": 5.0,
+  "original_workout": {
+    "name": "Endurance",
+    "duration": 80,
+    "tss": 57,
+    "intervals": [
+      {
+        "power": 150,
+        "duration": 15,
+        "description": "Warm-up"
+      },
+      {
+        "power": 190,
+        "duration": 60,
+        "description": "Interval 1"
+      },
+      {
+        "power": 140,
+        "duration": 5,
+        "description": "Cool-down"
+      }
+    ]
+  },
+  "adjusted_workout": {
+    "name": "Endurance (Adjusted)",
+    "duration": 80,
+    "tss": 57,
+    "intervals": [
+      {
+        "power": 150,
+        "duration": 15,
+        "description": "Warm-up"
+      },
+      {
+        "power": 190,
+        "duration": 60,
+        "description": "Interval 1"
+      },
+      {
+        "power": 140,
+        "duration": 5,
+        "description": "Cool-down"
+      }
+    ]
+  },
+  "adjustments": []
+}

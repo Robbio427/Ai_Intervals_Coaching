@@ -1,0 +1,133 @@
+MASTER CLAUDE AI INTERVALS COACH - COMPREHENSIVE ANALYSIS
+=================================================================
+
+Workout: Marion County Road Cycling
+Date: 2025-09-21
+Analysis Date: 2025-09-22 17:30
+
+COMPREHENSIVE DATA ANALYZED:
+[SUCCESS] Workout power/HR metrics
+[SUCCESS] Subjective feedback (RPE, Feel, Comments)
+[SUCCESS] Comment sentiment analysis
+[SUCCESS] Rule-based coaching insights
+[SUCCESS] Workout adjustment calculations
+[SUCCESS] Recent fitness trends (CTL/ATL/TSB)
+[SUCCESS] Training context (recent + planned workouts)
+
+CLAUDE AI MASTER ANALYSIS:
+----------------------------------------
+[ERROR] Error getting Claude analysis: 529 Server Error:  for url: https://api.anthropic.com/v1/messages
+
+RAW DATA SUMMARY:
+--------------------
+COMPREHENSIVE CYCLING WORKOUT ANALYSIS
+==================================================
+
+ATHLETE PROFILE:
+- Name: Rob Annen
+- Weight: 77.564384 kg
+- Current FTP: 275W
+- Resting HR: 54 bpm
+- Max HR: 183 bpm
+
+WORKOUT COMPLETED:
+- Name: Marion County Road Cycling
+- Date: 2025-09-21
+- Duration: 0h 25m
+- Distance: 9.8 km
+- Weather: 24.68167°C
+
+POWER METRICS:
+- Average Power: 119W
+- Weighted Power: 134W
+- Max Power: 887W
+- Variability Index: 1.1260505
+- Intensity Factor: 0.49
+
+HEART RATE DATA:
+- Average HR: 110 bpm
+- Max HR: 126 bpm
+- HR Recovery: Unknown bpm in 60s
+
+TRAINING LOAD & FATIGUE:
+- Training Load: 10 TSS
+- Work Above FTP: 1.8 kJ
+- W'bal Depletion: 477 J
+- W'bal Remaining: 97.94396551724138%
+
+POWER ZONE DISTRIBUTION:
+- Z1: 21.7min (84.9%)
+- Z2: 2.2min (8.5%)
+- Z3: 1.0min (3.9%)
+- Z4: 0.5min (2.0%)
+- Z5: 0.1min (0.3%)
+- Z6: 0.1min (0.3%)
+- Z7: 0.0min (0.1%)
+- SS: 0.3min (1.3%)
+
+SUBJECTIVE MEASURES:
+- Feel Rating: 2/5 (1=best, 5=worst)
+- RPE: 2/10
+- Session Comments: Legs feel good even after hard ride yesterday.
+
+ATHLETE'S OWN WORDS (CRITICAL FOR TRAINING DECISIONS):
+"Legs feel good even after hard ride yesterday."
+
+COMMENT ANALYSIS:
+- Comment Sentiment: neutral (score: 0)
+- Positive Indicators: good
+- Negative Indicators: hard
+- Fatigue Signals: None
+- Recovery Signals: None
+
+RULE-BASED COACHING INSIGHTS:
+- Intensity Zone: Tim Cusick Zone 1 (Active Recovery - Parasympathetic restoration)
+- Intensity Description: Tim Cusick: Active recovery - promotes parasympathetic recovery and adaptation
+- Fatigue Score: 2.0/10
+- Fatigue Level: low
+- Key Recommendations: Tim Cusick: Low fatigue - can progress aerobic base or sweet spot; Tim Cusick Base 2: Add intensive aerobic work (sweet spot) per methodology
+
+WORKOUT ADJUSTMENT ANALYSIS:
+- Next Workout Intensity: maintain
+- Intensity Adjustment: +0%
+- Volume Adjustment: +0%
+- Recommended Type: endurance
+- Specific Adjustments: 
+
+RECENT FITNESS METRICS:
+- Current CTL (Fitness): 68.2
+- Current ATL (Fatigue): 52.2
+- Current TSB (Form): 16.1
+- Ramp Rate: -3.16 TSS/day
+
+RECENT TRAINING CONTEXT (Last 7 days):
+- 2025-09-21: Marion County Road Cycling - 10 TSS
+- 2025-09-20: 3-Hour Rehearsal - 209 TSS
+- 2025-09-18: Endurance with 3x 3m  @215w - 78 TSS
+- 2025-09-17: Recovery - 18 TSS
+- 2025-09-16: Endurance with 3m  @200w - 41 TSS
+
+UPCOMING PLANNED WORKOUTS:
+- 2025-09-23: Climbing Intervals - 58 TSS
+- 2025-09-24: Recovery - 11 TSS
+- 2025-09-25: Multiple Climb Simulation - 92 TSS
+
+[RACE] UPCOMING RACES & EVENTS:
+- Ashes to Glory Race (RACE_A) - 2025-10-05 - 12 DAYS TO GO [TARGET] FINAL PREPARATION PHASE
+
+[WARNING] CRITICAL: All training recommendations must prioritize race preparation and periodization!
+
+TIM CUSICK TRAINING METHODOLOGY ANALYSIS (via Intervals.icu):
+=============================================================
+84-Day Power Curve: ✓ Available
+Workout vs Curve: 134w vs 275w (0.49x)
+Curve Adherence: below_curve
+
+TIM CUSICK'S PERIODIZATION ANALYSIS:
+- Current Phase: Race Specific
+- Tim Cusick Training Focus: tim_cusick_taper_and_sharpen
+- Days to A-Race: 12 (Tim Cusick race-aware periodization active)
+
+TIM CUSICK'S TESTING RECOMMENDATIONS:
+- Protocol: WKO 5-Day Structured Testing Protocol (Tim Cusick)
+- Priority: high

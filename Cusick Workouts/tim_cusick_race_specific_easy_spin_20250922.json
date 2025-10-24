@@ -1,0 +1,15 @@
+{
+  "name": "Tim Cusick Active Recovery",
+  "description": "Easy recovery ride",
+  "duration": 45,
+  "ftp": 275,
+  "intervals": [
+    {
+      "duration": 45,
+      "power": 151,
+      "description": "Active Recovery (151W)"
+    }
+  ],
+  "tim_cusick_focus": "Recovery and adaptation - supercompensation",
+  "phase": "RECOVERY"
+}

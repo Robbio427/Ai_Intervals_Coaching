@@ -1,0 +1,70 @@
+{
+  "name": "Tim Cusick VO2max Intervals",
+  "description": "Peak power development",
+  "duration": 90,
+  "ftp": 275,
+  "intervals": [
+    {
+      "duration": 15,
+      "power": 206,
+      "description": "Warm-up"
+    },
+    {
+      "duration": 5,
+      "power": 247,
+      "description": "Build"
+    },
+    {
+      "duration": 3,
+      "power": 330,
+      "description": "VO2max Interval 1 (330W)"
+    },
+    {
+      "duration": 3,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 3,
+      "power": 330,
+      "description": "VO2max Interval 2 (330W)"
+    },
+    {
+      "duration": 3,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 3,
+      "power": 330,
+      "description": "VO2max Interval 3 (330W)"
+    },
+    {
+      "duration": 3,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 3,
+      "power": 330,
+      "description": "VO2max Interval 4 (330W)"
+    },
+    {
+      "duration": 3,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 3,
+      "power": 330,
+      "description": "VO2max Interval 5 (330W)"
+    },
+    {
+      "duration": 15,
+      "power": 151,
+      "description": "Cool-down"
+    }
+  ],
+  "tim_cusick_focus": "Peak power development - 3-6 week intensive block",
+  "phase": "BUILD_2"
+}

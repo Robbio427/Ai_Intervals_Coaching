@@ -1,0 +1,79 @@
+{
+  "primary_energy_system": "mixed_aerobic_anaerobic",
+  "power_demand_profile": "variable_surging",
+  "typical_intensity": 0.9,
+  "power_variability": "high",
+  "tactical_demands": "high",
+  "key_limiters": [
+    "repeatability",
+    "recovery",
+    "surge_power",
+    "climbing_power",
+    "power_to_weight"
+  ],
+  "tim_cusick_focus": "Power repeatability - neuromuscular + aerobic",
+  "event_type": "ROAD_RACE",
+  "duration_minutes": 180,
+  "terrain_type": "HILLY",
+  "duration_hours": 3.0,
+  "terrain_focus": "sustained climbing and recovery",
+  "distance_km": 100.0,
+  "avg_speed_kmh": 33.3,
+  "elevation_gain_m": 1500,
+  "elevation_rate": 15.0,
+  "power_demands": {
+    "critical_power": 248,
+    "target_normalized_power": 248,
+    "expected_avg_power": 228
+  },
+  "key_training_durations": {
+    "vo2max": [
+      5,
+      8,
+      12
+    ],
+    "threshold": [
+      15,
+      20,
+      30,
+      45
+    ],
+    "sweet_spot": [
+      30,
+      45,
+      60,
+      90
+    ],
+    "tempo": [
+      45,
+      60,
+      90,
+      120
+    ]
+  },
+  "energy_systems": {
+    "phosphocreatine": 3,
+    "anaerobic_glycolysis": 8,
+    "aerobic": 89
+  },
+  "wko_metrics": {
+    "predicted_tss": 2,
+    "intensity_factor": 0.9,
+    "work_capacity_demand": "High - Capacity limited",
+    "power_demand_rating": 10.8
+  },
+  "training_priorities": [
+    "Aerobic capacity development",
+    "Anaerobic power development",
+    "Power-to-weight optimization",
+    "Recovery between efforts"
+  ],
+  "capacity_vs_power": {
+    "capacity_score": 3.0,
+    "power_score": 4.5,
+    "primary_limiter": "Power",
+    "training_emphasis": "Intensity and power development",
+    "tim_cusick_phase_focus": "Intensive power development",
+    "capacity_to_power_ratio": 0.67
+  }
+}

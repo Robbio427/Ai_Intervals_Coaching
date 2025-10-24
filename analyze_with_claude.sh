@@ -100,7 +100,7 @@ interactive_mode() {
         echo "4. 💬 Next-day workout adjuster - Comment-focused single workout adjustment"
         echo "5. 🔧 Advanced workout adjuster + Claude AI"
         echo "6. 📊 Basic rule-based analysis only"
-        echo "7. 🎯 Select specific activity by number (Master Analysis)"
+        echo "7. 🎯 Select specific activity by number (Claude Workout Coach)"
         echo "8. 🆔 Enter specific activity ID (Master Analysis)"
         echo "9. ❌ Exit"
         echo
@@ -128,7 +128,7 @@ interactive_mode() {
                 echo "   📈 Fitness trends"
                 echo "   📅 Training context"
                 echo ""
-                python3 "$SCRIPT_DIR/master_claude_coach.py"
+                /Library/Frameworks/Python.framework/Versions/3.8/bin/python3 "$SCRIPT_DIR/master_claude_coach.py"
             else
                 echo "📊 Analyzing latest workout..."
                 python3 "$SCRIPT_DIR/workout_analyzer.py"
@@ -250,8 +250,8 @@ else:
     print('ERROR: Invalid selection', file=sys.stderr)
 ")
                     if [ ! -z "$activity_id" ]; then
-                        echo "🚀 Running MASTER ANALYSIS for activity: $activity_id"
-                        python3 "$SCRIPT_DIR/master_claude_coach.py" --activity-id "$activity_id"
+                        echo "🚀 Running Claude Workout Coach for activity: $activity_id"
+                        /Library/Frameworks/Python.framework/Versions/3.8/bin/python3 "$SCRIPT_DIR/claude_workout_coach.py" --activity-id "$activity_id"
                     else
                         echo "❌ Invalid selection"
                         return 1
@@ -270,7 +270,7 @@ else:
                 read -p "Enter activity ID (e.g., i97068801): " activity_id
                 if [ ! -z "$activity_id" ]; then
                     echo "🚀 Running MASTER ANALYSIS for activity: $activity_id"
-                    python3 "$SCRIPT_DIR/master_claude_coach.py" --activity-id "$activity_id"
+                    /Library/Frameworks/Python.framework/Versions/3.8/bin/python3 "$SCRIPT_DIR/master_claude_coach.py" --activity-id "$activity_id"
                 else
                     echo "❌ No activity ID entered"
                     return 1
@@ -330,7 +330,7 @@ elif [ "$1" = "--master" ]; then
     # Master analysis mode
     if check_claude_key; then
         echo "🚀 Running MASTER ANALYSIS - All components through Claude AI..."
-        python3 "$SCRIPT_DIR/master_claude_coach.py"
+        /Library/Frameworks/Python.framework/Versions/3.8/bin/python3 "$SCRIPT_DIR/master_claude_coach.py"
     else
         echo "❌ Claude API key required for master analysis"
         exit 1
@@ -349,7 +349,7 @@ elif [ $# -eq 1 ]; then
     # Single argument - use master analysis if Claude available
     if check_claude_key; then
         echo "🚀 Running MASTER ANALYSIS for activity: $1"
-        python3 "$SCRIPT_DIR/master_claude_coach.py" --activity-id "$1"
+        /Library/Frameworks/Python.framework/Versions/3.8/bin/python3 "$SCRIPT_DIR/master_claude_coach.py" --activity-id "$1"
     else
         echo "📊 Analyzing activity with basic analysis: $1"
         python3 "$SCRIPT_DIR/workout_analyzer.py" --activity-id "$1"

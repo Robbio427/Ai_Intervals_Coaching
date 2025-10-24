@@ -1,0 +1,89 @@
+{
+  "athlete_ftp": 290, 
+  "phases": [
+    {
+      "weekly_tss": 600, 
+      "phase_name": "Vo2 Build", 
+      "recovery_emphasis": 1.4, 
+      "adaptation_focus": "Peak power development - Tim Cusick's 3-6 week intensive block for maximum adaptation", 
+      "end_date": "2025-01-22", 
+      "phase": "TrainingPhase.BUILD_2", 
+      "weeks": 1, 
+      "key_workouts": [
+        "threshold_intervals", 
+        "vo2max_intervals", 
+        "sweet_spot"
+      ], 
+      "start_date": "2025-01-15", 
+      "tim_cusick_focus": "Peak Training Load - Maximum sustainable training stress"
+    }, 
+    {
+      "weekly_tss": 450, 
+      "phase_name": "Tempo Base", 
+      "recovery_emphasis": 0.9, 
+      "adaptation_focus": "Intensive aerobic development - bridging LT1 to LT2 gap (WKO methodology)", 
+      "end_date": "2025-02-19", 
+      "phase": "TrainingPhase.BASE_2", 
+      "weeks": 4, 
+      "key_workouts": [
+        "tempo_intervals", 
+        "sweet_spot_progression", 
+        "aerobic_endurance"
+      ], 
+      "start_date": "2025-01-22", 
+      "tim_cusick_focus": "Intensive Aerobic Development - Sweet spot progression"
+    }, 
+    {
+      "weekly_tss": 510, 
+      "phase_name": "Sweet Spot Base", 
+      "recovery_emphasis": 1.0, 
+      "adaptation_focus": "Sweet spot/threshold capacity - closing LT2 to VO2max gap (WKO)", 
+      "end_date": "2025-03-19", 
+      "phase": "TrainingPhase.BASE_3", 
+      "weeks": 4, 
+      "key_workouts": [
+        "sweet_spot", 
+        "threshold_intervals", 
+        "tempo_builds"
+      ], 
+      "start_date": "2025-02-19", 
+      "tim_cusick_focus": "Threshold/Sweet Spot - Closing LT2 to VO2max gap"
+    }, 
+    {
+      "weekly_tss": 300, 
+      "phase_name": "Race Specific", 
+      "recovery_emphasis": 1.8, 
+      "adaptation_focus": "Peak performance - supercompensation through reduced volume with maintained intensity sharpness", 
+      "end_date": "2025-03-26", 
+      "phase": "TrainingPhase.PEAK", 
+      "weeks": 1, 
+      "key_workouts": [
+        "race_openers", 
+        "short_efforts", 
+        "race_simulation"
+      ], 
+      "start_date": "2025-03-19", 
+      "tim_cusick_focus": "Taper & Peak - Maintain intensity, reduce volume"
+    }, 
+    {
+      "weekly_tss": 570, 
+      "phase_name": "Threshold Build", 
+      "recovery_emphasis": 1.2, 
+      "adaptation_focus": "Capacity vs Power assessment - building race-specific power on established aerobic foundation", 
+      "end_date": "2025-04-09", 
+      "phase": "TrainingPhase.BUILD_1", 
+      "weeks": 2, 
+      "key_workouts": [
+        "threshold_intervals", 
+        "sweet_spot", 
+        "tempo_intervals"
+      ], 
+      "start_date": "2025-03-26", 
+      "tim_cusick_focus": "Threshold Development - Race-specific power on aerobic base"
+    }
+  ], 
+  "methodology": "Tim Cusick Periodization", 
+  "created_date": "2025-09-22T17:43:41.281869", 
+  "event_date": "2025-05-15", 
+  "start_date": "2025-01-15"
+}

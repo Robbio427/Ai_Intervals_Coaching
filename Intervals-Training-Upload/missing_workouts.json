@@ -1,0 +1,129 @@
+{
+    "trainings": [
+        {
+            "date": "2026-04-19",
+            "name": "Bike - Pre-race Recovery",
+            "steps": [
+                {
+                    "duration": "45m",
+                    "zone": "Z1",
+                    "description": "178W very easy"
+                }
+            ]
+        },
+        {
+            "date": "2026-04-21",
+            "name": "Bike - Race Readiness",
+            "steps": [
+                {
+                    "duration": "15m",
+                    "zone": "Z1",
+                    "description": "175W warm-up"
+                },
+                {
+                    "duration": "2m",
+                    "zone": "Z5",
+                    "description": "310W open the legs"
+                },
+                {
+                    "duration": "6m",
+                    "zone": "Z1",
+                    "description": "Recovery 165W"
+                },
+                {
+                    "duration": "2m",
+                    "zone": "Z5",
+                    "description": "310W"
+                },
+                {
+                    "duration": "6m",
+                    "zone": "Z1",
+                    "description": "Recovery 165W"
+                },
+                {
+                    "duration": "2m",
+                    "zone": "Z5",
+                    "description": "310W"
+                },
+                {
+                    "duration": "27m",
+                    "zone": "Z1",
+                    "description": "Cool-down - should feel snappy not fatiguing"
+                }
+            ]
+        },
+        {
+            "date": "2026-04-22",
+            "name": "Bike - Easy Spin",
+            "steps": [
+                {
+                    "duration": "45m",
+                    "zone": "Z2",
+                    "description": "185W very easy"
+                }
+            ]
+        },
+        {
+            "date": "2026-04-23",
+            "name": "Bike - Final Touches",
+            "steps": [
+                {
+                    "duration": "10m",
+                    "zone": "Z1",
+                    "description": "170W warm-up"
+                },
+                {
+                    "duration": "30s",
+                    "zone": "Z5",
+                    "description": "340W neuromuscular activation"
+                },
+                {
+                    "duration": "3m",
+                    "zone": "Z1",
+                    "description": "Full recovery"
+                },
+                {
+                    "duration": "30s",
+                    "zone": "Z5",
+                    "description": "340W"
+                },
+                {
+                    "duration": "3m",
+                    "zone": "Z1",
+                    "description": "Full recovery"
+                },
+                {
+                    "duration": "30s",
+                    "zone": "Z5",
+                    "description": "340W"
+                },
+                {
+                    "duration": "3m",
+                    "zone": "Z1",
+                    "description": "Full recovery"
+                },
+                {
+                    "duration": "30s",
+                    "zone": "Z5",
+                    "description": "340W"
+                },
+                {
+                    "duration": "21m",
+                    "zone": "Z1",
+                    "description": "Cool-down - Short and snappy"
+                }
+            ]
+        },
+        {
+            "date": "2026-04-25",
+            "name": "Bike - Pre-race Spin",
+            "steps": [
+                {
+                    "duration": "30m",
+                    "zone": "Z1",
+                    "description": "178W with 3x45sec@280W openers - Just loosen legs"
+                }
+            ]
+        }
+    ]
+}

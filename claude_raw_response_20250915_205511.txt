@@ -1,0 +1,127 @@
+RAW CLAUDE RESPONSE FOR DEBUGGING:
+==================================================
+# 🔄 TRAINING PLAN ADJUSTMENTS
+
+**WORKOUT 1 - 2025-09-15 - Recovery:**
+- Modification: KEEP AS-IS
+- New TSS Target: 10 (from 10)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Recovery
+- Progressive Element: Facilitates recovery while maintaining blood flow to muscles
+- Comment Influence: "Feeling better, legs slightly sore" indicates recovery is progressing well but not complete
+- Recovery vs. Progress Balance: Prioritizes recovery to prepare for quality work in subsequent sessions
+- Rationale: The athlete's comment about slight soreness confirms the need for this recovery day. With a positive TSB (+8.6) and recent high-load sessions, this easy ride will promote active recovery without compromising adaptation.
+
+**WORKOUT 2 - 2025-09-16 - Endurance with 3m @200w:**
+- Modification: KEEP AS-IS
+- New TSS Target: 41 (from 41)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Endurance with light tempo
+- Progressive Element: Maintains aerobic stimulus while allowing continued recovery
+- Comment Influence: "Feeling better" suggests readiness for moderate endurance work
+- Recovery vs. Progress Balance: Provides training stimulus while respecting recovery needs
+- Rationale: The endurance intensity with short 200W intervals (73% FTP) is appropriate given the athlete's improving recovery state. The positive TSB supports this level of work, and the structure provides enough stimulus to maintain aerobic development.
+
+**WORKOUT 3 - 2025-09-17 - Recovery:**
+- Modification: REPLACE
+- New TSS Target: 15 (from 11)
+- Intensity Changes: Add light technique drills
+- Volume Changes: Increase to 40 minutes
+- Workout Type: Recovery with skills focus
+- Progressive Element: Adds pedaling efficiency work during recovery
+- Comment Influence: "Legs slightly sore" suggests need for continued recovery but improving condition
+- Recovery vs. Progress Balance: Maintains recovery priority while adding skill development
+- Rationale: Rather than just easy spinning, adding pedaling drills provides technical progression without increasing physiological stress. This addresses the progressive overload principle through skill development during a recovery day.
+
+**WORKOUT 4 - 2025-09-18 - Endurance with 3m @200w:**
+- Modification: REPLACE
+- New TSS Target: 50 (from 41)
+- Intensity Changes: Increase interval intensity to 215W
+- Volume Changes: Add one additional interval set
+- Workout Type: Endurance with moderate tempo
+- Progressive Element: Increases both volume and intensity from Tuesday's similar workout
+- Comment Influence: "Feeling better" indicates capacity for progressive loading
+- Recovery vs. Progress Balance: Provides clear progression while maintaining manageable load
+- Rationale: By Thursday, the athlete should be well-recovered and ready for increased load. This modification creates a clear progression from Tuesday's workout, supporting the progressive overload principle.
+
+**WORKOUT 5 - 2025-09-20 - Endurance w/ 2x 10m @220w:**
+- Modification: KEEP AS-IS
+- New TSS Target: 99 (from 99)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Endurance with sustained tempo
+- Progressive Element: Substantial increase in both duration and intensity from weekday sessions
+- Comment Influence: Recovery trajectory suggests readiness for significant load by weekend
+- Recovery vs. Progress Balance: Provides substantial training stimulus after adequate recovery
+- Rationale: This workout represents appropriate progression in the training plan. The 220W intervals (80% FTP) for 10 minutes will provide significant aerobic stimulus while remaining below threshold, supporting endurance development.
+
+**WORKOUT 6 - 2025-09-21 - Recovery:**
+- Modification: REPLACE
+- New TSS Target: 30 (from 22)
+- Intensity Changes: Add 2x5min at 190-200W
+- Volume Changes: Keep at 60 minutes
+- Workout Type: Active recovery with light endurance
+- Progressive Element: Introduces light endurance segments within recovery ride
+- Comment Influence: Improving recovery status suggests capacity for light structured work
+- Recovery vs. Progress Balance: Primarily recovery-focused but with small training stimulus
+- Rationale: Adding two short endurance segments provides a small training stimulus while maintaining the recovery nature of the ride. This prevents complete detraining while still allowing for recovery after Saturday's substantial session.
+
+# 🎯 WEEKLY TRAINING LOAD ADJUSTMENTS
+
+- Target Weekly TSS: 245 (adjusted from 224)
+- Training Stress Balance Goal: +3 to +5 by week end
+- Key Priority Sessions: Saturday's endurance session (99 TSS) remains the key workout
+- Recovery Requirements: Ensure 7-8 hours of quality sleep, particularly before and after Saturday's session
+
+# 📈 PROGRESSIVE OVERLOAD STRATEGY
+
+- Fitness Development Focus: Aerobic endurance with gradual tempo progression
+- Progressive Elements Maintained: Increasing intensity of tempo intervals (200W → 215W → 220W) throughout week
+- Volume/Intensity Balance: Moderate volume with strategic intensity increases on key days
+- Technique/Skills Opportunities: Pedaling efficiency drills during Wednesday's recovery session
+- Next Week Preparation: This week builds aerobic capacity while setting up for potential threshold work next week
+
+# 📅 PERIODIZATION RECOMMENDATIONS
+
+- Immediate Phase (Next 3-5 days): Recovery-to-Build transition
+- Training Focus: Aerobic endurance with progressive tempo work
+- Adaptation Timeline: Athlete should be ready for threshold-focused work beginning next Tuesday
+
+# 💬 COMMENT-DRIVEN INSIGHTS
+
+- Subjective Fatigue Signals: "Legs slightly sore" indicates residual fatigue from previous high-load sessions
+- Recovery Indicators: "Feeling better" suggests positive recovery trajectory
+- Motivation/Mental State: Neutral to positive based on comment tone
+- Physical Symptoms: Mild soreness but no concerning pain or excessive fatigue mentioned
+
+# ⚠️ CRITICAL MODIFICATIONS
+
+The most important change is adding progressive elements to recovery days (Wednesday and Sunday) to maintain training stimulus while respecting recovery needs. This addresses the critical coaching principle of balancing immediate recovery with continued adaptation.
+
+# 🔧 SPECIFIC WORKOUT PRESCRIPTIONS
+
+**WORKOUT 3 REPLACEMENT (2025-09-17):**
+- 5m 100-130w
+- 5m single-leg drills alternating 30sec each leg at 80-100w
+- 15m 120-150w with focus on pedaling smoothness (90-100rpm)
+- 5m high-cadence drills (105-115rpm) at 100-120w
+- 5m pedaling form focus (seated/standing transitions) at 130-150w
+- 5m 100-130w cooldown
+
+**WORKOUT 4 REPLACEMENT (2025-09-18):**
+- 5m 100-130w
+4x
+- 12m 160-180w
+- 3m 215w
+- 5m 100-140w
+
+**WORKOUT 6 REPLACEMENT (2025-09-21):**
+- 15m 100-150w
+- 5m 190-200w
+- 15m 120-150w
+- 5m 190-200w
+- 20m 100-140w
+
+These modifications maintain the recovery focus where needed while adding progressive elements to prevent fitness stagnation. The power targets are specific to the athlete's 275W FTP and create a logical progression throughout the week.

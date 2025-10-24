@@ -1,0 +1,70 @@
+{
+  "primary_energy_system": "aerobic_threshold",
+  "power_demand_profile": "sustained_steady",
+  "typical_intensity": 0.95,
+  "power_variability": "low",
+  "tactical_demands": "minimal",
+  "key_limiters": [
+    "threshold_power",
+    "aerobic_capacity",
+    "position"
+  ],
+  "tim_cusick_focus": "Maximum sustainable power - capacity dominant",
+  "event_type": "TIME_TRIAL",
+  "duration_minutes": 60,
+  "terrain_type": "FLAT",
+  "duration_hours": 1.0,
+  "terrain_focus": "aerodynamics and sustained power",
+  "distance_km": 40.0,
+  "avg_speed_kmh": 40.0,
+  "power_demands": {
+    "critical_power": 261,
+    "target_normalized_power": 261,
+    "expected_avg_power": 240
+  },
+  "key_training_durations": {
+    "neuromuscular": [
+      10,
+      15,
+      30
+    ],
+    "anaerobic": [
+      60,
+      90,
+      120
+    ],
+    "vo2max": [
+      3,
+      5,
+      8
+    ],
+    "threshold": [
+      8,
+      12,
+      15
+    ]
+  },
+  "energy_systems": {
+    "phosphocreatine": 8,
+    "anaerobic_glycolysis": 25,
+    "aerobic": 67
+  },
+  "wko_metrics": {
+    "predicted_tss": 1,
+    "intensity_factor": 0.95,
+    "work_capacity_demand": "Low - Power limited",
+    "power_demand_rating": 9.5
+  },
+  "training_priorities": [
+    "Aerobic capacity development",
+    "Threshold power development"
+  ],
+  "capacity_vs_power": {
+    "capacity_score": 1.0,
+    "power_score": 4.75,
+    "primary_limiter": "Power",
+    "training_emphasis": "Intensity and power development",
+    "tim_cusick_phase_focus": "Intensive power development",
+    "capacity_to_power_ratio": 0.21
+  }
+}

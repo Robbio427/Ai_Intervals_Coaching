@@ -1,0 +1,45 @@
+{
+  "name": "Tim Cusick Sweet Spot Intervals",
+  "description": "Building threshold power capacity",
+  "duration": 90,
+  "ftp": 275,
+  "intervals": [
+    {
+      "duration": 15,
+      "power": 206,
+      "description": "Warm-up"
+    },
+    {
+      "duration": 20,
+      "power": 242,
+      "description": "Sweet Spot Block 1 (242W)"
+    },
+    {
+      "duration": 5,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 20,
+      "power": 242,
+      "description": "Sweet Spot Block 2 (242W)"
+    },
+    {
+      "duration": 5,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 15,
+      "power": 242,
+      "description": "Sweet Spot Block 3 (242W)"
+    },
+    {
+      "duration": 10,
+      "power": 151,
+      "description": "Cool-down"
+    }
+  ],
+  "tim_cusick_focus": "Sweet spot capacity - closing LT2 to VO2max gap",
+  "phase": "BASE_2"
+}

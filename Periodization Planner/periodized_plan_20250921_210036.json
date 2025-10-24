@@ -1,0 +1,205 @@
+{
+  "phase_plans": [
+    {
+      "end_date": "2025-12-28", 
+      "duration_weeks": 10, 
+      "philosophy": "polarized", 
+      "days_to_race": 189, 
+      "weekly_tss": 350, 
+      "recovery_emphasis": 1.0, 
+      "intensity_distribution": {
+        "zone_4": "13.4%", 
+        "zone_5_plus": "8.9%", 
+        "zone_1": "0.0%", 
+        "zone_3": "8.9%", 
+        "zone_2": "68.8%"
+      }, 
+      "current_phase": "aerobic_base", 
+      "zone_time_hours": {
+        "zone_4": 0.5, 
+        "zone_5_plus": 0.3, 
+        "zone_1": 0.0, 
+        "zone_3": 0.4, 
+        "zone_2": 4.0
+      }, 
+      "total_hours": 5.1, 
+      "key_workouts": [], 
+      "start_date": "2025-10-19", 
+      "adaptation_focus": "General fitness"
+    }, 
+    {
+      "end_date": "2026-01-25", 
+      "duration_weeks": 4, 
+      "philosophy": "pyramidal", 
+      "days_to_race": 119, 
+      "weekly_tss": 350, 
+      "recovery_emphasis": 1.0, 
+      "intensity_distribution": {
+        "zone_4": "12.1%", 
+        "zone_5_plus": "6.5%", 
+        "zone_1": "0.0%", 
+        "zone_3": "18.7%", 
+        "zone_2": "62.6%"
+      }, 
+      "current_phase": "tempo_base", 
+      "zone_time_hours": {
+        "zone_4": 0.4, 
+        "zone_5_plus": 0.2, 
+        "zone_1": 0.0, 
+        "zone_3": 0.8, 
+        "zone_2": 3.7
+      }, 
+      "total_hours": 5.0, 
+      "key_workouts": [], 
+      "start_date": "2025-12-28", 
+      "adaptation_focus": "General fitness"
+    }, 
+    {
+      "end_date": "2026-02-22", 
+      "duration_weeks": 4, 
+      "philosophy": "threshold", 
+      "days_to_race": 91, 
+      "weekly_tss": 367, 
+      "recovery_emphasis": 1.0, 
+      "intensity_distribution": {
+        "zone_4": "12.1%", 
+        "zone_5_plus": "6.5%", 
+        "zone_1": "0.0%", 
+        "zone_3": "23.4%", 
+        "zone_2": "57.9%"
+      }, 
+      "current_phase": "sweet_spot_base", 
+      "zone_time_hours": {
+        "zone_4": 0.4, 
+        "zone_5_plus": 0.2, 
+        "zone_1": 0.0, 
+        "zone_3": 1.0, 
+        "zone_2": 3.5
+      }, 
+      "total_hours": 5.2, 
+      "key_workouts": [
+        {
+          "power_source": "84-day power curve Zone 3", 
+          "name": "Sweet Spot Intervals", 
+          "structure": "3x\\n- 20m 209-247w\\n- 5m 107w", 
+          "description": "Sweet spot power development (Zone 3: 209-247w)"
+        }, 
+        {
+          "power_source": "84-day power curve Zone 3-4 for gravel climbing", 
+          "name": "Gravel Climbing Intervals", 
+          "structure": "4x\\n- 12m 209w-250w\\n- 8m 107w", 
+          "description": "Sustained climbing power for hilly gravel (Z3-Z4: 209-250w)"
+        }, 
+        {
+          "power_source": "84-day power curve 1-min power for gravel punches", 
+          "name": "Gravel VO2 Punches", 
+          "structure": "8x\\n- 90s 363w-400w\\n- 90s 107w", 
+          "description": "Short VO2max efforts for punchy gravel climbs (1-min power: 371w)"
+        }, 
+        {
+          "power_source": "84-day power curve gravel-specific endurance", 
+          "name": "Gravel Endurance", 
+          "structure": "90m 154w-209w with 6x 2m 250w surges", 
+          "description": "Gravel race simulation with power surges (Base: 154-209w, Surges: 250w)"
+        }
+      ], 
+      "start_date": "2026-01-25", 
+      "adaptation_focus": "Gravel-specific power and endurance"
+    }, 
+    {
+      "end_date": "2026-03-22", 
+      "duration_weeks": 4, 
+      "philosophy": "threshold", 
+      "days_to_race": 63, 
+      "weekly_tss": 350, 
+      "recovery_emphasis": 1.0, 
+      "intensity_distribution": {
+        "zone_4": "20.5%", 
+        "zone_5_plus": "6.2%", 
+        "zone_1": "0.0%", 
+        "zone_3": "26.8%", 
+        "zone_2": "46.4%"
+      }, 
+      "current_phase": "threshold_build", 
+      "zone_time_hours": {
+        "zone_4": 0.7, 
+        "zone_5_plus": 0.2, 
+        "zone_1": 0.0, 
+        "zone_3": 1.1, 
+        "zone_2": 2.7
+      }, 
+      "total_hours": 4.7, 
+      "key_workouts": [], 
+      "start_date": "2026-02-22", 
+      "adaptation_focus": "General fitness"
+    }, 
+    {
+      "end_date": "2026-04-12", 
+      "duration_weeks": 3, 
+      "philosophy": "polarized", 
+      "days_to_race": 35, 
+      "weekly_tss": 350, 
+      "recovery_emphasis": 1.0, 
+      "intensity_distribution": {
+        "zone_4": "13.4%", 
+        "zone_5_plus": "13.4%", 
+        "zone_1": "0.0%", 
+        "zone_3": "8.9%", 
+        "zone_2": "64.3%"
+      }, 
+      "current_phase": "vo2_build", 
+      "zone_time_hours": {
+        "zone_4": 0.5, 
+        "zone_5_plus": 0.4, 
+        "zone_1": 0.0, 
+        "zone_3": 0.4, 
+        "zone_2": 3.7
+      }, 
+      "total_hours": 5.0, 
+      "key_workouts": [], 
+      "start_date": "2026-03-22", 
+      "adaptation_focus": "General fitness"
+    }, 
+    {
+      "end_date": "2026-04-26", 
+      "duration_weeks": 2, 
+      "philosophy": "polarized", 
+      "days_to_race": 14, 
+      "weekly_tss": 350, 
+      "recovery_emphasis": 1.0, 
+      "intensity_distribution": {
+        "zone_4": "18.7%", 
+        "zone_5_plus": "14.0%", 
+        "zone_1": "0.0%", 
+        "zone_3": "9.3%", 
+        "zone_2": "57.9%"
+      }, 
+      "current_phase": "race_specific", 
+      "zone_time_hours": {
+        "zone_4": 0.7, 
+        "zone_5_plus": 0.4, 
+        "zone_1": 0.0, 
+        "zone_3": 0.4, 
+        "zone_2": 3.4
+      }, 
+      "total_hours": 4.8, 
+      "key_workouts": [], 
+      "start_date": "2026-04-12", 
+      "adaptation_focus": "General fitness"
+    }
+  ], 
+  "power_curve_data": {
+    "zone_4_range": [
+      250, 
+      288
+    ], 
+    "1min": 371, 
+    "20min": 275, 
+    "5s": 605, 
+    "5min": 316
+  }, 
+  "race_type": "hilly_gravel", 
+  "race_date": "2026-04-26", 
+  "start_date": "2025-10-19", 
+  "total_weeks": 27
+}

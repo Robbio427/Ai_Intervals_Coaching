@@ -49,6 +49,12 @@ class ClaudeAdaptiveDeloadPlanner(MasterClaudeCoach):
         
         self.athlete_ftp = athlete_ftp
         self.current_phase = None
+        
+        # Race awareness attributes
+        self.upcoming_races = None
+        self.next_a_race = None
+        self.days_to_a_race = None
+        self.race_aware_mode = False
     
     def set_current_phase(self, phase_name: str):
         """Set the current training phase for periodization context."""
@@ -74,6 +80,88 @@ class ClaudeAdaptiveDeloadPlanner(MasterClaudeCoach):
         except Exception as e:
             print(f"⚠️  Error setting phase: {e}, using BASE_3 as default")
             self.current_phase = self.periodization.TrainingPhase.BASE_3
+    
+    def analyze_race_context_for_deloading(self):
+        """Analyze upcoming races to adjust deload timing."""
+        print("🏁 Analyzing race context for deload planning...")
+        
+        # Get upcoming races using inherited method from MasterClaudeCoach
+        self.upcoming_races = self.get_upcoming_races(days_ahead=120)  # Look ahead 4 months
+        
+        if not self.upcoming_races:
+            print("   No upcoming races detected - normal deload scheduling")
+            self.race_aware_mode = False
+            return
+        
+        # Find next A-race
+        a_races = [race for race in self.upcoming_races if race.get('race_priority') == 'A']
+        
+        if a_races:
+            self.next_a_race = a_races[0]  # Earliest A-race
+            race_date = self.next_a_race.get('start_date_local', '')[:10]
+            race_name = self.next_a_race.get('name', 'A-Race')
+            
+            try:
+                race_datetime = datetime.strptime(race_date, '%Y-%m-%d')
+                self.days_to_a_race = (race_datetime - datetime.now()).days
+                self.race_aware_mode = True
+                
+                print(f"🎯 A-RACE DETECTED: {race_name} - {self.days_to_a_race} days away")
+                print("   Deload timing will be adjusted to avoid race preparation interference")
+                
+            except ValueError:
+                print(f"⚠️  Could not parse race date: {race_date}")
+                self.race_aware_mode = False
+        else:
+            print("   Only B/C races detected - normal deload scheduling")
+            self.race_aware_mode = False
+    
+    def should_avoid_deload_for_race(self) -> Tuple[bool, str]:
+        """Check if deload should be avoided due to A-race proximity."""
+        if not self.race_aware_mode or not self.days_to_a_race:
+            return False, "No race considerations"
+        
+        race_name = self.next_a_race.get('name', 'A-Race')
+        
+        # Avoid deloads in critical race preparation periods
+        if self.days_to_a_race <= 14:
+            return True, f"RACE PREPARATION: {race_name} in {self.days_to_a_race} days - avoid deload to maintain race fitness"
+        elif self.days_to_a_race <= 28:
+            return True, f"FINAL BUILD: {race_name} in {self.days_to_a_race} days - maintain training momentum"
+        
+        # If deload would occur too close to race (within 21 days), avoid it
+        # Assuming typical deload is 1 week, check if deload + recovery would interfere
+        if self.days_to_a_race <= 35:  # 2 weeks deload + 3 weeks to race
+            return True, f"RACE PROXIMITY: {race_name} in {self.days_to_a_race} days - deload would interfere with final preparation"
+        
+        return False, f"Safe to deload - {race_name} is {self.days_to_a_race} days away"
+    
+    def get_race_aware_deload_context(self) -> str:
+        """Generate race-aware deload context for Claude."""
+        if not self.race_aware_mode:
+            return "\n📝 NO A-RACES DETECTED - Standard deload timing can be applied."
+        
+        avoid_deload, reason = self.should_avoid_deload_for_race()
+        race_name = self.next_a_race.get('name', 'A-Race')
+        
+        context = f"\n\n🏁 RACE-AWARE DELOAD PLANNING:\n"
+        context += f"🎯 Next A-Race: {race_name} - {self.days_to_a_race} days away\n"
+        
+        if avoid_deload:
+            context += "🚫 DELOAD RESTRICTION: " + reason + "\n"
+            context += "⚡ ALTERNATIVE: Use recovery modulation instead of full deload\n"
+            context += "🎯 PRIORITY: Maintain training stimulus for race preparation\n"
+        else:
+            context += "✅ DELOAD SAFE: " + reason + "\n"
+            context += "📅 POST-DELOAD: Plan recovery to align with race build phase\n"
+        
+        # Show B/C races for awareness
+        b_c_races = [race for race in self.upcoming_races if race.get('race_priority') in ['B', 'C']]
+        if b_c_races:
+            context += f"📋 {len(b_c_races)} B/C race(s) detected - can train through these events\n"
+        
+        context += "\n⚠️ CRITICAL: All deload decisions must consider A-race preparation timeline!"
+        return context
     
     def get_planned_workouts_extended(self, days_ahead: int = 7) -> List[Dict]:
         """Get detailed planned workouts for the next N days."""
@@ -177,6 +265,9 @@ class ClaudeAdaptiveDeloadPlanner(MasterClaudeCoach):
             self.current_phase, prescription['deload_status']
         )
         
+        # Get race-aware deload context
+        race_deload_context = self.get_race_aware_deload_context()
+        
         # Format planned workouts for Claude
         planned_workouts_text = ""
         for i, workout in enumerate(planned_workouts, 1):
@@ -228,6 +319,9 @@ CRITICAL COACHING PRINCIPLES:
 3. Pay special attention to subjective feedback in workout comments
 4. Support the adaptive deload system's fatigue management decisions
 5. Maintain long-term training progression while respecting short-term recovery needs
+6. PRIORITIZE A-RACE PREPARATION - Adjust deload timing to support race goals
+
+{race_deload_context}
 
 {deload_context}
 

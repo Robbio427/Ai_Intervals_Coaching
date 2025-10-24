@@ -33,6 +33,7 @@ def main():
         print("Available commands:")
         print("  full, f      - Full analysis with detailed report")
         print("  enhanced, e  - Enhanced comprehensive analysis (wellness, power, gear)")
+        print("  target, tar  - 🎯 Race-Targeted Training Planner (analyze past race/workout)")
         print("  adjust, a    - Smart workout adjustment based on fatigue")
         print("  comments, c  - Comment-aware workout adjustment (reads your notes!)")
         print("  quick, q     - Quick fitness check (CTL, TSB, readiness)")
@@ -50,6 +51,57 @@ def main():
     elif command in ["enhanced", "e"]:
         print("Running enhanced comprehensive analysis...")
         subprocess.run([sys.executable, "enhanced_workout_coach.py"])
+    elif command in ["target", "tar", "race-target"]:
+        print("🎯 Race-Targeted Training Planner")
+        print("Analyze a past workout/race and create training to replicate that performance")
+        print("")
+        
+        # Interactive prompts for the race-targeted planner
+        try:
+            target_date = input("📅 Enter target workout/race date (YYYY-MM-DD): ").strip()
+            if not target_date:
+                print("❌ Date is required")
+                return
+            
+            event_type = input("🏃 Event type filter (optional, e.g. 'race', 'Early morning'): ").strip()
+            
+            # Ask for planning approach
+            print("\n📋 Choose planning approach:")
+            print("  1. Duration-based (specify weeks)")
+            print("  2. Date-based (specify start and race dates)")
+            approach = input("Enter 1 or 2: ").strip()
+            
+            # Build command
+            cmd = [sys.executable, "race_targeted_planner.py", "--target-date", target_date]
+            
+            if event_type:
+                cmd.extend(["--event-type", event_type])
+            
+            if approach == "1":
+                weeks = input("📊 Plan duration in weeks (default: 12): ").strip()
+                if weeks:
+                    cmd.extend(["--plan-weeks", weeks])
+            elif approach == "2":
+                start_date = input("📅 Plan start date (YYYY-MM-DD, default: today): ").strip()
+                race_date = input("📅 Target race date (YYYY-MM-DD): ").strip()
+                
+                if start_date:
+                    cmd.extend(["--start-date", start_date])
+                if race_date:
+                    cmd.extend(["--race-date", race_date])
+            
+            print(f"\n🚀 Running: {' '.join(cmd[2:])}")
+            print("⏳ This may take a moment for Claude AI analysis...")
+            subprocess.run(cmd)
+            
+        except KeyboardInterrupt:
+            print("\n❌ Cancelled")
+            return
+        except Exception as e:
+            print(f"❌ Error: {e}")
+            print("💡 You can also run directly: ./race_targeted_planner.py --target-date 2025-04-27")
+            return
+            
     elif command in ["adjust", "a"]:
         print("Running workout adjustment...")
         subprocess.run([sys.executable, "advanced_workout_adjuster.py"])

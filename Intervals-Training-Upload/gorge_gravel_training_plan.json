@@ -1,0 +1,1318 @@
+{
+    "trainings": [
+        {
+            "date": "2025-11-04",
+            "name": "Bike - Sweet Spot Introduction",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up progressive"},
+                {"duration": "12m", "zone": "SS", "description": "245W sweet spot"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "SS", "description": "245W sweet spot"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "SS", "description": "245W sweet spot"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "SS", "description": "245W sweet spot"},
+                {"duration": "15m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-11-05",
+            "name": "Bike - Recovery + Neuromuscular",
+            "steps": [
+                {"duration": "60m", "zone": "Z1", "description": "165W easy spinning with 6x15sec MAX sprints (5min recovery between)"}
+            ]
+        },
+        {
+            "date": "2025-11-06",
+            "name": "Bike - Aerobic Intervals",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up progressive"},
+                {"duration": "7m", "zone": "Z2", "description": "195W upper Z2"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W upper Z2"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W upper Z2"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W upper Z2"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W upper Z2"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W upper Z2"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W upper Z2"},
+                {"duration": "8m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-11-08",
+            "name": "Bike - Long Z2 Foundation",
+            "steps": [
+                {"duration": "210m", "zone": "Z2", "description": "190W steady endurance - Practice nutrition 240g carbs total"}
+            ]
+        },
+        {
+            "date": "2025-11-09",
+            "name": "Bike - Easy Endurance",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "180W steady easy pace"}
+            ]
+        },
+        {
+            "date": "2025-11-11",
+            "name": "Bike - Sweet Spot Build",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "SS", "description": "248W sweet spot"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "SS", "description": "248W sweet spot"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "SS", "description": "248W sweet spot"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "SS", "description": "248W sweet spot"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "SS", "description": "248W sweet spot"},
+                {"duration": "9m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-11-12",
+            "name": "Bike - Recovery + Neuromuscular",
+            "steps": [
+                {"duration": "60m", "zone": "Z1", "description": "170W easy with 6x15sec MAX sprints"}
+            ]
+        },
+        {
+            "date": "2025-11-13",
+            "name": "Bike - VO2 Primer",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up progressive"},
+                {"duration": "3m", "zone": "Z5", "description": "340W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "340W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "340W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "340W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "340W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "340W VO2max"},
+                {"duration": "32m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-11-15",
+            "name": "Bike - Extended Z2 + Race Climb Introduction",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "190W warm-up"},
+                {"duration": "225m", "zone": "Z2-Z4", "description": "6x Race Climb cycles: 2min@190W + 15sec@400W attack + 2.5min@265W chase + 15min@165W recovery, steady 190W between"},
+                {"duration": "45m", "zone": "Z2", "description": "185W endurance finish"}
+            ]
+        },
+        {
+            "date": "2025-11-16",
+            "name": "Bike - Tempo Endurance",
+            "steps": [
+                {"duration": "90m", "zone": "Z3", "description": "215W tempo pace"}
+            ]
+        },
+        {
+            "date": "2025-11-18",
+            "name": "Bike - Easy Sweet Spot",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "15m", "zone": "SS", "description": "240W sweet spot"},
+                {"duration": "8m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "15m", "zone": "SS", "description": "240W sweet spot"},
+                {"duration": "22m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-11-19",
+            "name": "Bike - Recovery + Neuromuscular",
+            "steps": [
+                {"duration": "60m", "zone": "Z1", "description": "165W with 6x15sec sprints"}
+            ]
+        },
+        {
+            "date": "2025-11-20",
+            "name": "Bike - Short Aerobic",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "7m", "zone": "Z2", "description": "195W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "7m", "zone": "Z2", "description": "195W"},
+                {"duration": "9m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-11-22",
+            "name": "Bike - Moderate Long",
+            "steps": [
+                {"duration": "150m", "zone": "Z2", "description": "185W steady - Recovery week"}
+            ]
+        },
+        {
+            "date": "2025-11-23",
+            "name": "Bike - Easy Spin",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "175W easy"}
+            ]
+        },
+        {
+            "date": "2025-11-25",
+            "name": "Bike - Over-Under Introduction",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "Over-under: 2min@255W / 2min@275W x5"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "Over-under: 2min@255W / 2min@275W x5"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "Over-under: 2min@255W / 2min@275W x5"},
+                {"duration": "35m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-11-26",
+            "name": "Bike - Z2 Endurance + Neuromuscular",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "190W with 6x15sec sprints"}
+            ]
+        },
+        {
+            "date": "2025-11-27",
+            "name": "Bike - VO2 Development",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "3m", "zone": "Z5", "description": "345W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "345W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "345W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "345W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "345W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "345W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "345W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "345W VO2max"},
+                {"duration": "25m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-11-29",
+            "name": "Bike - Long Mixed + Race Climbs",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "190W warm-up"},
+                {"duration": "195m", "zone": "Z2-Z4", "description": "7x Race Climb: 2min@190W + 15sec@420W attack + 3min@270W chase + 13min@165W recovery"},
+                {"duration": "45m", "zone": "Z2", "description": "185W steady"}
+            ]
+        },
+        {
+            "date": "2025-11-30",
+            "name": "Bike - Easy Endurance",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "182W"}
+            ]
+        },
+        {
+            "date": "2025-12-02",
+            "name": "Bike - Sweet Spot Progression",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "15m", "zone": "SS", "description": "250W sweet spot"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "15m", "zone": "SS", "description": "250W sweet spot"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "15m", "zone": "SS", "description": "250W sweet spot"},
+                {"duration": "18m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-12-03",
+            "name": "Bike - Active Recovery + Neuromuscular",
+            "steps": [
+                {"duration": "75m", "zone": "Z2", "description": "172W with 8x15sec sprints"}
+            ]
+        },
+        {
+            "date": "2025-12-04",
+            "name": "Bike - Threshold Introduction",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "265W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "265W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "265W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "265W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "265W threshold"},
+                {"duration": "9m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-12-06",
+            "name": "Bike - Big Z2 Day",
+            "steps": [
+                {"duration": "270m", "zone": "Z2", "description": "192W steady endurance - 540g carbs total fuel every 20min"}
+            ]
+        },
+        {
+            "date": "2025-12-07",
+            "name": "Bike - Tempo",
+            "steps": [
+                {"duration": "90m", "zone": "Z3", "description": "218W"}
+            ]
+        },
+        {
+            "date": "2025-12-09",
+            "name": "Bike - Easy Tempo",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z3", "description": "215W tempo"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z3", "description": "215W tempo"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z3", "description": "215W tempo"},
+                {"duration": "20m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-12-10",
+            "name": "Bike - Recovery",
+            "steps": [
+                {"duration": "60m", "zone": "Z1", "description": "168W easy - NO sprints test prep"}
+            ]
+        },
+        {
+            "date": "2025-12-11",
+            "name": "Bike - FTP TEST WEEK 6",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Progressive warm-up"},
+                {"duration": "6m", "zone": "Z4-Z5", "description": "Primer: 1min@255W, 1min easy, 1min@270W, 1min easy, 1min@280W, 1min easy"},
+                {"duration": "5m", "zone": "Z1", "description": "Easy spin mental prep"},
+                {"duration": "20m", "zone": "Z5", "description": "20-MINUTE ALL-OUT TEST - Record average power"},
+                {"duration": "40m", "zone": "Z1", "description": "Easy cool-down CRITICAL for recovery"}
+            ]
+        },
+        {
+            "date": "2025-12-13",
+            "name": "Bike - Easy Long",
+            "steps": [
+                {"duration": "150m", "zone": "Z2", "description": "185W recovery from test"}
+            ]
+        },
+        {
+            "date": "2025-12-14",
+            "name": "Bike - Recovery",
+            "steps": [
+                {"duration": "75m", "zone": "Z1", "description": "175W very easy"}
+            ]
+        },
+        {
+            "date": "2025-12-16",
+            "name": "Bike - Threshold Intervals (FTP 268W)",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "268W threshold at new FTP"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "268W threshold"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "268W threshold"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "268W threshold"},
+                {"duration": "20m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-12-17",
+            "name": "Bike - Z2 Endurance + Neuromuscular",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "192W with 8x20sec hard accelerations"}
+            ]
+        },
+        {
+            "date": "2025-12-18",
+            "name": "Bike - VO2 Extension",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "5m", "zone": "Z5", "description": "325W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "325W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "325W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "325W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "325W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "325W VO2max"},
+                {"duration": "20m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-12-20",
+            "name": "Bike - Long Threshold Tempo + Race Climbs",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W warm-up"},
+                {"duration": "195m", "zone": "Z2-Z4", "description": "8x Race Climb: 2min@195W + 18sec@430W attack + 3min@275W chase + 12min@175W recovery"},
+                {"duration": "45m", "zone": "Z2", "description": "190W steady"}
+            ]
+        },
+        {
+            "date": "2025-12-21",
+            "name": "Bike - Easy Endurance",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "185W"}
+            ]
+        },
+        {
+            "date": "2025-12-23",
+            "name": "Bike - Over-Under Intervals",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "12m", "zone": "Z4", "description": "Over-under: 2min@260W / 2min@280W x6"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "Z4", "description": "Over-under: 2min@260W / 2min@280W x6"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "Z4", "description": "Over-under: 2min@260W / 2min@280W x6"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "Z4", "description": "Over-under: 2min@260W / 2min@280W x6"},
+                {"duration": "15m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-12-24",
+            "name": "Bike - Endurance + Neuromuscular",
+            "steps": [
+                {"duration": "120m", "zone": "Z2", "description": "195W steady with 8x20sec accelerations"}
+            ]
+        },
+        {
+            "date": "2025-12-25",
+            "name": "Bike - VO2 Extension Build",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "5m", "zone": "Z5", "description": "328W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "328W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "328W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "328W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "328W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "328W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "328W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "328W VO2max"},
+                {"duration": "9m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-12-27",
+            "name": "Bike - Race Prep Long",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W warm-up"},
+                {"duration": "210m", "zone": "Z2-Z4", "description": "8x Race Climb: 2min@195W + 18sec@430W attack + 3min@275W chase + 12min@175W recovery"},
+                {"duration": "30m", "zone": "Z2", "description": "190W steady"}
+            ]
+        },
+        {
+            "date": "2025-12-28",
+            "name": "Bike - Easy",
+            "steps": [
+                {"duration": "75m", "zone": "Z2", "description": "188W"}
+            ]
+        },
+        {
+            "date": "2025-12-30",
+            "name": "Bike - Easy Threshold",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "258W threshold"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "258W threshold"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "258W threshold"},
+                {"duration": "33m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2025-12-31",
+            "name": "Bike - Recovery + Neuromuscular",
+            "steps": [
+                {"duration": "75m", "zone": "Z1", "description": "170W with 6x20sec accelerations"}
+            ]
+        },
+        {
+            "date": "2026-01-01",
+            "name": "Bike - Short VO2",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "4m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "16m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-01-03",
+            "name": "Bike - Moderate Long",
+            "steps": [
+                {"duration": "120m", "zone": "Z2", "description": "188W steady"}
+            ]
+        },
+        {
+            "date": "2026-01-04",
+            "name": "Bike - Easy",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "180W"}
+            ]
+        },
+        {
+            "date": "2026-01-06",
+            "name": "Bike - Threshold Build",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "272W threshold above tested FTP"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W threshold"},
+                {"duration": "9m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-01-07",
+            "name": "Bike - Z2 Base + Neuromuscular",
+            "steps": [
+                {"duration": "120m", "zone": "Z2", "description": "195W with 8x20sec sprints"}
+            ]
+        },
+        {
+            "date": "2026-01-08",
+            "name": "Bike - VO2 Duration",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "8m", "zone": "Z5", "description": "315W VO2max - 8min efforts targeting 8min power"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "10m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-01-10",
+            "name": "Bike - Long Mixed Efforts",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W warm-up"},
+                {"duration": "225m", "zone": "Z2-Z4", "description": "8x Race Climb FULL 20sec: 2min@195W + 20sec@440W attack + 3.5min@278W chase + 12min@180W recovery"},
+                {"duration": "45m", "zone": "Z2", "description": "195W steady"}
+            ]
+        },
+        {
+            "date": "2026-01-11",
+            "name": "Bike - Easy Endurance",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "188W"}
+            ]
+        },
+        {
+            "date": "2026-01-13",
+            "name": "Bike - Peak Base 2 Threshold",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "12m", "zone": "Z4", "description": "275W threshold - longest intervals of base"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "Z4", "description": "275W threshold"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "Z4", "description": "275W threshold"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "Z4", "description": "275W threshold"},
+                {"duration": "12m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-01-14",
+            "name": "Bike - Active Recovery + Neuromuscular",
+            "steps": [
+                {"duration": "120m", "zone": "Z2", "description": "192W with 6x1min@320W every 18min + 8x20sec sprints"}
+            ]
+        },
+        {
+            "date": "2026-01-15",
+            "name": "Bike - VO2 Extension Peak",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z5", "description": "312W VO2max - Peak 10min efforts brutally hard"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z5", "description": "312W VO2max"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z5", "description": "312W VO2max"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z5", "description": "312W VO2max"},
+                {"duration": "12m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-01-17",
+            "name": "Bike - Big Tempo Day - FIRST 9 EFFORTS",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W warm-up"},
+                {"duration": "230m", "zone": "Z2-Z4", "description": "9x Race Climb MILESTONE: 2min@198W + 20sec@445W attack + 3.5min@280W chase + 11min@180W recovery - FULL RACE DEMAND"},
+                {"duration": "40m", "zone": "Z2", "description": "195W steady"}
+            ]
+        },
+        {
+            "date": "2026-01-18",
+            "name": "Bike - Easy",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "185W"}
+            ]
+        },
+        {
+            "date": "2026-01-20",
+            "name": "Bike - Moderate Threshold",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "8m", "zone": "Z4", "description": "268W threshold"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z4", "description": "268W threshold"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z4", "description": "268W threshold"},
+                {"duration": "24m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-01-21",
+            "name": "Bike - Recovery",
+            "steps": [
+                {"duration": "75m", "zone": "Z1", "description": "172W - no sprints test prep"}
+            ]
+        },
+        {
+            "date": "2026-01-22",
+            "name": "Bike - FTP TEST WEEK 12",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Progressive warm-up"},
+                {"duration": "6m", "zone": "Z5", "description": "3x1min @ Z5 with 1min recovery - prime legs"},
+                {"duration": "4m", "zone": "Z1", "description": "Easy spin mental prep"},
+                {"duration": "20m", "zone": "Z5", "description": "20-MINUTE ALL-OUT TEST - Expected 276-280W"},
+                {"duration": "40m", "zone": "Z1", "description": "Easy cool-down"}
+            ]
+        },
+        {
+            "date": "2026-01-24",
+            "name": "Bike - Easy Long",
+            "steps": [
+                {"duration": "120m", "zone": "Z2", "description": "188W recovery pace"}
+            ]
+        },
+        {
+            "date": "2026-01-25",
+            "name": "Bike - Recovery",
+            "steps": [
+                {"duration": "75m", "zone": "Z1", "description": "178W very easy"}
+            ]
+        },
+        {
+            "date": "2026-01-27",
+            "name": "Bike - Race-Pace Threshold (FTP 280W)",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "272W at 97% new FTP - race-specific"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W"},
+                {"duration": "9m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-01-28",
+            "name": "Bike - Z2 Maintenance + Neuromuscular",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "198W with 8x30sec race efforts"}
+            ]
+        },
+        {
+            "date": "2026-01-29",
+            "name": "Bike - VO2 Maintenance",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "310W VO2max"},
+                {"duration": "3m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-01-31",
+            "name": "Bike - Climbing Simulation",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W warm-up"},
+                {"duration": "195m", "zone": "Z2-Z4", "description": "9x Race Climb race-specific: 2min@200W + 20sec@450W FULL attack + 3.5min@285W chase + 10min@185W recovery"},
+                {"duration": "45m", "zone": "Z2", "description": "198W steady"}
+            ]
+        },
+        {
+            "date": "2026-02-01",
+            "name": "Bike - Endurance",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "195W"}
+            ]
+        },
+        {
+            "date": "2026-02-03",
+            "name": "Bike - Extended Threshold",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "275W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "275W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "275W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "275W threshold"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "275W threshold"},
+                {"duration": "9m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-02-04",
+            "name": "Bike - Active Recovery + Neuromuscular",
+            "steps": [
+                {"duration": "120m", "zone": "Z2", "description": "195W with 8x1min@330W every 14min + 8x30sec sprints"}
+            ]
+        },
+        {
+            "date": "2026-02-05",
+            "name": "Bike - VO2 Peak",
+            "steps": [
+                {"duration": "18m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "6m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "6m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-02-07",
+            "name": "Bike - Full Race Simulation",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W controlled start"},
+                {"duration": "195m", "zone": "Z2-Z4", "description": "9x Race Climb FULL 4min: 2min@200W + 20sec@450W attack + 4min@285W FULL chase + 10min@190W race-realistic recovery"},
+                {"duration": "45m", "zone": "Z3", "description": "200W race finish power"}
+            ]
+        },
+        {
+            "date": "2026-02-08",
+            "name": "Bike - Recovery",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "188W"}
+            ]
+        },
+        {
+            "date": "2026-02-10",
+            "name": "Bike - Easy Threshold",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "268W threshold"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "268W threshold"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "268W threshold"},
+                {"duration": "18m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-02-11",
+            "name": "Bike - Recovery + Neuromuscular",
+            "steps": [
+                {"duration": "75m", "zone": "Z1", "description": "180W with 6x30sec sprints"}
+            ]
+        },
+        {
+            "date": "2026-02-12",
+            "name": "Bike - Short VO2",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "4m", "zone": "Z5", "description": "305W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "305W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "305W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "305W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "305W VO2max"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "305W VO2max"},
+                {"duration": "16m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-02-14",
+            "name": "Bike - Long Z2",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "195W steady"}
+            ]
+        },
+        {
+            "date": "2026-02-15",
+            "name": "Bike - Easy",
+            "steps": [
+                {"duration": "75m", "zone": "Z2", "description": "188W"}
+            ]
+        },
+        {
+            "date": "2026-02-17",
+            "name": "Bike - Threshold Sustainment",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "12m", "zone": "Z4", "description": "270W threshold"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "Z4", "description": "270W threshold"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "Z4", "description": "270W threshold"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "12m", "zone": "Z4", "description": "270W threshold"},
+                {"duration": "12m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-02-18",
+            "name": "Bike - Z2 Base + Neuromuscular",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "198W with 8x30sec efforts"}
+            ]
+        },
+        {
+            "date": "2026-02-19",
+            "name": "Bike - VO2 Extension",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "8m", "zone": "Z5", "description": "318W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z5", "description": "318W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z5", "description": "318W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z5", "description": "318W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z5", "description": "318W VO2max"},
+                {"duration": "10m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-02-21",
+            "name": "Bike - FATIGUED TTE SESSION",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W warm-up"},
+                {"duration": "120m", "zone": "Z2-Z4", "description": "Part 1 Pre-fatigue: 7x Race Climb 2min@200W + 20sec@450W + 4min@288W + 9min@195W"},
+                {"duration": "30m", "zone": "Z1", "description": "175W mental reset"},
+                {"duration": "48m", "zone": "Z4", "description": "Part 2 TTE: 3x12min@272W threshold when FATIGUED with 6min recovery"},
+                {"duration": "24m", "zone": "Z1", "description": "170W cool down"}
+            ]
+        },
+        {
+            "date": "2026-02-22",
+            "name": "Bike - Easy Recovery",
+            "steps": [
+                {"duration": "75m", "zone": "Z2", "description": "185W very easy recovery after TTE"}
+            ]
+        },
+        {
+            "date": "2026-02-24",
+            "name": "Bike - Race Power Intervals",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "275W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "275W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "275W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "275W"},
+                {"duration": "4m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "275W"},
+                {"duration": "9m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-02-25",
+            "name": "Bike - Active Recovery + Neuromuscular",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "195W with 10x45sec@335W scattered + 8x30sec sprints"}
+            ]
+        },
+        {
+            "date": "2026-02-26",
+            "name": "Bike - Climbing VO2",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "4m", "zone": "Z5", "description": "295W race climb power"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "295W"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "295W"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "295W"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "295W"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "295W"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "295W"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "295W"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "295W"},
+                {"duration": "3m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "4m", "zone": "Z5", "description": "295W"},
+                {"duration": "3m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-02-28",
+            "name": "Bike - EXTENDED TTE SESSION",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W warm-up"},
+                {"duration": "105m", "zone": "Z2-Z4", "description": "Part 1: 6x Race Climb 2min@200W + 20sec@450W + 4min@290W + 8min@198W"},
+                {"duration": "30m", "zone": "Z1", "description": "180W easy spin"},
+                {"duration": "50m", "zone": "Z4", "description": "Part 2 TTE Overload: 2x20min@268W with 10min recovery"},
+                {"duration": "35m", "zone": "Z4", "description": "4x5min@288W with 5min recovery"},
+                {"duration": "30m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-03-01",
+            "name": "Bike - Easy Spin",
+            "steps": [
+                {"duration": "75m", "zone": "Z2", "description": "188W very easy"}
+            ]
+        },
+        {
+            "date": "2026-03-03",
+            "name": "Bike - Moderate Intervals",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "8m", "zone": "Z4", "description": "272W"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z4", "description": "272W"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z4", "description": "272W"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z4", "description": "272W"},
+                {"duration": "13m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-03-04",
+            "name": "Bike - Recovery",
+            "steps": [
+                {"duration": "75m", "zone": "Z1", "description": "178W - no sprints test prep"}
+            ]
+        },
+        {
+            "date": "2026-03-05",
+            "name": "Bike - FTP TEST WEEK 18",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Progressive warm-up"},
+                {"duration": "6m", "zone": "Z5", "description": "3x1min @ Z5 with 1min easy between"},
+                {"duration": "4m", "zone": "Z1", "description": "Easy spin mental prep"},
+                {"duration": "20m", "zone": "Z5", "description": "20-MINUTE ALL-OUT TEST - Expected 280-283W confirm target"},
+                {"duration": "40m", "zone": "Z1", "description": "Easy cool-down"}
+            ]
+        },
+        {
+            "date": "2026-03-07",
+            "name": "Bike - Easy Long",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "195W"}
+            ]
+        },
+        {
+            "date": "2026-03-08",
+            "name": "Bike - Recovery",
+            "steps": [
+                {"duration": "75m", "zone": "Z2", "description": "185W"}
+            ]
+        },
+        {
+            "date": "2026-03-10",
+            "name": "Bike - Race Power Threshold",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "15m", "zone": "Z4", "description": "275W race power - CAN exceed 90min now"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "15m", "zone": "Z4", "description": "275W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "15m", "zone": "Z4", "description": "275W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "15m", "zone": "Z4", "description": "275W"},
+                {"duration": "22m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-03-11",
+            "name": "Bike - Active Base + Neuromuscular",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "198W with 8x2min@305W scattered + 6x30sec race sprints"}
+            ]
+        },
+        {
+            "date": "2026-03-12",
+            "name": "Bike - Specific VO2",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "5m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "5m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "25m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-03-14",
+            "name": "Bike - FULL RACE REHEARSAL",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W controlled start - conserve matches"},
+                {"duration": "195m", "zone": "Z2-Z4", "description": "9x Race Climb EXACT: 2min@200W group pace + 20sec@450W attack + 4min@290W race climb + 10min@200W RACE-REALISTIC recovery"},
+                {"duration": "45m", "zone": "Z3", "description": "210W race finish TT effort - TARGET: Avg 210W NP 238W THIS IS YOUR RACE"}
+            ]
+        },
+        {
+            "date": "2026-03-15",
+            "name": "Bike - Recovery Endurance",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "195W easy"}
+            ]
+        },
+        {
+            "date": "2026-03-17",
+            "name": "Bike - Peak Threshold",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "15m", "zone": "Z4", "description": "278W slightly above FTP - peak capacity"},
+                {"duration": "7m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "15m", "zone": "Z4", "description": "278W"},
+                {"duration": "7m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "15m", "zone": "Z4", "description": "278W"},
+                {"duration": "7m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "15m", "zone": "Z4", "description": "278W"},
+                {"duration": "19m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-03-18",
+            "name": "Bike - Z2 Maintenance + Neuromuscular",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "200W with 6x2min@310W + 6x30sec sprints"}
+            ]
+        },
+        {
+            "date": "2026-03-19",
+            "name": "Bike - Peak VO2",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "6m", "zone": "Z5", "description": "320W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "320W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "320W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "320W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "320W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z5", "description": "320W VO2max"},
+                {"duration": "9m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-03-21",
+            "name": "Bike - RACE TTE REHEARSAL",
+            "steps": [
+                {"duration": "30m", "zone": "Z2", "description": "195W"},
+                {"duration": "138m", "zone": "Z2-Z4", "description": "Part 1 Overload: 9x Race Climb 2min@200W + 20sec@450W + 4min@295W 5W overload + 9min@200W less recovery"},
+                {"duration": "30m", "zone": "Z1", "description": "180W mental reset"},
+                {"duration": "30m", "zone": "Z4", "description": "Part 2 TTE TEST: Hold 275W to RPE 9/10 - GOAL 20-25min - IF YOU CAN DO THIS YOU'RE READY"},
+                {"duration": "30m", "zone": "Z1", "description": "Cool down easy"}
+            ]
+        },
+        {
+            "date": "2026-03-22",
+            "name": "Bike - Easy Spin",
+            "steps": [
+                {"duration": "75m", "zone": "Z2", "description": "192W very easy"}
+            ]
+        },
+        {
+            "date": "2026-03-24",
+            "name": "Bike - Threshold Touch-up",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "10m", "zone": "Z4", "description": "272W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "10m", "zone": "Z4", "description": "272W"},
+                {"duration": "33m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-03-25",
+            "name": "Bike - Easy Base + Neuromuscular",
+            "steps": [
+                {"duration": "75m", "zone": "Z2", "description": "195W with 6x20sec openers - sharpening not hard"}
+            ]
+        },
+        {
+            "date": "2026-03-26",
+            "name": "Bike - VO2 Sharpeners",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "3m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "315W VO2max"},
+                {"duration": "17m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-03-28",
+            "name": "Bike - Easy Long",
+            "steps": [
+                {"duration": "60m", "zone": "Z2", "description": "198W easy"}
+            ]
+        },
+        {
+            "date": "2026-03-29",
+            "name": "Bike - Recovery",
+            "steps": [
+                {"duration": "75m", "zone": "Z2", "description": "188W"}
+            ]
+        },
+        {
+            "date": "2026-03-31",
+            "name": "Bike - Sharpening",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "8m", "zone": "Z4", "description": "275W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z4", "description": "275W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z4", "description": "275W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "8m", "zone": "Z4", "description": "275W"},
+                {"duration": "20m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-04-01",
+            "name": "Bike - Easy Spin + Openers",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "192W with 6x20sec@360W neuromuscular maintenance"}
+            ]
+        },
+        {
+            "date": "2026-04-02",
+            "name": "Bike - Race Openers",
+            "steps": [
+                {"duration": "20m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "3m", "zone": "Z5", "description": "315W race opener"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "315W race opener"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "315W race opener"},
+                {"duration": "5m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "3m", "zone": "Z5", "description": "315W race opener"},
+                {"duration": "28m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-04-04",
+            "name": "Bike - Race Preview",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "195W with 6x2min@290W race efforts"}
+            ]
+        },
+        {
+            "date": "2026-04-05",
+            "name": "Bike - Recovery",
+            "steps": [
+                {"duration": "60m", "zone": "Z2", "description": "185W easy"}
+            ]
+        },
+        {
+            "date": "2026-04-07",
+            "name": "Bike - Final Sharpening",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "6m", "zone": "Z4", "description": "278W"},
+                {"duration": "8m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z4", "description": "278W"},
+                {"duration": "8m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "6m", "zone": "Z4", "description": "278W"},
+                {"duration": "26m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-04-08",
+            "name": "Bike - Easy Activation",
+            "steps": [
+                {"duration": "60m", "zone": "Z2", "description": "192W with 8x15sec sprints"}
+            ]
+        },
+        {
+            "date": "2026-04-09",
+            "name": "Bike - Race Prep",
+            "steps": [
+                {"duration": "15m", "zone": "Z2", "description": "Warm-up"},
+                {"duration": "2m", "zone": "Z5", "description": "315W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "2m", "zone": "Z5", "description": "315W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "2m", "zone": "Z5", "description": "315W"},
+                {"duration": "27m", "zone": "Z1", "description": "Cool-down"}
+            ]
+        },
+        {
+            "date": "2026-04-11",
+            "name": "Bike - Final Long",
+            "steps": [
+                {"duration": "90m", "zone": "Z2", "description": "200W steady - feel the legs"}
+            ]
+        },
+        {
+            "date": "2026-04-12",
+            "name": "Bike - Pre-race Recovery",
+            "steps": [
+                {"duration": "45m", "zone": "Z1", "description": "178W very easy"}
+            ]
+        },
+        {
+            "date": "2026-04-14",
+            "name": "Bike - Race Readiness",
+            "steps": [
+                {"duration": "15m", "zone": "Z1", "description": "175W warm-up"},
+                {"duration": "2m", "zone": "Z5", "description": "310W open the legs"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "2m", "zone": "Z5", "description": "310W"},
+                {"duration": "6m", "zone": "Z1", "description": "Recovery 165W"},
+                {"duration": "2m", "zone": "Z5", "description": "310W"},
+                {"duration": "27m", "zone": "Z1", "description": "Cool-down - should feel snappy not fatiguing"}
+            ]
+        },
+        {
+            "date": "2026-04-15",
+            "name": "Bike - Easy Spin",
+            "steps": [
+                {"duration": "45m", "zone": "Z2", "description": "185W very easy"}
+            ]
+        },
+        {
+            "date": "2026-04-16",
+            "name": "Bike - Final Touches",
+            "steps": [
+                {"duration": "10m", "zone": "Z1", "description": "170W warm-up"},
+                {"duration": "30s", "zone": "Z5", "description": "340W neuromuscular activation"},
+                {"duration": "3m", "zone": "Z1", "description": "Full recovery"},
+                {"duration": "30s", "zone": "Z5", "description": "340W"},
+                {"duration": "3m", "zone": "Z1", "description": "Full recovery"},
+                {"duration": "30s", "zone": "Z5", "description": "340W"},
+                {"duration": "3m", "zone": "Z1", "description": "Full recovery"},
+                {"duration": "30s", "zone": "Z5", "description": "340W"},
+                {"duration": "21m", "zone": "Z1", "description": "Cool-down - Short and snappy"}
+            ]
+        },
+        {
+            "date": "2026-04-18",
+            "name": "Bike - Pre-race Spin",
+            "steps": [
+                {"duration": "30m", "zone": "Z1", "description": "178W with 3x45sec@280W openers - Just loosen legs"}
+            ]
+        }
+    ]
+}

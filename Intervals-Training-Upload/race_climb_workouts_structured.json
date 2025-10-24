@@ -1,0 +1,2196 @@
+{
+  "trainings": [
+    {
+      "date": "2025-11-22",
+      "name": "Bike - Extended Z2 + Race Climb Introduction",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "190W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "400W Attack"
+        },
+        {
+          "duration": "2.5m",
+          "zone": "Z4",
+          "description": "265W Chase"
+        },
+        {
+          "duration": "15m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "400W Attack"
+        },
+        {
+          "duration": "2.5m",
+          "zone": "Z4",
+          "description": "265W Chase"
+        },
+        {
+          "duration": "15m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "400W Attack"
+        },
+        {
+          "duration": "2.5m",
+          "zone": "Z4",
+          "description": "265W Chase"
+        },
+        {
+          "duration": "15m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "400W Attack"
+        },
+        {
+          "duration": "2.5m",
+          "zone": "Z4",
+          "description": "265W Chase"
+        },
+        {
+          "duration": "15m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "400W Attack"
+        },
+        {
+          "duration": "2.5m",
+          "zone": "Z4",
+          "description": "265W Chase"
+        },
+        {
+          "duration": "15m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "400W Attack"
+        },
+        {
+          "duration": "2.5m",
+          "zone": "Z4",
+          "description": "265W Chase"
+        },
+        {
+          "duration": "15m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "45m",
+          "zone": "Z2",
+          "description": "185W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-06",
+      "name": "Bike - Long Mixed + Race Climbs",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "190W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "420W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "270W Chase"
+        },
+        {
+          "duration": "13m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "420W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "270W Chase"
+        },
+        {
+          "duration": "13m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "420W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "270W Chase"
+        },
+        {
+          "duration": "13m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "420W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "270W Chase"
+        },
+        {
+          "duration": "13m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "420W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "270W Chase"
+        },
+        {
+          "duration": "13m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "420W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "270W Chase"
+        },
+        {
+          "duration": "13m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "190W Approach"
+        },
+        {
+          "duration": "15s",
+          "zone": "Z5",
+          "description": "420W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "270W Chase"
+        },
+        {
+          "duration": "13m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "45m",
+          "zone": "Z2",
+          "description": "185W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-27",
+      "name": "Bike - Long Threshold Tempo + Race Climbs",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "45m",
+          "zone": "Z2",
+          "description": "190W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-03",
+      "name": "Bike - Race Prep Long",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "18s",
+          "zone": "Z5",
+          "description": "430W Attack"
+        },
+        {
+          "duration": "3m",
+          "zone": "Z4",
+          "description": "275W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "175W Recovery"
+        },
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "190W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-17",
+      "name": "Bike - Long Mixed Efforts",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "440W Attack - FULL 20sec"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "278W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "440W Attack - FULL 20sec"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "278W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "440W Attack - FULL 20sec"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "278W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "440W Attack - FULL 20sec"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "278W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "440W Attack - FULL 20sec"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "278W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "440W Attack - FULL 20sec"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "278W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "440W Attack - FULL 20sec"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "278W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "195W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "440W Attack - FULL 20sec"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "278W Chase"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "45m",
+          "zone": "Z2",
+          "description": "195W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-24",
+      "name": "Bike - Big Tempo Day - FIRST 9 EFFORTS",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "198W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "445W Attack"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "280W Chase"
+        },
+        {
+          "duration": "11m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "198W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "445W Attack"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "280W Chase"
+        },
+        {
+          "duration": "11m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "198W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "445W Attack"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "280W Chase"
+        },
+        {
+          "duration": "11m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "198W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "445W Attack"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "280W Chase"
+        },
+        {
+          "duration": "11m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "198W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "445W Attack"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "280W Chase"
+        },
+        {
+          "duration": "11m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "198W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "445W Attack"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "280W Chase"
+        },
+        {
+          "duration": "11m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "198W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "445W Attack"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "280W Chase"
+        },
+        {
+          "duration": "11m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "198W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "445W Attack"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "280W Chase"
+        },
+        {
+          "duration": "11m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "198W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "445W Attack"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "280W Chase"
+        },
+        {
+          "duration": "11m",
+          "zone": "Z2",
+          "description": "180W Recovery"
+        },
+        {
+          "duration": "40m",
+          "zone": "Z2",
+          "description": "195W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-07",
+      "name": "Bike - Climbing Simulation",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - race pace"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - FULL race effort"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "285W Chase"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "185W Recovery - harder, less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - race pace"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - FULL race effort"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "285W Chase"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "185W Recovery - harder, less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - race pace"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - FULL race effort"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "285W Chase"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "185W Recovery - harder, less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - race pace"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - FULL race effort"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "285W Chase"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "185W Recovery - harder, less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - race pace"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - FULL race effort"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "285W Chase"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "185W Recovery - harder, less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - race pace"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - FULL race effort"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "285W Chase"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "185W Recovery - harder, less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - race pace"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - FULL race effort"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "285W Chase"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "185W Recovery - harder, less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - race pace"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - FULL race effort"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "285W Chase"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "185W Recovery - harder, less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - race pace"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - FULL race effort"
+        },
+        {
+          "duration": "3.5m",
+          "zone": "Z4",
+          "description": "285W Chase"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "185W Recovery - harder, less time"
+        },
+        {
+          "duration": "45m",
+          "zone": "Z2",
+          "description": "198W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-14",
+      "name": "Bike - Full Race Simulation",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "285W Chase - FULL race climb duration"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "190W Recovery - race-realistic"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "285W Chase - FULL race climb duration"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "190W Recovery - race-realistic"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "285W Chase - FULL race climb duration"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "190W Recovery - race-realistic"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "285W Chase - FULL race climb duration"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "190W Recovery - race-realistic"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "285W Chase - FULL race climb duration"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "190W Recovery - race-realistic"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "285W Chase - FULL race climb duration"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "190W Recovery - race-realistic"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "285W Chase - FULL race climb duration"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "190W Recovery - race-realistic"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "285W Chase - FULL race climb duration"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "190W Recovery - race-realistic"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "285W Chase - FULL race climb duration"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "190W Recovery - race-realistic"
+        },
+        {
+          "duration": "45m",
+          "zone": "Z2",
+          "description": "200W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-28",
+      "name": "Bike - FATIGUED TTE SESSION",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "288W Chase - overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "195W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "288W Chase - overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "195W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "288W Chase - overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "195W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "288W Chase - overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "195W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "288W Chase - overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "195W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "288W Chase - overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "195W Recovery"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "288W Chase - overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "195W Recovery"
+        },
+        {
+          "duration": "30m",
+          "zone": "Z1",
+          "description": "175W Mental reset before TTE"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z4",
+          "description": "272W Threshold when FATIGUED"
+        },
+        {
+          "duration": "6m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z4",
+          "description": "272W Threshold when FATIGUED"
+        },
+        {
+          "duration": "6m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "12m",
+          "zone": "Z4",
+          "description": "272W Threshold when FATIGUED"
+        },
+        {
+          "duration": "24m",
+          "zone": "Z2",
+          "description": "170W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-07",
+      "name": "Bike - EXTENDED TTE SESSION",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - overload"
+        },
+        {
+          "duration": "8m",
+          "zone": "Z2",
+          "description": "198W Recovery - short, high watts"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - overload"
+        },
+        {
+          "duration": "8m",
+          "zone": "Z2",
+          "description": "198W Recovery - short, high watts"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - overload"
+        },
+        {
+          "duration": "8m",
+          "zone": "Z2",
+          "description": "198W Recovery - short, high watts"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - overload"
+        },
+        {
+          "duration": "8m",
+          "zone": "Z2",
+          "description": "198W Recovery - short, high watts"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - overload"
+        },
+        {
+          "duration": "8m",
+          "zone": "Z2",
+          "description": "198W Recovery - short, high watts"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - overload"
+        },
+        {
+          "duration": "8m",
+          "zone": "Z2",
+          "description": "198W Recovery - short, high watts"
+        },
+        {
+          "duration": "30m",
+          "zone": "Z1",
+          "description": "180W Easy spin"
+        },
+        {
+          "duration": "20m",
+          "zone": "Z4",
+          "description": "268W TTE Overload 1"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "20m",
+          "zone": "Z4",
+          "description": "268W TTE Overload 2"
+        },
+        {
+          "duration": "5m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "5m",
+          "zone": "Z4",
+          "description": "288W 288W interval"
+        },
+        {
+          "duration": "5m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "5m",
+          "zone": "Z4",
+          "description": "288W 288W interval"
+        },
+        {
+          "duration": "5m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "5m",
+          "zone": "Z4",
+          "description": "288W 288W interval"
+        },
+        {
+          "duration": "5m",
+          "zone": "Z1",
+          "description": "165W Recovery"
+        },
+        {
+          "duration": "5m",
+          "zone": "Z4",
+          "description": "288W 288W interval"
+        },
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "170W cool-down"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-21",
+      "name": "Bike - FULL RACE REHEARSAL",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - group riding"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - responding"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - race climb power"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "200W Recovery - RACE-REALISTIC group pace"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - group riding"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - responding"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - race climb power"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "200W Recovery - RACE-REALISTIC group pace"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - group riding"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - responding"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - race climb power"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "200W Recovery - RACE-REALISTIC group pace"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - group riding"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - responding"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - race climb power"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "200W Recovery - RACE-REALISTIC group pace"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - group riding"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - responding"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - race climb power"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "200W Recovery - RACE-REALISTIC group pace"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - group riding"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - responding"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - race climb power"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "200W Recovery - RACE-REALISTIC group pace"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - group riding"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - responding"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - race climb power"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "200W Recovery - RACE-REALISTIC group pace"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - group riding"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - responding"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - race climb power"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "200W Recovery - RACE-REALISTIC group pace"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach - group riding"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack - responding"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "290W Chase - race climb power"
+        },
+        {
+          "duration": "10m",
+          "zone": "Z2",
+          "description": "200W Recovery - RACE-REALISTIC group pace"
+        },
+        {
+          "duration": "45m",
+          "zone": "Z3",
+          "description": "210W Race finish TT effort"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-28",
+      "name": "Bike - RACE TTE REHEARSAL",
+      "steps": [
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "195W warm-up"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "295W Chase - 5W overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "200W Recovery - less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "295W Chase - 5W overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "200W Recovery - less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "295W Chase - 5W overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "200W Recovery - less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "295W Chase - 5W overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "200W Recovery - less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "295W Chase - 5W overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "200W Recovery - less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "295W Chase - 5W overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "200W Recovery - less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "295W Chase - 5W overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "200W Recovery - less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "295W Chase - 5W overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "200W Recovery - less time"
+        },
+        {
+          "duration": "2m",
+          "zone": "Z2",
+          "description": "200W Approach"
+        },
+        {
+          "duration": "20s",
+          "zone": "Z5",
+          "description": "450W Attack"
+        },
+        {
+          "duration": "4m",
+          "zone": "Z4",
+          "description": "295W Chase - 5W overload"
+        },
+        {
+          "duration": "9m",
+          "zone": "Z2",
+          "description": "200W Recovery - less time"
+        },
+        {
+          "duration": "30m",
+          "zone": "Z1",
+          "description": "180W Mental reset"
+        },
+        {
+          "duration": "30m",
+          "zone": "Z4",
+          "description": "275W Hold 275W to RPE 9/10 - GOAL 20-25min"
+        },
+        {
+          "duration": "30m",
+          "zone": "Z2",
+          "description": "170W cool-down"
+        }
+      ]
+    }
+  ]
+}

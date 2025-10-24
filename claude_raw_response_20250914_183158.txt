@@ -1,0 +1,120 @@
+RAW CLAUDE RESPONSE FOR DEBUGGING:
+==================================================
+# 🔄 TRAINING PLAN ADJUSTMENTS
+
+**WORKOUT 1 - 2025-09-15 - Recovery:**
+- Modification: KEEP AS-IS
+- New TSS Target: 11 (from 11)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Recovery
+- Progressive Element: Facilitates supercompensation by allowing full recovery from high-load session
+- Comment Influence: "Legs felt tired last hour" indicates need for complete recovery
+- Recovery vs. Progress Balance: This recovery session is essential for adaptation from previous high-intensity work
+- Rationale: The planned 30-minute very light recovery ride is appropriate given the significant fatigue signals. This session will promote blood flow without adding stress, allowing adaptations to occur from the previous hard session.
+
+**WORKOUT 2 - 2025-09-16 - Recovery [CLAUDE ADJUSTED] [CLAUDE ADJUSTED]:**
+- Modification: REDUCE VOLUME
+- New TSS Target: 15 (from 19)
+- Intensity Changes: Narrow range to 100-130w (from 100-140w)
+- Volume Changes: Reduce to 35m (from 45m)
+- Workout Type: Recovery
+- Progressive Element: Includes 5 minutes of light cadence drills (100-110rpm) to maintain neuromuscular coordination
+- Comment Influence: "Legs felt tired" suggests deeper recovery needs
+- Recovery vs. Progress Balance: Shortened duration with technique focus maintains stimulus while prioritizing recovery
+- Rationale: Given the significant fatigue and negative TSB, a shorter recovery ride with lower intensity ceiling will better facilitate recovery. Adding cadence drills provides a progressive element without adding physiological stress.
+
+**WORKOUT 3 - 2025-09-17 - Climbing Power Development [CLAUDE ADJUSTED] [CLAUDE ADJUSTED]:**
+- Modification: REPLACE
+- New TSS Target: 45 (from 55)
+- Intensity Changes: Shift from threshold/VO2 work to aerobic endurance with micro-bursts
+- Volume Changes: Keep similar duration but reduce intensity
+- Workout Type: Endurance with neuromuscular stimulation
+- Progressive Element: Micro-bursts maintain neuromuscular power while reducing glycolytic stress
+- Comment Influence: Fatigue in previous workout suggests need for continued recovery while maintaining some training stimulus
+- Recovery vs. Progress Balance: Micro-bursts provide high-quality stimulus with minimal fatigue cost
+- Rationale: The original workout is too intense given the recovery state. Replacing with endurance riding plus short micro-bursts maintains neuromuscular recruitment patterns while allowing continued recovery.
+
+**WORKOUT 4 - 2025-09-18 - Recovery [CLAUDE ADJUSTED] [CLAUDE ADJUSTED]:**
+- Modification: REPLACE
+- New TSS Target: 35 (from 22)
+- Intensity Changes: Primarily Z2 with short Z3 efforts
+- Volume Changes: Increase to 75 minutes
+- Workout Type: Endurance with tempo intervals
+- Progressive Element: Progressive intensity throughout ride builds aerobic capacity
+- Comment Influence: By this point, initial fatigue should be resolved if recovery has been prioritized
+- Recovery vs. Progress Balance: Begins reintroducing training stimulus while maintaining recovery focus
+- Rationale: After two recovery days, it's time to begin progressive loading. This endurance ride with short tempo efforts will stimulate aerobic development while assessing recovery status.
+
+**WORKOUT 5 - 2025-09-20 - Race Sim [CLAUDE ADJUSTED] [CLAUDE ADJUSTED]:**
+- Modification: REDUCE INTENSITY
+- New TSS Target: 160 (from 201)
+- Intensity Changes: Reduce all power targets by 5-10%
+- Volume Changes: Maintain similar duration
+- Workout Type: Endurance with threshold segments
+- Progressive Element: Maintains training stimulus with progressive intensity structure
+- Comment Influence: Previous fatigue requires cautious approach to high-intensity work
+- Recovery vs. Progress Balance: Reduced intensity allows for quality work without excessive fatigue
+- Rationale: The race simulation should be maintained but with reduced intensity to prevent overreaching while still providing substantial training stimulus.
+
+**WORKOUT 6 - 2025-09-21 - Recovery:**
+- Modification: KEEP AS-IS
+- New TSS Target: 11 (from 11)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Recovery
+- Progressive Element: Facilitates recovery and adaptation from previous day's work
+- Comment Influence: Previous fatigue signals importance of proper recovery cycles
+- Recovery vs. Progress Balance: Essential recovery day after substantial training load
+- Rationale: This recovery ride is appropriately placed after the modified race simulation and should be kept as planned.
+
+# 🎯 WEEKLY TRAINING LOAD ADJUSTMENTS
+
+- Target Weekly TSS: 277 (adjusted from ~319 in current plan)
+- Training Stress Balance Goal: Return to positive TSB (+3 to +5) by week end
+- Key Priority Sessions: Modified Race Simulation (9/20) is the key quality session
+- Recovery Requirements: Prioritize 8+ hours sleep, adequate carbohydrate intake (6-8g/kg/day), and consider compression garments after the race simulation workout
+
+# 📈 PROGRESSIVE OVERLOAD STRATEGY
+
+- Fitness Development Focus: Neuromuscular power and aerobic endurance
+- Progressive Elements Maintained: Micro-bursts and progressive intensity patterns maintain training stimulus while reducing overall load
+- Volume/Intensity Balance: Reduced intensity with maintained volume for most sessions
+- Technique/Skills Opportunities: Cadence work during recovery rides, pedaling efficiency focus during endurance sessions
+- Next Week Preparation: This recovery-focused week sets up increased capacity for higher intensity work next week
+
+# 📅 PERIODIZATION RECOMMENDATIONS
+
+- Immediate Phase (Next 3-5 days): Recovery/Regeneration
+- Training Focus: Aerobic maintenance with neuromuscular stimulation
+- Adaptation Timeline: Athlete should be ready for normal training intensity by 9/19-9/20, with full high-intensity capacity by 9/22
+
+# 💬 COMMENT-DRIVEN INSIGHTS
+
+- Subjective Fatigue Signals: "Legs felt tired last hour" indicates peripheral fatigue that requires addressing
+- Recovery Indicators: The ability to maintain power despite fatigue suggests good underlying fitness
+- Motivation/Mental State: Brief comment suggests focus on physical sensations rather than emotional response
+- Physical Symptoms: Leg fatigue specifically mentioned, indicating localized muscular fatigue rather than systemic exhaustion
+
+# ⚠️ CRITICAL MODIFICATIONS
+
+The most critical change is replacing the Climbing Power Development session on 9/17 with a less glycolytically demanding workout that still maintains neuromuscular recruitment patterns. This modification directly addresses the fatigue signals while preserving training stimulus.
+
+# 🔧 SPECIFIC WORKOUT PRESCRIPTIONS
+
+**WORKOUT 3 REPLACEMENT (2025-09-17):**
+- 15m 100-130w
+- 5m 140-160w
+- 20m 160-180w with 10x 15-second accelerations to 250-275w (remaining within the 20m block)
+- 10m 140-160w
+- 10m 100-130w
+
+**WORKOUT 4 REPLACEMENT (2025-09-18):**
+- 15m 100-140w
+- 30m 150-170w
+- 3x
+  - 5m 180-200w
+  - 5m 140-160w
+- 10m 100-130w
+
+The micro-bursts in Workout 3 maintain neuromuscular power without creating significant fatigue, while the progressive structure of Workout 4 begins rebuilding training capacity while monitoring recovery status. Both workouts contribute to fitness development while respecting the need for continued recovery.

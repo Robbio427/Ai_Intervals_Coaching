@@ -1,0 +1,60 @@
+{
+  "name": "Tim Cusick Threshold Intervals",
+  "description": "Race-specific power on aerobic base",
+  "duration": 90,
+  "ftp": 275,
+  "intervals": [
+    {
+      "duration": 15,
+      "power": 206,
+      "description": "Warm-up"
+    },
+    {
+      "duration": 5,
+      "power": 247,
+      "description": "Build to threshold"
+    },
+    {
+      "duration": 8,
+      "power": 288,
+      "description": "Threshold Interval 1 (288W)"
+    },
+    {
+      "duration": 4,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 8,
+      "power": 288,
+      "description": "Threshold Interval 2 (288W)"
+    },
+    {
+      "duration": 4,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 8,
+      "power": 288,
+      "description": "Threshold Interval 3 (288W)"
+    },
+    {
+      "duration": 4,
+      "power": 151,
+      "description": "Recovery"
+    },
+    {
+      "duration": 6,
+      "power": 288,
+      "description": "Threshold Interval 4 (288W)"
+    },
+    {
+      "duration": 10,
+      "power": 151,
+      "description": "Cool-down"
+    }
+  ],
+  "tim_cusick_focus": "Threshold development - building race-specific power",
+  "phase": "BUILD_1"
+}

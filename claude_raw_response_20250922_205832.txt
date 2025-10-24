@@ -1,0 +1,113 @@
+RAW CLAUDE RESPONSE FOR DEBUGGING:
+==================================================
+# [UPDATE] TRAINING PLAN ADJUSTMENTS
+
+**WORKOUT 1 - 2025-09-23 - Climbing Intervals:**
+- Modification: KEEP AS-IS
+- New TSS Target: 58 (from 58)
+- Intensity Changes: None - maintain planned climbing intervals at 245-255W
+- Volume Changes: None - maintain planned duration
+- Workout Type: Threshold/Climbing-specific
+- Progressive Element: Race-specific climbing power development
+- Comment Influence: "Legs feel good even after hard ride yesterday" indicates good recovery capacity
+- Recovery vs. Progress Balance: Maintains race-specific intensity while volume is moderate
+- Rationale: With race 12 days away, these climbing intervals are perfectly timed for race-specific preparation. Your positive recovery feedback from the previous session supports proceeding with this key workout as planned.
+
+**WORKOUT 2 - 2025-09-24 - Recovery:**
+- Modification: KEEP AS-IS
+- New TSS Target: 11 (from 11)
+- Intensity Changes: None - maintain easy recovery pace (100-160W)
+- Volume Changes: None - maintain 30 minutes
+- Workout Type: Recovery
+- Progressive Element: Facilitates adaptation from previous climbing session
+- Comment Influence: Good recovery capacity shown, but still respecting need for recovery day
+- Recovery vs. Progress Balance: Pure recovery focus to support adaptation
+- Rationale: This recovery day is appropriately placed between two quality sessions and should remain as planned to ensure optimal recovery before the Multiple Climb Simulation.
+
+**WORKOUT 3 - 2025-09-25 - Multiple Climb Simulation:**
+- Modification: KEEP AS-IS
+- New TSS Target: 92 (from 92)
+- Intensity Changes: None - maintain planned climbing intensities
+- Volume Changes: None
+- Workout Type: Race-specific simulation
+- Progressive Element: Race-specific pacing and climbing strategy practice
+- Comment Influence: Positive recovery feedback suggests readiness for this key session
+- Recovery vs. Progress Balance: High-quality race-specific stimulus with adequate recovery before and after
+- Rationale: This is a critical race-specific workout with 10 days to go before your event. The workout simulates multiple climbs which appears directly relevant to your Ashes to Glory Race. Your recovery capacity supports maintaining this key session.
+
+**WORKOUT 4 - 2025-09-27 - Endurance w/ 3x 8m @SS:**
+- Modification: REDUCE VOLUME
+- New TSS Target: 80 (from 95)
+- Intensity Changes: Keep Sweet Spot intervals (88-92% FTP, 242-253W) as planned
+- Volume Changes: Remove the final 10m 220-230W segment
+- Workout Type: Sweet Spot/Endurance
+- Progressive Element: Maintains intensity for neuromuscular recruitment while reducing overall load
+- Comment Influence: Good recovery capacity, but entering final pre-race phase
+- Recovery vs. Progress Balance: Preserves key training stimulus while reducing fatigue accumulation
+- Rationale: With 8 days until your race, this modification maintains the quality Sweet Spot intervals for neuromuscular stimulus while reducing overall training load to begin your taper. This supports the transition to race freshness while maintaining intensity.
+
+**WORKOUT 5 - 2025-09-28 - Recovery:**
+- Modification: KEEP AS-IS
+- New TSS Target: 10 (from 10)
+- Intensity Changes: None - maintain easy recovery pace (100-150W)
+- Volume Changes: None
+- Workout Type: Recovery
+- Progressive Element: Facilitates adaptation and recovery
+- Comment Influence: Respecting recovery needs in pre-race phase
+- Recovery vs. Progress Balance: Pure recovery focus
+- Rationale: This recovery ride is appropriately placed and should remain as planned to ensure optimal recovery heading into your final week before the race.
+
+# [TARGET] WEEKLY TRAINING LOAD ADJUSTMENTS
+- Target Weekly TSS: 251 (adjusted from 266)
+- Training Stress Balance Goal: +18 to +22 by week end
+- Key Priority Sessions: Climbing Intervals (9/23) and Multiple Climb Simulation (9/25)
+- Recovery Requirements: Ensure full recovery between key sessions; prioritize sleep quality (7-8 hours)
+
+# [PROGRESS] PROGRESSIVE OVERLOAD STRATEGY
+- Fitness Development Focus: Race-specific climbing power and pacing strategy
+- Progressive Elements Maintained: High-quality intensity in key workouts while reducing overall volume
+- Volume/Intensity Balance: Maintaining intensity in priority sessions while beginning to reduce overall volume
+- Technique/Skills Opportunities: Focus on climbing technique and transitions between seated/standing during climbing sessions
+- Next Week Preparation: This week sets up optimal freshness for race week while maintaining neuromuscular fitness
+
+# [SCHEDULE] PERIODIZATION RECOMMENDATIONS
+- Immediate Phase (Next 3-5 days): Final Race-Specific Preparation
+- Training Focus: Climbing-specific power and pacing strategy
+- Adaptation Timeline: Complete adaptation from key sessions by 9/30, allowing for optimal race freshness
+
+# [RACE] RACE PREPARATION STRATEGY
+- Days to Key Race: 12 days to Ashes to Glory Race
+- Current Periodization Phase: Final Race-Specific Preparation
+- Race-Specific Fitness Priorities: Climbing power, pacing strategy, and fatigue resistance
+- Taper Timeline: Begin moderate taper now (15% TSS reduction this week), with more significant taper (40-50% reduction) in final 7 days
+- Peak Performance Window: October 5th (race day) with 2-3 day buffer
+- Race Week Modifications:
+  * 10/1-10/2: One final quality session (reduced volume, maintained intensity)
+  * 10/3: Recovery day
+  * 10/4: Pre-race activation (30-45 min with 2-3 short 30-60s efforts)
+  * 10/5: RACE DAY
+- Post-Race Recovery Plan: 2-3 days very easy recovery riding, then reassess based on race fatigue
+
+# [COMMENT] COMMENT-DRIVEN INSIGHTS
+- Subjective Fatigue Signals: No significant fatigue reported despite high training load
+- Recovery Indicators: "Legs feel good even after hard ride yesterday" indicates robust recovery capacity
+- Motivation/Mental State: Neutral to positive sentiment suggests good psychological readiness
+- Physical Symptoms: No issues reported; good recovery from high-load session (209 TSS)
+
+# [WARNING] CRITICAL MODIFICATIONS
+No critical modifications required. Current plan with minor adjustments is well-aligned with race preparation needs. Continue monitoring subjective feedback closely during final pre-race sessions.
+
+# [MODIFY] SPECIFIC WORKOUT PRESCRIPTIONS
+For Workout 4 (9/27), the modified structure should be:
+
+- 5m 100-150w
+- 15m 180-200w
+
+3x
+- 8m 242-253w
+- 7m 160-180w
+
+- 20m 190-210w
+- 6m 100-150w
+
+This modification maintains the key Sweet Spot intervals while removing the final 10-minute threshold segment, reducing overall load while preserving training quality as you begin your taper for the Ashes to Glory Race.

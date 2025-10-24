@@ -1,0 +1,104 @@
+{
+  "race_profile": {
+    "total_distance_km": 150.0,
+    "total_elevation_gain": 2500.0,
+    "total_time_minutes": 507.1428571428571,
+    "avg_speed_kmh": 17.746478873239436,
+    "climbs": [
+      {
+        "start_km": 0.0,
+        "end_km": 8.0,
+        "start_elevation": 0,
+        "end_elevation": 300.0,
+        "distance_km": 8.0,
+        "elevation_gain": 300.0,
+        "avg_gradient": 6.0,
+        "max_gradient": 9.0,
+        "category": "Cat 4",
+        "power_requirement_w": 248,
+        "duration_minutes": 26.666666666666664
+      },
+      {
+        "start_km": 37.5,
+        "end_km": 12.0,
+        "start_elevation": 0,
+        "end_elevation": 500.0,
+        "distance_km": 12.0,
+        "elevation_gain": 500.0,
+        "avg_gradient": 7.0,
+        "max_gradient": 10.5,
+        "category": "Cat 4",
+        "power_requirement_w": 259,
+        "duration_minutes": 55.38461538461539
+      },
+      {
+        "start_km": 75.0,
+        "end_km": 5.0,
+        "start_elevation": 0,
+        "end_elevation": 200.0,
+        "distance_km": 5.0,
+        "elevation_gain": 200.0,
+        "avg_gradient": 8.0,
+        "max_gradient": 12.0,
+        "category": "Cat 4",
+        "power_requirement_w": 274,
+        "duration_minutes": 23.076923076923077
+      },
+      {
+        "start_km": 112.5,
+        "end_km": 15.0,
+        "start_elevation": 0,
+        "end_elevation": 400.0,
+        "distance_km": 15.0,
+        "elevation_gain": 400.0,
+        "avg_gradient": 5.0,
+        "max_gradient": 7.5,
+        "category": "Cat 4",
+        "power_requirement_w": 235,
+        "duration_minutes": 50.0
+      }
+    ],
+    "flat_sections_km": 60.0,
+    "rolling_sections_km": 50.0,
+    "steep_sections_km": 40.0,
+    "power_demands": {
+      "average_power": 252,
+      "normalized_power": 246,
+      "intensity_factor": 0.895,
+      "flat_power": 233,
+      "rolling_power": 247,
+      "peak_climbing_power": 274
+    },
+    "energy_requirements": {
+      "tss": 677,
+      "kilojoules": 7667,
+      "calories_estimated": 32048
+    },
+    "tim_cusick_analysis": {
+      "climb_count": 4,
+      "short_climbs": 0,
+      "medium_climbs": 0,
+      "long_climbs": 4,
+      "training_focuses": [
+        "Sustained climbing power (threshold/sweet spot)"
+      ],
+      "power_variability": "High",
+      "peak_power_demand": 274,
+      "primary_limiter": "Balanced capacity and power",
+      "training_emphasis": "Sweet spot and threshold progression",
+      "recommended_workout_types": [
+        "Long steady climbs",
+        "Tempo progression",
+        "Threshold climbing repeats",
+        "Sweet spot intervals",
+        "Aerobic endurance"
+      ]
+    }
+  },
+  "athlete_data": {
+    "ftp": 275,
+    "weight_kg": 70.0,
+    "power_to_weight": 3.9285714285714284
+  },
+  "analysis_timestamp": "2025-09-22T19:09:56.024272"
+}

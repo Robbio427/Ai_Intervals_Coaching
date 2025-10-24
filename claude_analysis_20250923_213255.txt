@@ -1,0 +1,8 @@
+CLAUDE AI CYCLING COACH ANALYSIS
+========================================
+
+Workout: Climbing Intervals
+Date: 2025-09-23
+Analysis Date: 2025-09-23 21:32
+
+❌ Error getting Claude analysis: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-3-5-sonnet-20241022'}, 'request_id': 'req_011CTSbnd3U8HHs6j2VYnTDw'}

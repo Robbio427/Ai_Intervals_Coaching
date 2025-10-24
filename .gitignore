@@ -79,3 +79,4 @@ models/
 checkpoints/
 *.pkl
 *.joblib
+Intervals-Training-Upload/.zsh_history

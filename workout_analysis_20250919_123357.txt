@@ -1,0 +1,42 @@
+🎯 WORKOUT ANALYSIS REPORT
+==================================================
+Workout: Endurance with 3x 3m  @215w
+Date: 2025-09-18
+Duration: 1h 21m
+Analysis: Based on 84-day power curve ✅
+
+📊 KEY METRICS:
+• Average Power: 193W
+• Weighted Power: 208W
+• Training Load: 78 TSS
+• Average HR: None bpm
+• Feel: 2/5 (1=best, 5=worst)
+• RPE: 5/10
+• Power Curve Performance: 77.2% of 1_hour capability
+• Assessment: Below expectations - consider recovery or pacing strategy
+
+⚡ POWER ZONE DISTRIBUTION:
+• Z1: 25.8min (31.5%)
+• Z2: 17.8min (21.8%)
+• Z3: 18.2min (22.2%)
+• Z4: 12.4min (15.2%)
+• Z5: 4.3min (5.3%)
+• Z6: 1.7min (2.1%)
+• Z7: 1.7min (2.1%)
+• SS: 7.6min (9.3%)
+
+📋 WORKOUT COMPLIANCE:
+• Completion: 144%
+⚠️  You exceeded prescribed load significantly
+
+🔋 FATIGUE ANALYSIS:
+• W'bal Remaining: 81.6%
+✅ You had more in the tank - consider harder efforts
+
+🎯 COACHING RECOMMENDATIONS:
+• You felt good - ready for progression
+• Consider increasing interval duration or intensity
+• Consider more easy aerobic volume
+• Good threshold work: 10.1min above FTP
+• Based on 84-day power curve:
+  → Leverage endurance strength with long steady efforts

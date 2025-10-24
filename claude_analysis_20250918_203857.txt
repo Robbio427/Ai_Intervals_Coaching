@@ -1,0 +1,8 @@
+CLAUDE AI CYCLING COACH ANALYSIS
+========================================
+
+Workout: Endurance with 3x 3m  @215w
+Date: 2025-09-18
+Analysis Date: 2025-09-18 20:38
+
+❌ Error getting Claude analysis: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages

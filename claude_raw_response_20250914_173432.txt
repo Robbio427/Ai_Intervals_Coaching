@@ -1,0 +1,97 @@
+RAW CLAUDE RESPONSE FOR DEBUGGING:
+==================================================
+# 🔄 TRAINING PLAN ADJUSTMENTS
+
+## **WORKOUT 1 - 2025-09-15 - Recovery:**
+- Modification: **KEEP AS-IS**
+- New TSS Target: 11 (from 11)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Recovery
+- Comment Influence: Athlete's comment about "tired legs last hour" indicates need for proper recovery
+- Rationale: This 30-minute recovery ride is appropriately prescribed given the significant fatigue signals. The power range (100-160w) keeps intensity well within Z1, which is exactly what's needed following the high TSS (212) ride with subjective leg fatigue.
+
+## **WORKOUT 2 - 2025-09-16 - Recovery [CLAUDE ADJUSTED]:**
+- Modification: **REDUCE VOLUME**
+- New TSS Target: 11 (from 14)
+- Intensity Changes: Narrow to 100-130w (from 100-140w)
+- Volume Changes: Reduce to 30m (from 45m)
+- Workout Type: Recovery
+- Comment Influence: The "tired legs" comment suggests deeper fatigue that requires more conservative recovery approach
+- Rationale: Given the accumulated fatigue and negative TSB (-1.2), a second consecutive day of true recovery is warranted. Shortening duration and lowering the upper power limit will better facilitate recovery while still promoting blood flow.
+
+## **WORKOUT 3 - 2025-09-17 - Climbing Power Development [CLAUDE ADJUSTED]:**
+- Modification: **REPLACE**
+- New TSS Target: 40 (from 55)
+- Intensity Changes: Eliminate progressive surges, reduce overall intensity
+- Volume Changes: Maintain similar duration with modified structure
+- Workout Type: Endurance with light tempo
+- Comment Influence: "Tired legs" comment indicates athlete may not be ready for climbing-specific work with surges
+- Rationale: The original workout includes progressive surges that would stress the anaerobic system, which is contraindicated given the athlete's fatigue state. A more aerobic-focused session will better bridge recovery to higher intensity work.
+
+## **WORKOUT 4 - 2025-09-18 - Recovery [CLAUDE ADJUSTED]:**
+- Modification: **REDUCE INTENSITY**
+- New TSS Target: 18 (from 14)
+- Intensity Changes: Keep strictly at 100-130w
+- Volume Changes: Increase to 60m (from 45m)
+- Workout Type: Recovery/Endurance
+- Comment Influence: Leg fatigue suggests need for more true aerobic work before returning to intensity
+- Rationale: Extending this recovery ride slightly while keeping intensity very low will help build aerobic foundation without adding fatigue. This serves as a transition day before the more demanding weekend.
+
+## **WORKOUT 5 - 2025-09-20 - Race Sim [CLAUDE ADJUSTED]:**
+- Modification: **REDUCE INTENSITY**
+- New TSS Target: 120 (from 171)
+- Intensity Changes: Lower all power targets by 5-10%, eliminate 20m 245-260w segment
+- Volume Changes: Maintain overall duration but restructure
+- Workout Type: Endurance with moderate intensity
+- Comment Influence: Fatigue in the "last hour" of previous long ride suggests caution with extended high-intensity work
+- Rationale: The original workout is too demanding given the athlete's current fatigue state. Reducing intensity while maintaining duration will provide training stimulus without excessive fatigue.
+
+## **WORKOUT 6 - 2025-09-21 - Recovery:**
+- Modification: **KEEP AS-IS**
+- New TSS Target: 11 (from 11)
+- Intensity Changes: None
+- Volume Changes: None
+- Workout Type: Recovery
+- Comment Influence: Previous fatigue signals warrant maintaining this recovery day
+- Rationale: This appropriately scheduled recovery day should be preserved to ensure proper adaptation following the modified Race Sim workout.
+
+# 🎯 WEEKLY TRAINING LOAD ADJUSTMENTS
+- Target Weekly TSS: 211 (adjusted from approximately 276 in current plan)
+- Training Stress Balance Goal: Return to positive TSB (+3 to +5) by week end
+- Key Priority Sessions: Modified Race Sim (9/20) is the priority session
+- Recovery Requirements: Focus on sleep quality (8+ hours), nutrition (emphasis on carbohydrate replenishment), and active recovery techniques
+
+# 📅 PERIODIZATION RECOMMENDATIONS  
+- Immediate Phase (Next 3-5 days): Recovery/Restoration
+- Training Focus: Aerobic endurance with limited intensity
+- Adaptation Timeline: Athlete should be ready for moderate intensity work by 9/20, with full high-intensity training resuming the following week
+
+# 💬 COMMENT-DRIVEN INSIGHTS
+- Subjective Fatigue Signals: "Legs felt tired last hour" indicates significant muscular fatigue and possible glycogen depletion
+- Recovery Indicators: RPE of 7/10 with high TSS (212) suggests athlete is pushing limits of sustainable training load
+- Motivation/Mental State: No explicit comments on motivation, but fatigue can impact psychological readiness
+- Physical Symptoms: Tired legs specifically mentioned, indicating localized muscular fatigue rather than general systemic fatigue
+
+# ⚠️ CRITICAL MODIFICATIONS
+The most critical modification is replacing the Climbing Power Development workout on 9/17. The progressive surges would stress an already compromised anaerobic system, potentially extending recovery time. The Race Sim workout intensity reduction is also essential to prevent overreaching.
+
+# 🔧 SPECIFIC WORKOUT PRESCRIPTIONS
+
+**WORKOUT 3 REPLACEMENT (9/17):**
+- 15m 100-130w
+- 30m 140-160w
+- 4x
+  - 5m 165-180w
+  - 5m 130-150w
+- 15m 100-130w
+
+**WORKOUT 5 REPLACEMENT (9/20):**
+- 10m 100-150w
+- 10m 150-170w
+- 15m 180-200w
+- 25m 210-230w
+- 90m 170-190w
+- 15m 100-130w
+
+These modifications prioritize recovery while maintaining training continuity, with special attention to the athlete's subjective feedback about leg fatigue. The revised plan reduces weekly TSS by approximately 24% to facilitate recovery while still providing adequate training stimulus for fitness maintenance.

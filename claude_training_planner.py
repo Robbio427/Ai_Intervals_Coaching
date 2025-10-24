@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 """
 Claude AI Training Plan Adjuster
 Automatically adjusts your intervals.icu training plan based on Claude's comprehensive coaching recommendations.
@@ -24,7 +25,7 @@ try:
     from dotenv import load_dotenv
     load_dotenv()
 except ImportError:
-    print("⚠️  Some imports not available - basic functionality will still work")
+    print("WARNING: Some imports not available - basic functionality will still work")
 
 from master_claude_coach import MasterClaudeCoach
 
@@ -102,13 +103,21 @@ WORKOUT {i}:
             comment_end = analysis_data.find("\n\nRULE-BASED COACHING INSIGHTS:", comment_start)
             if comment_end > comment_start:
                 comment_section = analysis_data[comment_start:comment_end]
-                comment_emphasis = f"\n\n🗣️ CRITICAL: PAY SPECIAL ATTENTION TO WORKOUT COMMENTS:\n{comment_section}\n"
+                comment_emphasis = f"\n\n[COMMENT] CRITICAL: PAY SPECIAL ATTENTION TO WORKOUT COMMENTS:\n{comment_section}\n"
         
         planning_prompt = f"""You are an expert cycling coach with deep training periodization knowledge. Based on your comprehensive analysis of the athlete's recent workout and current state, provide specific training plan adjustments.
 
+[RACE] RACE PREPARATION PRIORITY: If upcoming races are mentioned in the analysis data, ALL training plan adjustments must prioritize race-specific periodization and peaking strategies. Race preparation takes precedence over general fitness development.
+
+CRITICAL CONSTRAINT: You MUST NOT increase workout intensity or duration unless the previous workout's Feel rating = 1 (where 1=strongest/best, 5=worst). This is a hard rule - no increases without Feel=1.
+
 IMPORTANT: Pay special attention to the athlete's subjective feedback in workout comments. These comments often reveal crucial information about fatigue, motivation, and recovery that objective metrics might miss.
 
-CRITICAL COACHING PRINCIPLE: Balance immediate recovery needs with PROGRESSIVE OVERLOAD for continued fitness development. Even during recovery periods, consider how to maintain training stimulus while allowing adaptation. Avoid creating training plans that only maintain fitness - always look for opportunities to progress.
+CRITICAL COACHING PRINCIPLE: Balance immediate recovery needs with PROGRESSIVE OVERLOAD for continued fitness development. However, if races are present, adjust this principle for optimal race performance:
+- For races <7 days: Focus on taper, race prep, maintaining sharpness (minimal progressive overload)
+- For races 7-21 days: Final race-specific work, avoid overreaching (race-specific adaptations)
+- For races 21-42 days: Peak race preparation, build race fitness (targeted progressive overload)
+- For races >42 days: General preparation phase (normal progressive overload applies)
 
 PROGRESSIVE OVERLOAD CONSIDERATIONS:
 - How can we modify workouts to allow recovery while still providing appropriate training stimulus?
@@ -124,7 +133,7 @@ CURRENT PLANNED WORKOUTS (Next 7 days):
 
 Based on your comprehensive analysis above, provide SPECIFIC training plan modifications. Give EXTRA WEIGHT to any subjective feedback from workout comments when making decisions, BUT also ensure PROGRESSIVE OVERLOAD principles are maintained for continued fitness development:
 
-🔄 TRAINING PLAN ADJUSTMENTS
+[UPDATE] TRAINING PLAN ADJUSTMENTS
 ============================
 
 For EACH planned workout above, provide specific modifications following this format:
@@ -145,14 +154,14 @@ IMPORTANT: Use exactly these modification types: KEEP AS-IS, REDUCE INTENSITY, R
 **WORKOUT 2 - [Date] - [Current Name]:**
 [Same format...]
 
-🎯 WEEKLY TRAINING LOAD ADJUSTMENTS
+[TARGET] WEEKLY TRAINING LOAD ADJUSTMENTS
 ===================================
 - Target Weekly TSS: [Number] (adjusted from current plan)
 - Training Stress Balance Goal: [Target TSB by week end]
 - Key Priority Sessions: [Which workouts are most important]
 - Recovery Requirements: [Specific recovery recommendations]
 
-📈 PROGRESSIVE OVERLOAD STRATEGY
+[PROGRESS] PROGRESSIVE OVERLOAD STRATEGY
 ===============================
 - Fitness Development Focus: [What aspect of fitness will be developed this week]
 - Progressive Elements Maintained: [How training stimulus is preserved during recovery]
@@ -160,13 +169,23 @@ IMPORTANT: Use exactly these modification types: KEEP AS-IS, REDUCE INTENSITY, R
 - Technique/Skills Opportunities: [Areas for improvement during lower-intensity periods]
 - Next Week Preparation: [How this week sets up future progression]
 
-📅 PERIODIZATION RECOMMENDATIONS  
+[SCHEDULE] PERIODIZATION RECOMMENDATIONS  
 =================================
 - Immediate Phase (Next 3-5 days): [Recovery/Build/Peak/etc.]
 - Training Focus: [Aerobic/Threshold/VO2/Recovery/etc.]
 - Adaptation Timeline: [When athlete should be ready for next intensity block]
 
-💬 COMMENT-DRIVEN INSIGHTS
+[RACE] RACE PREPARATION STRATEGY (If races present)
+===============================================
+- Days to Key Race: [Number from analysis]
+- Current Periodization Phase: [Base/Build/Peak/Taper based on timeline]
+- Race-Specific Fitness Priorities: [What fitness elements need development]
+- Taper Timeline: [When and how to begin taper]
+- Peak Performance Window: [When athlete should be at peak fitness]
+- Race Week Modifications: [Specific changes for race week]
+- Post-Race Recovery Plan: [Immediate post-race training considerations]
+
+[COMMENT] COMMENT-DRIVEN INSIGHTS
 ===========================
 [Summarize key insights from workout comments that influenced your plan adjustments]
 - Subjective Fatigue Signals: [What the athlete said about how they felt]
@@ -174,11 +193,11 @@ IMPORTANT: Use exactly these modification types: KEEP AS-IS, REDUCE INTENSITY, R
 - Motivation/Mental State: [Athlete's attitude reflected in comments]
 - Physical Symptoms: [Any specific issues mentioned like soreness, energy levels]
 
-⚠️ CRITICAL MODIFICATIONS
+[WARNING] CRITICAL MODIFICATIONS
 =========================
 [Any urgent changes needed based on fatigue/form analysis AND comment insights]
 
-🔧 SPECIFIC WORKOUT PRESCRIPTIONS
+[MODIFY] SPECIFIC WORKOUT PRESCRIPTIONS
 =================================
 [For any workouts marked as REPLACE, provide detailed new workout structure]
 
@@ -218,9 +237,9 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
             result = response.json()
             return result["content"][0]["text"]
         except requests.RequestException as e:
-            return f"❌ Error getting Claude training plan analysis: {e}"
+            return f"[ERROR] Error getting Claude training plan analysis: {e}"
         except (KeyError, IndexError) as e:
-            return f"❌ Error parsing Claude response: {e}"
+            return f"[ERROR] Error parsing Claude response: {e}"
     
     def parse_claude_adjustments(self, claude_plan: str, planned_workouts: List[Dict] = None) -> List[Dict]:
         """Parse Claude's training plan adjustments into structured data."""
@@ -265,11 +284,11 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
         
         # If regex parsing failed, try alternative parsing
         if not adjustments and planned_workouts:
-            print("🔍 Regex parsing failed, trying alternative parsing...")
+            print("[DEBUG] Regex parsing failed, trying alternative parsing...")
             adjustments = self._parse_claude_alternative(claude_plan, planned_workouts)
         
         # Debug: print what we parsed
-        print(f"\n🔍 PARSED ADJUSTMENTS DEBUG:")
+        print(f"\n[DEBUG] PARSED ADJUSTMENTS DEBUG:")
         for adj in adjustments:
             print(f"   - {adj['date']}: '{adj['modification']}' (TSS: {adj['new_tss']})")
         
@@ -352,7 +371,7 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
         elif 'MODIFY' in modification_type or 'ADJUST' in modification_type:
             modification_type = 'MODIFY'  # Keep as modify for better handling
         
-        print(f"🔧 Applying '{modification_type}' to workout: {workout['name']}")
+        print(f"[MODIFY] Applying '{modification_type}' to workout: {workout['name']}")
         
         try:
             if modification_type == 'CANCEL':
@@ -360,15 +379,15 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
             elif modification_type in ['REDUCE INTENSITY', 'REDUCE VOLUME', 'REPLACE', 'MODIFY']:
                 return self.modify_workout(workout_id, adjustment)
             elif modification_type == 'KEEP AS-IS':
-                print(f"✅ Keeping workout '{workout['name']}' unchanged")
+                print(f"[SUCCESS] Keeping workout '{workout['name']}' unchanged")
                 return True
             else:
-                print(f"⚠️  Unknown modification type: '{modification_type}'")
+                print(f"[WARNING]  Unknown modification type: '{modification_type}'")
                 print(f"   Original text: '{adjustment['modification']}'")
                 return False
                 
         except Exception as e:
-            print(f"❌ Error applying modification to workout {workout_id}: {e}")
+            print(f"[ERROR] Error applying modification to workout {workout_id}: {e}")
             return False
     
     def cancel_workout(self, workout_id: str) -> bool:
@@ -378,10 +397,10 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
         try:
             response = requests.delete(url, auth=self.auth)
             response.raise_for_status()
-            print(f"✅ Cancelled workout {workout_id}")
+            print(f"[SUCCESS] Cancelled workout {workout_id}")
             return True
         except requests.RequestException as e:
-            print(f"❌ Error cancelling workout {workout_id}: {e}")
+            print(f"[ERROR] Error cancelling workout {workout_id}: {e}")
             return False
     
     def modify_workout(self, workout_id: str, adjustment: Dict) -> bool:
@@ -412,10 +431,10 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
             # Extract workout structure from Claude's recommendations if available
             workout_structure = self._extract_workout_structure_from_claude(adjustment)
             
-            claude_note = f"\n\n🤖 CLAUDE AI ADJUSTMENT:\n{adjustment.get('rationale', 'Modified based on current form/fatigue')}\n\nRecommended Changes:\n- Intensity: {adjustment.get('intensity_changes', 'As prescribed')}\n- Volume: {adjustment.get('volume_changes', 'As prescribed')}"
+            claude_note = f"\n\n[AI] CLAUDE AI ADJUSTMENT:\n{adjustment.get('rationale', 'Modified based on current form/fatigue')}\n\nRecommended Changes:\n- Intensity: {adjustment.get('intensity_changes', 'As prescribed')}\n- Volume: {adjustment.get('volume_changes', 'As prescribed')}"
             
             if workout_structure:
-                claude_note += f"\n\n📋 CLAUDE'S RECOMMENDED WORKOUT STRUCTURE:\n{workout_structure}\n\n⚠️ Note: Please manually update the workout structure above, or create a new workout with Claude's recommended structure."
+                claude_note += f"\n\n[STRUCTURE] CLAUDE'S RECOMMENDED WORKOUT STRUCTURE:\n{workout_structure}\n\n[WARNING] Note: Please manually update the workout structure above, or create a new workout with Claude's recommended structure."
             
             modification_data['description'] = current_description + claude_note
             
@@ -423,15 +442,15 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
             response = requests.put(url, auth=self.auth, json=modification_data)
             response.raise_for_status()
             
-            print(f"✅ Modified workout '{original_name}' -> '{modification_data['name']}'")
+            print(f"[SUCCESS] Modified workout '{original_name}' -> '{modification_data['name']}'")
             print(f"   New TSS: {adjustment.get('new_tss', 'unchanged')}")
-            print(f"   📝 Added Claude's workout structure to description")
-            print(f"   ⚠️  You'll need to manually update the workout intervals in intervals.icu")
+            print(f"   [NOTE] Added Claude's workout structure to description")
+            print(f"   [WARNING]  You'll need to manually update the workout intervals in intervals.icu")
             
             return True
             
         except requests.RequestException as e:
-            print(f"❌ Error modifying workout {workout_id}: {e}")
+            print(f"[ERROR] Error modifying workout {workout_id}: {e}")
             return False
     
     def _extract_workout_structure_from_claude(self, adjustment: Dict) -> str:
@@ -528,10 +547,10 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
         # Extract workout structure from Claude's recommendations
         workout_structure = self._extract_workout_structure_from_claude(adjustment)
         
-        description = f"🤖 CLAUDE AI PRESCRIBED WORKOUT\n\nReplacement for: {adjustment.get('name', 'Previous workout')}\n\nRationale: {adjustment.get('rationale', 'Based on current form analysis')}\n\nRecommended Changes:\n- Intensity: {adjustment.get('intensity_changes', 'TBD')}\n- Volume: {adjustment.get('volume_changes', 'TBD')}"
+        description = f"[AI] CLAUDE AI PRESCRIBED WORKOUT\n\nReplacement for: {adjustment.get('name', 'Previous workout')}\n\nRationale: {adjustment.get('rationale', 'Based on current form analysis')}\n\nRecommended Changes:\n- Intensity: {adjustment.get('intensity_changes', 'TBD')}\n- Volume: {adjustment.get('volume_changes', 'TBD')}"
         
         if workout_structure:
-            description += f"\n\n📋 CLAUDE'S RECOMMENDED STRUCTURE:\n{workout_structure}\n\n📝 Please create the intervals above in the workout builder."
+            description += f"\n\n[STRUCTURE] CLAUDE'S RECOMMENDED STRUCTURE:\n{workout_structure}\n\n[NOTE] Please create the intervals above in the workout builder."
         
         workout_data = {
             'category': 'WORKOUT',
@@ -546,18 +565,18 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
         try:
             response = requests.post(url, auth=self.auth, json=workout_data)
             response.raise_for_status()
-            print(f"✅ Created replacement workout: {workout_data['name']}")
-            print(f"   📝 Claude's recommended structure added to description")
-            print(f"   🔧 You'll need to build the intervals manually in intervals.icu")
+            print(f"[SUCCESS] Created replacement workout: {workout_data['name']}")
+            print(f"   [NOTE] Claude's recommended structure added to description")
+            print(f"   [MODIFY] You'll need to build the intervals manually in intervals.icu")
             return True
         except requests.RequestException as e:
-            print(f"❌ Error creating replacement workout: {e}")
+            print(f"[ERROR] Error creating replacement workout: {e}")
             return False
     
     def get_historical_training_context(self, days_back: int = 180) -> Optional[Dict]:
         """Fetch and analyze historical training data for context."""
         from datetime import datetime, timedelta
-        import statistics
+        import math
         
         # Calculate date range
         end_date = datetime.now()
@@ -605,28 +624,34 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
             loads = [a['load'] for a in valid_activities]
             ifs = [a['if'] for a in valid_activities]
             
-            # Calculate statistics
-            load_stats = {
-                'mean': statistics.mean(loads),
-                'median': statistics.median(loads),
-                'stdev': statistics.stdev(loads) if len(loads) > 1 else 0,
-                'min': min(loads),
-                'max': max(loads),
-                'percentile_75': sorted(loads)[int(len(loads) * 0.75)],
-                'percentile_90': sorted(loads)[int(len(loads) * 0.90)],
-                'percentile_95': sorted(loads)[int(len(loads) * 0.95)]
-            }
+            # Calculate statistics manually (Python 3.6 compatible)
+            def calc_stats(values):
+                if not values:
+                    return {'mean': 0, 'median': 0, 'stdev': 0, 'min': 0, 'max': 0}
+
+                n = len(values)
+                sorted_vals = sorted(values)
+                mean_val = sum(values) / n
+                median_val = sorted_vals[n // 2] if n % 2 == 1 else (sorted_vals[n // 2 - 1] + sorted_vals[n // 2]) / 2
+
+                # Standard deviation
+                variance = sum((x - mean_val) ** 2 for x in values) / (n - 1) if n > 1 else 0
+                stdev_val = math.sqrt(variance) if variance > 0 else 0
+
+                return {
+                    'mean': mean_val,
+                    'median': median_val,
+                    'stdev': stdev_val,
+                    'min': min(values),
+                    'max': max(values),
+                    'percentile_75': sorted_vals[int(n * 0.75)],
+                    'percentile_90': sorted_vals[int(n * 0.90)],
+                    'percentile_95': sorted_vals[int(n * 0.95)]
+                }
+
+            load_stats = calc_stats(loads)
             
-            if_stats = {
-                'mean': statistics.mean(ifs),
-                'median': statistics.median(ifs),
-                'stdev': statistics.stdev(ifs) if len(ifs) > 1 else 0,
-                'min': min(ifs),
-                'max': max(ifs),
-                'percentile_75': sorted(ifs)[int(len(ifs) * 0.75)],
-                'percentile_90': sorted(ifs)[int(len(ifs) * 0.90)],
-                'percentile_95': sorted(ifs)[int(len(ifs) * 0.95)]
-            }
+            if_stats = calc_stats(ifs)
             
             # Get recent workouts (last 7 days)
             recent_activities = [a for a in valid_activities if 
@@ -642,29 +667,29 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
             }
             
         except requests.RequestException as e:
-            print(f"⚠️ Could not fetch historical training data: {e}")
+            print(f"[WARNING] Could not fetch historical training data: {e}")
             return None
     
     def run_training_plan_adjustment(self, activity_id: Optional[str] = None, days_ahead: int = 7, apply_changes: bool = False) -> None:
         """Run complete training plan adjustment based on comprehensive analysis with historical context."""
         
-        print("🎯 CLAUDE AI TRAINING PLAN ADJUSTER WITH HISTORICAL CONTEXT")
+        print("[TARGET] CLAUDE AI TRAINING PLAN ADJUSTER WITH HISTORICAL CONTEXT")
         print("=" * 70)
         print("Analyzing current state and adjusting training plan...")
         
         # Step 0: Get historical training context
-        print("\n📈 STEP 0: Fetching 180-day historical training context...")
+        print("\n[PROGRESS] STEP 0: Fetching 180-day historical training context...")
         historical_context = self.get_historical_training_context(180)
         
         if historical_context:
             load_stats = historical_context['load_statistics']
-            print(f"✅ Analyzed {historical_context['total_activities']} activities ({historical_context['analysis_period']})")
-            print(f"   📊 Load baseline: {load_stats['mean']:.1f} TSS average, {load_stats['percentile_95']:.1f} TSS 95th percentile")
+            print(f"[SUCCESS] Analyzed {historical_context['total_activities']} activities ({historical_context['analysis_period']})")
+            print(f"   [ANALYSIS] Load baseline: {load_stats['mean']:.1f} TSS average, {load_stats['percentile_95']:.1f} TSS 95th percentile")
             
             # Show recent high-load context
             recent = historical_context['recent_activities']
             if recent:
-                print(f"   🔥 Recent high-load activities:")
+                print(f"   [HIGH] Recent high-load activities:")
                 for activity in recent[:3]:
                     percentile = "?"
                     if activity['load'] >= load_stats['percentile_95']:
@@ -675,14 +700,14 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
                         percentile = "75th+ (Above Average)"
                     print(f"      - {activity['date']}: {activity['load']:.0f} TSS ({percentile})")
         else:
-            print("⚠️ Could not fetch historical context - proceeding without baseline data")
+            print("[WARNING] Could not fetch historical context - proceeding without baseline data")
         
         # Step 1: Get comprehensive analysis
-        print("\n📊 STEP 1: Running comprehensive workout analysis...")
+        print("\n[ANALYSIS] STEP 1: Running comprehensive workout analysis...")
         comprehensive_data = self.get_comprehensive_workout_data(activity_id)
         
         if not comprehensive_data:
-            print("❌ Could not fetch workout data")
+            print("[ERROR] Could not fetch workout data")
             return
         
         claude_data = self.prepare_comprehensive_data_for_claude(comprehensive_data)
@@ -757,14 +782,14 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
         analysis = self.get_claude_comprehensive_analysis(claude_data)
         
         # Step 2: Get planned workouts
-        print(f"\n📅 STEP 2: Fetching planned workouts for next {days_ahead} days...")
+        print(f"\n[SCHEDULE] STEP 2: Fetching planned workouts for next {days_ahead} days...")
         planned_workouts = self.get_planned_workouts_extended(days_ahead)
         
         if not planned_workouts:
-            print("❌ No planned workouts found")
+            print("[ERROR] No planned workouts found")
             return
         
-        print(f"✅ Found {len(planned_workouts)} planned workouts")
+        print(f"[SUCCESS] Found {len(planned_workouts)} planned workouts")
         for workout in planned_workouts:
             date = workout['start_date_local'][:10]
             name = workout.get('name', 'Unnamed')
@@ -772,12 +797,12 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
             print(f"   - {date}: {name} ({tss} TSS)")
         
         # Step 3: Get Claude's training plan recommendations
-        print(f"\n🤖 STEP 3: Getting Claude's training plan adjustments...")
+        print(f"\n[AI] STEP 3: Getting Claude's training plan adjustments...")
         training_plan_analysis = self.get_claude_training_plan_analysis(analysis, planned_workouts)
         
         # Display the recommendations
         print("\n" + "=" * 80)
-        print("🎯 CLAUDE AI TRAINING PLAN RECOMMENDATIONS")
+        print("[TARGET] CLAUDE AI TRAINING PLAN RECOMMENDATIONS")
         print("=" * 80)
         print(training_plan_analysis)
         print("=" * 80)
@@ -788,51 +813,66 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
             f.write("RAW CLAUDE RESPONSE FOR DEBUGGING:\n")
             f.write("=" * 50 + "\n")
             f.write(training_plan_analysis)
-        print(f"🔍 Debug: Raw response saved to {debug_filename}")
+        print(f"[DEBUG] Debug: Raw response saved to {debug_filename}")
         
         # Step 4: Parse and optionally apply changes
         adjustments = self.parse_claude_adjustments(training_plan_analysis, planned_workouts)
         
         if not adjustments:
-            print("\n⚠️  Could not parse specific workout adjustments from Claude's response")
-            print("📝 Review the recommendations above for manual implementation")
+            print("\n[WARNING]  Could not parse specific workout adjustments from Claude's response")
+            print("[NOTE] Review the recommendations above for manual implementation")
         else:
-            print(f"\n🔧 STEP 4: Parsed {len(adjustments)} specific workout adjustments")
+            print(f"\n[MODIFY] STEP 4: Parsed {len(adjustments)} specific workout adjustments")
             
             # Show preview of changes
-            print(f"\n📋 PROPOSED CHANGES SUMMARY:")
+            print(f"\n[STRUCTURE] PROPOSED CHANGES SUMMARY:")
             print("=" * 50)
             for adjustment in adjustments:
-                print(f"📅 {adjustment['date']} - {adjustment['name']}")
-                print(f"   🔄 Action: {adjustment['modification']}")
-                print(f"   📊 New TSS: {adjustment.get('new_tss', 'unchanged')}")
-                print(f"   💡 Rationale: {adjustment['rationale'][:80]}{'...' if len(adjustment['rationale']) > 80 else ''}")
+                print(f"[SCHEDULE] {adjustment['date']} - {adjustment['name']}")
+                print(f"   [UPDATE] Action: {adjustment['modification']}")
+                print(f"   [ANALYSIS] New TSS: {adjustment.get('new_tss', 'unchanged')}")
+                print(f"   [TIP] Rationale: {adjustment['rationale'][:80]}{'...' if len(adjustment['rationale']) > 80 else ''}")
                 print()
             
             # Interactive prompt for applying changes (unless already specified)
             should_apply = apply_changes
             if not apply_changes:
-                print("\n" + "=" * 60)
-                print("🤔 DO YOU WANT TO APPLY THESE CHANGES TO INTERVALS.ICU?")
-                print("=" * 60)
-                print("⚠️  This will MODIFY your actual training plan in intervals.icu")
-                print("✅ Changes are reversible - you can manually edit workouts back if needed")
-                print("📝 Claude's rationale will be added to workout descriptions")
-                print()
-                
-                while True:
-                    response = input("Apply changes to your intervals.icu training plan? (y/N): ").strip().lower()
-                    if response in ['y', 'yes']:
-                        should_apply = True
-                        break
-                    elif response in ['n', 'no', '']:
+                # Check if we're running in a GUI environment (no interactive terminal)
+                try:
+                    # Try to get terminal info - this will fail in GUI mode
+                    import sys
+                    if not sys.stdin.isatty():
+                        # No interactive terminal - default to preview mode
+                        print("\n[PREVIEW] Running in preview mode - changes will NOT be applied")
+                        print("[NOTE] To apply changes automatically, use the GUI checkbox or --apply-changes flag")
                         should_apply = False
-                        break
                     else:
-                        print("Please enter 'y' for yes or 'n' for no (or press Enter for no)")
+                        # Interactive terminal available
+                        print("\n" + "=" * 60)
+                        print("[QUESTION] DO YOU WANT TO APPLY THESE CHANGES TO INTERVALS.ICU?")
+                        print("=" * 60)
+                        print("[WARNING]  This will MODIFY your actual training plan in intervals.icu")
+                        print("[SUCCESS] Changes are reversible - you can manually edit workouts back if needed")
+                        print("[NOTE] Claude's rationale will be added to workout descriptions")
+                        print()
+
+                        while True:
+                            response = input("Apply changes to your intervals.icu training plan? (y/N): ").strip().lower()
+                            if response in ['y', 'yes']:
+                                should_apply = True
+                                break
+                            elif response in ['n', 'no', '']:
+                                should_apply = False
+                                break
+                            else:
+                                print("Please enter 'y' for yes or 'n' for no (or press Enter for no)")
+                except:
+                    # Any error - default to preview mode
+                    print("\n[PREVIEW] Running in non-interactive mode - changes will NOT be applied")
+                    should_apply = False
             
             if should_apply:
-                print(f"\n⚡ APPLYING CHANGES TO INTERVALS.ICU...")
+                print(f"\n[APPLY] APPLYING CHANGES TO INTERVALS.ICU...")
                 print("=" * 50)
                 success_count = 0
                 
@@ -848,17 +888,17 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
                         if self.apply_workout_modification(matching_workout, adjustment):
                             success_count += 1
                     else:
-                        print(f"⚠️  Could not find workout for {adjustment['date']}")
+                        print(f"[WARNING]  Could not find workout for {adjustment['date']}")
                 
-                print(f"\n✅ Successfully applied {success_count}/{len(adjustments)} modifications")
-                print(f"🔗 Check your intervals.icu calendar to see the updated workouts")
-                print(f"\n📝 IMPORTANT: Claude's specific workout structures are now in your workout descriptions.")
-                print(f"🔧 You'll need to manually update the actual workout intervals to match Claude's recommendations.")
-                print(f"📊 The TSS targets have been updated automatically where possible.")
+                print(f"\n[SUCCESS] Successfully applied {success_count}/{len(adjustments)} modifications")
+                print(f"[LINK] Check your intervals.icu calendar to see the updated workouts")
+                print(f"\n[NOTE] IMPORTANT: Claude's specific workout structures are now in your workout descriptions.")
+                print(f"[MODIFY] You'll need to manually update the actual workout intervals to match Claude's recommendations.")
+                print(f"[ANALYSIS] The TSS targets have been updated automatically where possible.")
                 
             else:
-                print(f"\n❌ Changes NOT applied - your training plan remains unchanged")
-                print(f"💡 You can run this again anytime with the same recommendations")
+                print(f"\n[ERROR] Changes NOT applied - your training plan remains unchanged")
+                print(f"[TIP] You can run this again anytime with the same recommendations")
         
         # Save complete report
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -901,9 +941,9 @@ Use watts (not % FTP) and lowercase 'm' for minutes, lowercase 'w' for watts."""
             f.write("-" * 30 + "\n")
             f.write(training_plan_analysis)
         
-        print(f"\n📄 Complete report saved to: {filename}")
+        print(f"\n[REPORT] Complete report saved to: {filename}")
         
-        print(f"\n🎯 Next Steps:")
+        print(f"\n[TARGET] Next Steps:")
         print(f"   1. Review Claude's recommendations above")
         if not should_apply and not apply_changes:
             print(f"   2. Run this again anytime - you'll get the same recommendations")
@@ -928,13 +968,13 @@ def main():
     claude_key = args.claude_key or os.getenv('ANTHROPIC_API_KEY')
     
     if not intervals_key:
-        print("❌ Intervals.icu API key required.")
+        print("[ERROR] Intervals.icu API key required.")
         print("Set INTERVALS_API_KEY env var or use --intervals-key")
         print("Get your key from: https://intervals.icu/settings")
         sys.exit(1)
     
     if not claude_key:
-        print("❌ Claude/Anthropic API key required.")
+        print("[ERROR] Claude/Anthropic API key required.")
         print("Set ANTHROPIC_API_KEY env var or use --claude-key") 
         print("Get your key from: https://console.anthropic.com/")
         sys.exit(1)

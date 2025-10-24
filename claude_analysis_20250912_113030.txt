@@ -1,0 +1,8 @@
+CLAUDE AI CYCLING COACH ANALYSIS
+========================================
+
+Workout: Late-Race Power + Neuromuscular
+Date: 2025-09-11
+Analysis Date: 2025-09-12 11:30
+
+❌ Error getting Claude analysis: 404 Client Error: Not Found for url: https://api.anthropic.com/v1/messages

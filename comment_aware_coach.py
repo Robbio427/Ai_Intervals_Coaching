@@ -63,19 +63,87 @@ class CommentAwareCoach(AdvancedWorkoutAdjuster):
     def __init__(self):
         super().__init__()
         self.analyzer = CommentAnalyzer()
+        # Race awareness attributes
+        self.intervals_api_key = os.getenv('INTERVALS_API_KEY')
+        self.base_url = "https://intervals.icu/api/v1"
+        self.auth = ("API_KEY", self.intervals_api_key) if self.intervals_api_key else None
+        self.athlete_id = "0"
+    
+    def get_upcoming_races(self, days_ahead: int = 90) -> Optional[List[Dict]]:
+        """Get upcoming races and events from intervals.icu"""
+        if not self.auth:
+            return None
+            
+        today = datetime.now().strftime("%Y-%m-%d")
+        future = (datetime.now() + timedelta(days=days_ahead)).strftime("%Y-%m-%d")
+        url = f"{self.base_url}/athlete/{self.athlete_id}/events"
+        params = {"oldest": today, "newest": future}
+        
+        try:
+            import requests
+            response = requests.get(url, auth=self.auth, params=params)
+            response.raise_for_status()
+            events = response.json()
+            
+            # Filter for race events with A/B/C priority differentiation
+            races = []
+            a_races = []  # A priority races (deserve full taper)
+            b_races = []  # B priority races (consider but don't taper)
+            c_races = []  # C priority races (minimal consideration)
+            other_events = []  # Race-like events
+            
+            for event in events:
+                event_type = event.get('category', '').upper()
+                event_name = event.get('name', '').lower()
+                
+                # Categorize races by priority level
+                if event_type == 'RACE_A':
+                    event['race_priority'] = 'A'
+                    a_races.append(event)
+                elif event_type == 'RACE_B':
+                    event['race_priority'] = 'B'
+                    b_races.append(event)
+                elif event_type == 'RACE_C':
+                    event['race_priority'] = 'C'
+                    c_races.append(event)
+                elif event_type == 'RACE':  # Generic race - assume A priority
+                    event['race_priority'] = 'A'
+                    a_races.append(event)
+                # Race-like events (no priority, just awareness)
+                elif (event_type in ['EVENT', 'NOTE'] and 
+                      any(race_word in event_name for race_word in 
+                          ['race', 'fondo', 'century', 'gran fondo', 'gravel race', 'criterium', 
+                           'time trial', 'triathlon', 'cyclocross', 'mountain bike race'])):
+                    event['race_priority'] = 'Event'
+                    other_events.append(event)
+                # Race preparation workouts
+                elif (event_type == 'WORKOUT' and 
+                      any(race_phrase in event_name for race_phrase in 
+                          ['race simulation', 'race rehearsal', 'race prep', 'a-race', 
+                           'race day preparation', 'event simulation'])):
+                    event['race_priority'] = 'Prep'
+                    other_events.append(event)
+            
+            # Combine with priority: A races first (get full taper), then B, then C, then events
+            races = a_races + b_races + c_races + other_events
+            
+            return races if races else None
+        except Exception as e:
+            print(f"Error fetching upcoming events: {e}")
+            return None
         
     def get_latest_workout_with_comments(self) -> Tuple[WorkoutMetrics, Dict]:
         """Get latest workout metrics including comment analysis."""
         
-        print("📡 Fetching latest workout with comment analysis...")
+        print(" Fetching latest workout with comment analysis...")
         
         activities = self.client.get_activities(days_back=2)
         if not activities:
-            print("❌ No recent activities found")
+            print("[ERROR] No recent activities found")
             return None, None
             
         latest_activity = activities[0]
-        print(f"📊 Analyzing: {latest_activity.name}")
+        print(f"[ANALYSIS] Analyzing: {latest_activity.name}")
         
         # Get detailed activity data including comments
         try:
@@ -94,9 +162,9 @@ class CommentAwareCoach(AdvancedWorkoutAdjuster):
             
             # Analyze comments/description
             comment_text = activity_data.get('description', '') or ''
-            comment_analysis = self.analyze_workout_comments(comment_text)
+            comment_analysis = self.analyze_workout_comments(comment_text, metrics)
             
-            print("✅ Extracted metrics with comment analysis:")
+            print("[SUCCESS] Extracted metrics with comment analysis:")
             print(f"   Intensity (TSS): {metrics.intensity}")
             print(f"   RPE: {metrics.rpe}")
             print(f"   Feel: {metrics.feel}")
@@ -106,10 +174,10 @@ class CommentAwareCoach(AdvancedWorkoutAdjuster):
             return metrics, comment_analysis
             
         except Exception as e:
-            print(f"❌ Error fetching detailed metrics: {e}")
+            print(f"[ERROR] Error fetching detailed metrics: {e}")
             return None, None
     
-    def analyze_workout_comments(self, comment_text: str) -> Dict:
+    def analyze_workout_comments(self, comment_text: str, metrics=None) -> Dict:
         """Analyze workout comments for training insights."""
         
         if not comment_text or comment_text.strip() == '':
@@ -172,44 +240,91 @@ class CommentAwareCoach(AdvancedWorkoutAdjuster):
                 })
         
         # 4. Generate Adjustment Recommendations
-        analysis['adjustment_recommendations'] = self._generate_comment_recommendations(analysis)
+        analysis['adjustment_recommendations'] = self._generate_comment_recommendations(analysis, metrics)
         
         return analysis
     
-    def _generate_comment_recommendations(self, comment_analysis: Dict) -> List[str]:
+    def _generate_comment_recommendations(self, comment_analysis: Dict, metrics=None) -> List[str]:
         """Generate adjustment recommendations based on comment analysis."""
         recommendations = []
         
         sentiment = comment_analysis.get('sentiment_score', 0)
         fatigue = comment_analysis.get('fatigue_score', 0)
+        race_context = comment_analysis.get('race_context', {'has_upcoming_race': False})
+
+        # CRITICAL CONSTRAINT: Only allow increases if Feel = 1 (strong)
+        can_increase = metrics is not None and hasattr(metrics, 'feel') and metrics.feel == 1
         
-        # Sentiment-based recommendations
-        if sentiment >= 3:
-            recommendations.append("🚀 Very positive feedback - consider slight intensity increase")
-        elif sentiment <= -3:
-            recommendations.append("🛑 Very negative feedback - significant recovery needed")
-        elif sentiment <= -1:
-            recommendations.append("⚠️ Negative feedback - reduce intensity tomorrow")
+        # Race-specific adjustments take priority
+        if race_context.get('has_upcoming_race'):
+            race_name = race_context.get('race_name', 'upcoming race')
+            days_until = race_context.get('days_until', 0)
+            race_phase = race_context.get('race_phase', 'build')
+            
+            if race_phase == 'taper' and days_until <= 7:
+                recommendations.append(f"[RACE] RACE WEEK ({days_until} days to {race_name}) - Focus on maintaining sharpness, avoid overreaching")
+                if sentiment <= -2 or fatigue >= 2:
+                    recommendations.append("[WARNING] Fatigue signals this close to race - prioritize rest and race prep")
+            elif race_phase == 'final_prep' and days_until <= 14:
+                recommendations.append(f"[TARGET] FINAL PREPARATION ({days_until} days to {race_name}) - Last chance for race-specific work")
+                if sentiment <= -2 or fatigue >= 2:
+                    recommendations.append("[WARNING] Fatigue in final prep phase - adjust intensity but maintain race readiness")
+            elif race_phase == 'peak' and days_until <= 21:
+                recommendations.append(f" PEAK TRAINING WINDOW ({days_until} days to {race_name}) - Build race-specific fitness")
+            else:
+                recommendations.append(f"[PROGRESS] BUILD PHASE ({days_until} days to {race_name}) - General preparation focus")
         
-        # Fatigue-based recommendations
-        if fatigue >= 3:
-            recommendations.append("😴 High fatigue signals - prioritize recovery")
-        elif fatigue >= 1:
-            recommendations.append("⚖️ Some fatigue - consider easier workout")
-        elif fatigue <= -2:
-            recommendations.append("💪 Good recovery signals - can maintain or increase intensity")
+        # Standard sentiment-based recommendations (adjusted for race context)
+        if race_context.get('has_upcoming_race') and race_context.get('race_phase') == 'taper':
+            # During taper, be more conservative with intensity increases
+            if sentiment >= 3:
+                recommendations.append("[POWER] Positive feedback - maintain quality but avoid overreaching before race")
+            elif sentiment <= -3:
+                recommendations.append(" Negative feedback - significant recovery needed before race")
+            elif sentiment <= -1:
+                recommendations.append("[WARNING] Some fatigue - reduce intensity to preserve race freshness")
+        else:
+            # Standard recommendations when no race or not in taper
+            if sentiment >= 3:
+                if can_increase:
+                    recommendations.append(" Very positive feedback + Feel=1 (strong) - consider slight intensity increase")
+                else:
+                    recommendations.append(" Very positive feedback but Feel≠1 - maintain intensity (no increase without Feel=1)")
+            elif sentiment <= -3:
+                recommendations.append(" Very negative feedback - significant recovery needed")
+            elif sentiment <= -1:
+                recommendations.append("[WARNING] Negative feedback - reduce intensity tomorrow")
+        
+        # Fatigue-based recommendations (adjusted for race context)
+        if race_context.get('has_upcoming_race') and race_context.get('days_until', 0) <= 14:
+            # More conservative during final 2 weeks before race
+            if fatigue >= 2:
+                recommendations.append(" Fatigue signals close to race - prioritize recovery over training stress")
+            elif fatigue <= -2:
+                recommendations.append("[POWER] Good recovery signals - maintain current intensity without overreaching")
+        else:
+            # Standard fatigue recommendations
+            if fatigue >= 3:
+                recommendations.append(" High fatigue signals - prioritize recovery")
+            elif fatigue >= 1:
+                recommendations.append(" Some fatigue - consider easier workout")
+            elif fatigue <= -2:
+                if can_increase:
+                    recommendations.append("[POWER] Good recovery signals + Feel=1 (strong) - can maintain or increase intensity")
+                else:
+                    recommendations.append("[POWER] Good recovery signals but Feel≠1 - maintain intensity (no increase without Feel=1)")
         
         # Specific signal recommendations
         fatigue_signals = comment_analysis.get('fatigue_signals', [])
         if 'dead legs' in fatigue_signals or 'couldn\'t hit power' in fatigue_signals:
-            recommendations.append("🔋 Power struggles noted - reduce target watts by 10-15W")
+            recommendations.append(" Power struggles noted - reduce target watts by 10-15W")
         
         if 'heart rate high' in fatigue_signals:
-            recommendations.append("❤️ High HR noted - focus on lower zones tomorrow")
+            recommendations.append(" High HR noted - focus on lower zones tomorrow")
         
         recovery_signals = comment_analysis.get('recovery_signals', [])
         if 'felt strong' in recovery_signals or 'easy power' in recovery_signals:
-            recommendations.append("⚡ Strong performance - ready for challenging workout")
+            recommendations.append("[APPLY] Strong performance - ready for challenging workout")
         
         return recommendations
     
@@ -247,11 +362,33 @@ class CommentAwareCoach(AdvancedWorkoutAdjuster):
         
         timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         
-        report = f"""# 💬 Comment-Aware Workout Adjustment
+        report = f"""# [COMMENT] Comment-Aware Workout Adjustment
 Generated: {timestamp}
 
-## 📝 COMMENT ANALYSIS
+## [RACE] RACE CONTEXT
 """
+        
+        # Add race context if available
+        race_context = comment_analysis.get('race_context', {'has_upcoming_race': False})
+        if race_context.get('has_upcoming_race'):
+            race_name = race_context.get('race_name', 'Upcoming Race')
+            days_until = race_context.get('days_until', 0)
+            race_phase = race_context.get('race_phase', 'build')
+            
+            phase_descriptions = {
+                'taper': 'RACE WEEK - Focus on maintaining sharpness',
+                'final_prep': 'FINAL PREPARATION - Last chance for race-specific work', 
+                'peak': 'PEAK TRAINING WINDOW - Build race-specific fitness',
+                'build': 'BUILD PHASE - General preparation focus'
+            }
+            
+            report += f"**[RACE] {race_name}**: {days_until} days to go\n"
+            report += f"**Training Phase**: {phase_descriptions.get(race_phase, 'Unknown')}\n"
+            report += f"**[WARNING] Priority**: All recommendations consider race preparation timeline\n\n"
+        else:
+            report += "**No upcoming races detected** - General training focus\n\n"
+        
+        report += "## [NOTE] COMMENT ANALYSIS\n"
         
         if comment_analysis.get('has_comments', False):
             report += f"**Original Comment**: \"{comment_analysis['original_text']}\"\n\n"
@@ -265,13 +402,13 @@ Generated: {timestamp}
                 report += "\n"
             
             if comment_analysis.get('fatigue_signals'):
-                report += "**🔴 Fatigue Signals Detected**:\n"
+                report += "** Fatigue Signals Detected**:\n"
                 for signal in comment_analysis['fatigue_signals']:
                     report += f"- {signal}\n"
                 report += "\n"
             
             if comment_analysis.get('adjustment_recommendations'):
-                report += "**💡 Comment-Based Recommendations**:\n"
+                report += "**[TIP] Comment-Based Recommendations**:\n"
                 for rec in comment_analysis['adjustment_recommendations']:
                     report += f"- {rec}\n"
                 report += "\n"
@@ -281,28 +418,28 @@ Generated: {timestamp}
         # Add standard workout adjustment info
         adjusted_fatigue = self.calculate_comment_adjusted_fatigue_score(metrics, comment_analysis)
         
-        report += f"""## 📊 ADJUSTED ANALYSIS
+        report += f"""## [ANALYSIS] ADJUSTED ANALYSIS
 - **Standard Fatigue Score**: {self.calculate_fatigue_score(metrics)}/10
 - **Comment-Adjusted Score**: {adjusted_fatigue}/10
 - **RPE**: {metrics.rpe}/10
-- **Feel**: {metrics.feel}/5 (1=excellent, 5=terrible)
+- **Feel**: {metrics.feel}/5 (1=best, 5=worst)
 
-## 🏋️‍♂️ WORKOUT ADJUSTMENT
+## ‍ WORKOUT ADJUSTMENT
 **Original**: {original_workout.name}
 **Adjusted**: {adjusted_workout.name}
 **Duration Change**: {adjusted_workout.total_duration - original_workout.total_duration} minutes
 **TSS Change**: {adjusted_workout.estimated_tss - original_workout.estimated_tss}
 
-## 🎯 FINAL RECOMMENDATIONS
+## [TARGET] FINAL RECOMMENDATIONS
 Based on your comments and data:
 """
         
         # Combine standard and comment-based recommendations
         all_recommendations = comment_analysis.get('adjustment_recommendations', [])
         if adjusted_fatigue >= 8:
-            all_recommendations.append("🛑 High overall fatigue - significant workout reduction applied")
+            all_recommendations.append(" High overall fatigue - significant workout reduction applied")
         elif adjusted_fatigue <= 3:
-            all_recommendations.append("🚀 Low fatigue + positive feedback - ready for intensity")
+            all_recommendations.append(" Low fatigue + positive feedback - ready for intensity")
         
         for rec in all_recommendations:
             report += f"- {rec}\n"
@@ -312,7 +449,7 @@ Based on your comments and data:
 def main():
     """Main function for comment-aware workout adjustment."""
     
-    print("💬 COMMENT-AWARE AI WORKOUT COACH")
+    print("[COMMENT] COMMENT-AWARE AI WORKOUT COACH")
     print("=" * 70)
     print("Analyzing workout comments for intelligent next-day adjustments...")
     
@@ -324,8 +461,40 @@ def main():
         metrics, comment_analysis = coach.get_latest_workout_with_comments()
         
         if not metrics:
-            print("❌ Could not retrieve workout data")
+            print("[ERROR] Could not retrieve workout data")
             return
+        
+        # Get upcoming races - CRITICAL for race preparation!
+        print("\n[RACE] Checking for upcoming races...")
+        upcoming_races = coach.get_upcoming_races(days_ahead=90)
+        
+        if upcoming_races:
+            print(f"\n[TARGET] RACE-FOCUSED ANALYSIS ENABLED!")
+            for race in upcoming_races[:2]:
+                race_date = race.get('start_date_local', '')[:10]
+                race_name = race.get('name', 'Unnamed Event')
+                try:
+                    race_datetime = datetime.strptime(race_date, '%Y-%m-%d')
+                    days_until = (race_datetime - datetime.now()).days
+                    print(f"   [RACE] {race_name} - {days_until} days away")
+                    
+                    # Add race context to comment analysis
+                    if not comment_analysis:
+                        comment_analysis = {'has_comments': False}
+                    
+                    comment_analysis['race_context'] = {
+                        'has_upcoming_race': True,
+                        'race_name': race_name,
+                        'days_until': days_until,
+                        'race_phase': 'taper' if days_until <= 7 else 'final_prep' if days_until <= 14 else 'peak' if days_until <= 21 else 'build'
+                    }
+                except Exception:
+                    print(f"   [RACE] {race_name} - {race_date}")
+        else:
+            print("   No upcoming races detected - general training focus")
+            if not comment_analysis:
+                comment_analysis = {'has_comments': False}
+            comment_analysis['race_context'] = {'has_upcoming_race': False}
         
         # Get planned workout
         print("\nSTEP 2: Fetch Tomorrow's Planned Workout")
@@ -336,7 +505,7 @@ def main():
         
         # Use comment-adjusted fatigue score for workout modification
         adjusted_fatigue = coach.calculate_comment_adjusted_fatigue_score(metrics, comment_analysis)
-        print(f"📊 Comment-Adjusted Fatigue Score: {adjusted_fatigue}/10")
+        print(f"[ANALYSIS] Comment-Adjusted Fatigue Score: {adjusted_fatigue}/10")
         
         # Override the original fatigue calculation
         original_calc = coach.calculate_fatigue_score
@@ -359,23 +528,23 @@ def main():
         with open(filename, "w") as f:
             f.write(report)
         
-        print(f"💾 Comment-aware report saved: {filename}")
+        print(f" Comment-aware report saved: {filename}")
         
         # Display key insights
-        print(f"\n🎯 COMMENT INSIGHTS:")
+        print(f"\n[TARGET] COMMENT INSIGHTS:")
         if comment_analysis.get('has_comments'):
-            print(f"📝 Comment Sentiment: {comment_analysis['sentiment_score']}")
-            print(f"😴 Fatigue Signals: {len(comment_analysis.get('fatigue_signals', []))}")
-            print(f"💪 Recovery Signals: {len(comment_analysis.get('recovery_signals', []))}")
+            print(f"[NOTE] Comment Sentiment: {comment_analysis['sentiment_score']}")
+            print(f" Fatigue Signals: {len(comment_analysis.get('fatigue_signals', []))}")
+            print(f"[POWER] Recovery Signals: {len(comment_analysis.get('recovery_signals', []))}")
         else:
-            print("📝 No comments found - using standard metrics only")
-            print("💡 Add comments to your workouts in Intervals.icu for AI analysis!")
+            print("[NOTE] No comments found - using standard metrics only")
+            print("[TIP] Add comments to your workouts in Intervals.icu for AI analysis!")
         
-        print(f"📊 Final Fatigue Score: {adjusted_fatigue}/10")
+        print(f"[ANALYSIS] Final Fatigue Score: {adjusted_fatigue}/10")
         
     except Exception as e:
-        print(f"❌ Error in comment-aware analysis: {e}")
-        print("💡 Make sure you have recent workouts with comments in Intervals.icu")
+        print(f"[ERROR] Error in comment-aware analysis: {e}")
+        print("[TIP] Make sure you have recent workouts with comments in Intervals.icu")
 
 if __name__ == "__main__":
     main()

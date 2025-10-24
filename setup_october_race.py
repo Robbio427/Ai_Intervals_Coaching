@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""
+Instructions to add your October 5th gravel race to intervals.icu
+Once added, all AI coaches will automatically detect and prioritize it!
+"""
+
+def show_race_setup_instructions():
+    print("🏁 SETTING UP YOUR OCTOBER 5TH GRAVEL RACE")
+    print("=" * 60)
+    print()
+    print("To make your AI coaches race-aware for Oct 5th, add the race to")
+    print("your intervals.icu calendar:")
+    print()
+    print("📅 STEP 1: Go to intervals.icu calendar")
+    print("   1. Login to intervals.icu")
+    print("   2. Go to Calendar view")
+    print("   3. Click on October 5th, 2025")
+    print()
+    print("🏁 STEP 2: Create race event")
+    print("   1. Click 'Add Event' or '+' button")
+    print("   2. Set these values:")
+    print("      - Category: 'RACE' (very important!)")
+    print("      - Name: '4-Hour Gravel Race'")
+    print("      - Date: October 5th, 2025")
+    print("      - Time: 8:00 AM (or your start time)")
+    print("      - Description: 'Gravel race - 4 hour endurance event'")
+    print("      - Tags: race, gravel, endurance, A-race")
+    print()
+    print("✅ STEP 3: Save the event")
+    print()
+    print("🎯 VERIFICATION:")
+    print("   After adding the race, run this command to verify:")
+    print("   python3 test_race_aware_coach.py")
+    print()
+    print("   You should see:")
+    print("   '✅ Found 2 upcoming race(s):'")
+    print("   '🏁 4-Hour Gravel Race (RACE) - 2025-10-05'")
+    print()
+    print("🚀 RESULT:")
+    print("   All your AI coaches will now:")
+    print("   ✅ Detect your October 5th race (16 days away)")
+    print("   ✅ Prioritize race preparation in all analysis")
+    print("   ✅ Adjust training recommendations for race periodization")
+    print("   ✅ Consider taper timing and peak performance windows")
+    print()
+    print("🏁 CURRENT RACE TIMELINE:")
+    print("   Today: September 19th")
+    print("   Race Day: October 5th")  
+    print("   Days to go: 16 days")
+    print("   Phase: 🏋️ PEAK TRAINING WINDOW")
+    print("   Taper should start: September 28th (1 week out)")
+    print()
+    print("Your AI coach will now give you race-specific advice like:")
+    print('   "With only 16 days to your gravel race, focus on..."')
+    print('   "Avoid overreaching this close to race day..."')
+    print('   "Consider race simulation workouts..."')
+    print('   "Begin taper in 7 days for optimal performance..."')
+
+def main():
+    show_race_setup_instructions()
+
+if __name__ == "__main__":
+    main()

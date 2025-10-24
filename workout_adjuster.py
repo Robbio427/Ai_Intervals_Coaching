@@ -42,7 +42,7 @@ class WorkoutMetrics(object):
         self.intensity = intensity  # Training Stress Score or similar
         self.load = load           # Training Load 
         self.rpe = rpe             # RPE 1-10 scale
-        self.feel = feel           # Feel 1-5 scale (1=terrible, 5=excellent)
+        self.feel = feel           # Feel 1-5 scale (1=best, 5=worst)
         self.duration = duration   # Minutes
         self.power = power         # Average power
         self.type = workout_type   # WorkoutType
@@ -206,16 +206,30 @@ class WorkoutAdjuster:
             adjustment.reasons.append("Moderate fatigue - slight reduction")
             
         elif total_score <= 4:  # Very low fatigue/stress
-            adjustment.direction = AdjustmentDirection.HARDER
-            adjustment.intensity_change = +15
-            adjustment.volume_change = +10
-            adjustment.reasons.append("Low fatigue - can increase intensity")
-            
+            # CRITICAL CONSTRAINT: Only allow increases if Feel = 1 (strong)
+            if metrics.feel is not None and metrics.feel == 1:
+                adjustment.direction = AdjustmentDirection.HARDER
+                adjustment.intensity_change = +15
+                adjustment.volume_change = +10
+                adjustment.reasons.append("Low fatigue + Feel=1 (strong) - can increase intensity")
+            else:
+                adjustment.direction = AdjustmentDirection.MAINTAIN
+                adjustment.intensity_change = 0
+                adjustment.volume_change = 0
+                adjustment.reasons.append("Low fatigue but Feel≠1 - maintain intensity (no increase without Feel=1)")
+
         elif total_score <= 6:  # Low fatigue/stress
-            adjustment.direction = AdjustmentDirection.HARDER
-            adjustment.intensity_change = +10
-            adjustment.volume_change = +5
-            adjustment.reasons.append("Good recovery - slight increase")
+            # CRITICAL CONSTRAINT: Only allow increases if Feel = 1 (strong)
+            if metrics.feel is not None and metrics.feel == 1:
+                adjustment.direction = AdjustmentDirection.HARDER
+                adjustment.intensity_change = +10
+                adjustment.volume_change = +5
+                adjustment.reasons.append("Good recovery + Feel=1 (strong) - slight increase")
+            else:
+                adjustment.direction = AdjustmentDirection.MAINTAIN
+                adjustment.intensity_change = 0
+                adjustment.volume_change = 0
+                adjustment.reasons.append("Good recovery but Feel≠1 - maintain intensity (no increase without Feel=1)")
         
         else:  # Normal range (7-9)
             adjustment.direction = AdjustmentDirection.MAINTAIN

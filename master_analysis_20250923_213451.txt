@@ -1,0 +1,138 @@
+MASTER CLAUDE AI INTERVALS COACH - COMPREHENSIVE ANALYSIS
+=================================================================
+
+Workout: Climbing Intervals
+Date: 2025-09-23
+Analysis Date: 2025-09-23 21:34
+
+COMPREHENSIVE DATA ANALYZED:
+[SUCCESS] Workout power/HR metrics
+[SUCCESS] Subjective feedback (RPE, Feel, Comments)
+[SUCCESS] Comment sentiment analysis
+[SUCCESS] Rule-based coaching insights
+[SUCCESS] Workout adjustment calculations
+[SUCCESS] Recent fitness trends (CTL/ATL/TSB)
+[SUCCESS] Training context (recent + planned workouts)
+
+CLAUDE AI MASTER ANALYSIS:
+----------------------------------------
+[ERROR] Error getting Claude analysis: 404 Client Error: Not Found for url: https://api.anthropic.com/v1/messages
+
+RAW DATA SUMMARY:
+--------------------
+COMPREHENSIVE CYCLING WORKOUT ANALYSIS
+==================================================
+
+ATHLETE PROFILE:
+- Name: Rob Annen
+- Weight: 77.564384 kg
+- Current FTP: 275W
+- Resting HR: 54 bpm
+- Max HR: 183 bpm
+
+WORKOUT COMPLETED:
+- Name: Climbing Intervals
+- Date: 2025-09-23
+- Duration: 0h 40m
+- Distance: 20.4 km
+- Weather: 29.81758°C
+
+POWER METRICS:
+- Average Power: 194W
+- Weighted Power: 231W
+- Max Power: 887W
+- Variability Index: 1.1907216
+- Intensity Factor: 0.84
+
+HEART RATE DATA:
+- Average HR: 142 bpm
+- Max HR: 174 bpm
+- HR Recovery: 35 bpm in 60s
+
+TRAINING LOAD & FATIGUE:
+- Training Load: 47 TSS
+- Work Above FTP: 25.4 kJ
+- W'bal Depletion: 6344 J
+- W'bal Remaining: 72.6551724137931%
+
+POWER ZONE DISTRIBUTION:
+- Z1: 15.5min (38.6%)
+- Z2: 2.8min (6.9%)
+- Z3: 2.2min (5.5%)
+- Z4: 6.5min (16.1%)
+- Z5: 7.9min (19.7%)
+- Z6: 4.9min (12.2%)
+- Z7: 0.4min (1.1%)
+- SS: 4.1min (10.2%)
+
+SUBJECTIVE MEASURES:
+- Feel Rating: None/5 (1=best, 5=worst)
+- RPE: None/10
+- Session Comments: Legs feel good.
+
+ATHLETE'S OWN WORDS (CRITICAL FOR TRAINING DECISIONS):
+"Legs feel good."
+
+COMMENT ANALYSIS:
+- Comment Sentiment: positive (score: 1)
+- Positive Indicators: good
+- Negative Indicators: None
+- Fatigue Signals: None
+- Recovery Signals: None
+
+RULE-BASED COACHING INSIGHTS:
+- Intensity Zone: Tim Cusick Zone 2 (Aerobic Base - Around LT1, fat oxidation)
+- Intensity Description: Tim Cusick: Aerobic endurance - extensive aerobic development around LT1
+- Fatigue Score: 4.0/10
+- Fatigue Level: low
+- Key Recommendations: Tim Cusick: Low fatigue - can progress aerobic base or sweet spot
+
+WORKOUT ADJUSTMENT ANALYSIS:
+- Next Workout Intensity: maintain
+- Intensity Adjustment: +0%
+- Volume Adjustment: +0%
+- Recommended Type: endurance
+- Specific Adjustments: 
+
+WORK INTERVAL COMPLIANCE ANALYSIS:
+- Has Prescribed Workout: Yes
+- Compliance Score: 0%
+- Summary: No prescribed workout data available for comparison
+
+RECENT FITNESS METRICS:
+- Current CTL (Fitness): 67.7
+- Current ATL (Fatigue): 51.2
+- Current TSB (Form): 16.5
+- Ramp Rate: -2.95 TSS/day
+
+RECENT TRAINING CONTEXT (Last 7 days):
+- 2025-09-23: Climbing Intervals - 47 TSS
+- 2025-09-21: Marion County Road Cycling - 10 TSS
+- 2025-09-20: 3-Hour Rehearsal - 209 TSS
+- 2025-09-18: Endurance with 3x 3m  @215w - 78 TSS
+- 2025-09-17: Recovery - 18 TSS
+
+UPCOMING PLANNED WORKOUTS:
+- 2025-09-23: Climbing Intervals - 58 TSS
+- 2025-09-24: Recovery - 11 TSS
+- 2025-09-25: Multiple Climb Simulation - 92 TSS
+
+[RACE] UPCOMING RACES & EVENTS:
+- Ashes to Glory Race (RACE_A) - 2025-10-05 - 11 DAYS TO GO [TARGET] FINAL PREPARATION PHASE
+
+[WARNING] CRITICAL: All training recommendations must prioritize race preparation and periodization!
+
+TIM CUSICK TRAINING METHODOLOGY ANALYSIS (via Intervals.icu):
+=============================================================
+84-Day Power Curve: ✗ Using FTP estimates
+Workout vs Curve: 231w vs 275w (0.84x)
+Curve Adherence: below_curve
+
+TIM CUSICK'S PERIODIZATION ANALYSIS:
+- Current Phase: Race Specific
+- Tim Cusick Training Focus: tim_cusick_taper_and_sharpen
+- Days to A-Race: 11 (Tim Cusick race-aware periodization active)
+
+TIM CUSICK'S TESTING RECOMMENDATIONS:
+- Protocol: WKO 5-Day Structured Testing Protocol (Tim Cusick)
+- Priority: high
